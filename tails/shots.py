@@ -213,12 +213,12 @@ def s21(S):
     camlerp(S, (1.2, -0.8, 1.28), (1.25, -0.65, 1.26), (1.75, 1.45, 1.0), (1.75, 1.45, 1.0), 38, 2.8)
 
 
-@shot(42.78, "tail_still", focus=[])
+@shot(42.78, "tail_still", focus=["juno"])
 def s22(S):
     S.inroom("classroom"); S.mood = "day"
     S.anim("hero", lambda u, t: pip_sit("joy", t, hyaw=30))
-    S.anim("juno", lambda u, t: sit(JUNO_DESK, -30, "happy", t))
-    camlerp(S, (0.9, 1.05, 0.65), (0.95, 1.1, 0.68), (1.8, 1.8, 0.5), (1.8, 1.8, 0.55), 28, 3.5)
+    S.anim("juno", lambda u, t: stand((0.95, 0.2, 0), heading(-0.95, 1.25), "happy", t))
+    camlerp(S, (2.2, -1.7, 1.05), (2.1, -1.55, 1.0), (0.9, 0.45, 0.75), (0.9, 0.45, 0.75), 28, 3.5)
 
 
 # ---------------------------------------------------------------- 23-27 by the canal at sunset (crack set-up)
