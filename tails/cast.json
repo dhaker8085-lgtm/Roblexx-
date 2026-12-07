@@ -1,0 +1,873 @@
+{
+ "hero_overrides": {},
+ "cast": [
+  {
+   "name": "juno",
+   "role": "new girl, fluffiest fox tail, believes Pip",
+   "face": "girl",
+   "iris": [
+    80,
+    170,
+    110
+   ],
+   "lash": true,
+   "skin": "tan",
+   "shirt": [
+    175,
+    140,
+    225
+   ],
+   "pants": [
+    250,
+    250,
+    250
+   ],
+   "shoes": [
+    90,
+    70,
+    150
+   ],
+   "sleeves": "short",
+   "hair": "long",
+   "hair_col": [
+    235,
+    115,
+    45
+   ],
+   "scale": 0.85,
+   "extras": [
+    "skirt",
+    "bow"
+   ],
+   "tail": "fox",
+   "ear_col": [
+    240,
+    125,
+    50
+   ]
+  },
+  {
+   "name": "teacher",
+   "role": "teacher",
+   "face": "adult",
+   "skin": "fair",
+   "shirt": [
+    90,
+    140,
+    110
+   ],
+   "pants": [
+    70,
+    60,
+    60
+   ],
+   "sleeves": "long",
+   "hair": "bob",
+   "hair_col": [
+    60,
+    40,
+    30
+   ],
+   "scale": 1.05,
+   "extras": [
+    "glasses",
+    "cardigan"
+   ],
+   "tail": "cat",
+   "ear_col": [
+    60,
+    40,
+    30
+   ]
+  },
+  {
+   "name": "gran",
+   "role": "grandma",
+   "face": "adult",
+   "skin": "pale",
+   "shirt": [
+    170,
+    140,
+    200
+   ],
+   "pants": [
+    120,
+    100,
+    150
+   ],
+   "shoes": [
+    90,
+    60,
+    50
+   ],
+   "sleeves": "long",
+   "hair": "bun_grey",
+   "hair_col": [
+    225,
+    225,
+    230
+   ],
+   "scale": 0.92,
+   "extras": [
+    "glasses",
+    "skirt",
+    "cardigan"
+   ],
+   "tail": "cat",
+   "ear_col": [
+    235,
+    235,
+    240
+   ]
+  },
+  {
+   "name": "baker",
+   "role": "baker",
+   "face": "adult",
+   "skin": "brown",
+   "shirt": [
+    250,
+    250,
+    250
+   ],
+   "pants": [
+    90,
+    90,
+    100
+   ],
+   "sleeves": "long",
+   "hair": "bald",
+   "hair_col": [
+    40,
+    30,
+    25
+   ],
+   "scale": 1.05,
+   "extras": [
+    "coat"
+   ],
+   "tail": "dog",
+   "ear_col": [
+    150,
+    100,
+    60
+   ]
+  },
+  {
+   "name": "rex",
+   "role": "kid who skipped homework, mocks Pip",
+   "face": "kid",
+   "skin": "tan",
+   "shirt": [
+    60,
+    150,
+    80
+   ],
+   "pants": [
+    40,
+    45,
+    60
+   ],
+   "hair": "short",
+   "hair_col": [
+    35,
+    25,
+    20
+   ],
+   "scale": 0.9,
+   "extras": [
+    "capback"
+   ],
+   "tail": "dog",
+   "ear_col": [
+    90,
+    60,
+    40
+   ]
+  },
+  {
+   "name": "mia",
+   "role": "kid, mocks Pip",
+   "face": "kidg",
+   "skin": "brown",
+   "shirt": [
+    60,
+    120,
+    220
+   ],
+   "pants": [
+    220,
+    220,
+    230
+   ],
+   "hair": "pony",
+   "hair_col": [
+    40,
+    25,
+    20
+   ],
+   "scale": 0.82,
+   "tail": "cat",
+   "ear_col": [
+    40,
+    30,
+    30
+   ]
+  },
+  {
+   "name": "sam",
+   "role": "kid faking sick",
+   "face": "kid",
+   "skin": "light",
+   "shirt": [
+    230,
+    70,
+    70
+   ],
+   "pants": [
+    60,
+    70,
+    110
+   ],
+   "hair": "curly",
+   "hair_col": [
+    150,
+    80,
+    40
+   ],
+   "scale": 0.85,
+   "tail": "fox",
+   "ear_col": [
+    200,
+    120,
+    60
+   ]
+  },
+  {
+   "name": "mom",
+   "role": "Sam's mom",
+   "face": "adult",
+   "skin": "light",
+   "shirt": [
+    80,
+    140,
+    170
+   ],
+   "pants": [
+    55,
+    55,
+    65
+   ],
+   "sleeves": "long",
+   "hair": "pony",
+   "hair_col": [
+    150,
+    80,
+    40
+   ],
+   "scale": 1.05,
+   "tail": "fox",
+   "ear_col": [
+    200,
+    120,
+    60
+   ]
+  },
+  {
+   "name": "k0",
+   "role": "kid",
+   "face": "kid",
+   "skin": "light",
+   "shirt": [
+    240,
+    150,
+    60
+   ],
+   "pants": [
+    60,
+    80,
+    120
+   ],
+   "sleeves": "short",
+   "hair": "short",
+   "hair_col": [
+    30,
+    25,
+    20
+   ],
+   "scale": 0.85,
+   "extras": [],
+   "tail": "cat",
+   "ear_col": [
+    30,
+    30,
+    35
+   ]
+  },
+  {
+   "name": "k1",
+   "role": "kid",
+   "face": "kidg",
+   "skin": "tan",
+   "shirt": [
+    100,
+    200,
+    200
+   ],
+   "pants": [
+    50,
+    55,
+    70
+   ],
+   "sleeves": "long",
+   "hair": "bob",
+   "hair_col": [
+    200,
+    140,
+    60
+   ],
+   "scale": 0.85,
+   "extras": [
+    "skirt"
+   ],
+   "tail": "dog",
+   "ear_col": [
+    240,
+    240,
+    240
+   ]
+  },
+  {
+   "name": "k2",
+   "role": "kid",
+   "face": "kid",
+   "skin": "brown",
+   "shirt": [
+    200,
+    90,
+    140
+   ],
+   "pants": [
+    60,
+    80,
+    120
+   ],
+   "sleeves": "short",
+   "hair": "swoop",
+   "hair_col": [
+    90,
+    50,
+    30
+   ],
+   "scale": 0.85,
+   "extras": [],
+   "tail": "fox",
+   "ear_col": [
+    150,
+    100,
+    60
+   ]
+  },
+  {
+   "name": "k3",
+   "role": "kid",
+   "face": "kidg",
+   "skin": "fair",
+   "shirt": [
+    120,
+    180,
+    90
+   ],
+   "pants": [
+    50,
+    55,
+    70
+   ],
+   "sleeves": "long",
+   "hair": "long",
+   "hair_col": [
+    240,
+    210,
+    130
+   ],
+   "scale": 0.85,
+   "extras": [
+    "skirt"
+   ],
+   "tail": "cat",
+   "ear_col": [
+    230,
+    130,
+    60
+   ]
+  },
+  {
+   "name": "k4",
+   "role": "kid",
+   "face": "kidg",
+   "skin": "dark",
+   "shirt": [
+    250,
+    220,
+    90
+   ],
+   "pants": [
+    60,
+    80,
+    120
+   ],
+   "sleeves": "short",
+   "hair": "pony",
+   "hair_col": [
+    20,
+    20,
+    25
+   ],
+   "scale": 0.85,
+   "extras": [
+    "skirt"
+   ],
+   "tail": "dog",
+   "ear_col": [
+    90,
+    90,
+    95
+   ]
+  },
+  {
+   "name": "k5",
+   "role": "kid",
+   "face": "kid",
+   "skin": "light",
+   "shirt": [
+    90,
+    110,
+    200
+   ],
+   "pants": [
+    50,
+    55,
+    70
+   ],
+   "sleeves": "long",
+   "hair": "curly",
+   "hair_col": [
+    160,
+    60,
+    40
+   ],
+   "scale": 0.85,
+   "extras": [],
+   "tail": "fox",
+   "ear_col": [
+    200,
+    170,
+    120
+   ]
+  },
+  {
+   "name": "k6",
+   "role": "kid",
+   "face": "kid",
+   "skin": "tan",
+   "shirt": [
+    220,
+    120,
+    120
+   ],
+   "pants": [
+    60,
+    80,
+    120
+   ],
+   "sleeves": "short",
+   "hair": "short",
+   "hair_col": [
+    60,
+    40,
+    30
+   ],
+   "scale": 0.85,
+   "extras": [],
+   "tail": "cat",
+   "ear_col": [
+    60,
+    40,
+    30
+   ]
+  },
+  {
+   "name": "k7",
+   "role": "kid",
+   "face": "kidg",
+   "skin": "pale",
+   "shirt": [
+    160,
+    120,
+    210
+   ],
+   "pants": [
+    50,
+    55,
+    70
+   ],
+   "sleeves": "long",
+   "hair": "bob",
+   "hair_col": [
+    230,
+    230,
+    235
+   ],
+   "scale": 0.85,
+   "extras": [
+    "skirt"
+   ],
+   "tail": "dog",
+   "ear_col": [
+    30,
+    30,
+    35
+   ]
+  },
+  {
+   "name": "lk0",
+   "role": "little kid",
+   "face": "kid",
+   "skin": "fair",
+   "shirt": [
+    250,
+    200,
+    80
+   ],
+   "pants": [
+    70,
+    80,
+    120
+   ],
+   "hair": "short",
+   "hair_col": [
+    90,
+    50,
+    30
+   ],
+   "scale": 0.55,
+   "extras": [
+    "backpack"
+   ],
+   "tail": "dog",
+   "ear_col": [
+    230,
+    130,
+    60
+   ]
+  },
+  {
+   "name": "lk1",
+   "role": "little kid",
+   "face": "kidg",
+   "skin": "brown",
+   "shirt": [
+    120,
+    200,
+    250
+   ],
+   "pants": [
+    70,
+    80,
+    120
+   ],
+   "hair": "buns",
+   "hair_col": [
+    240,
+    210,
+    130
+   ],
+   "scale": 0.55,
+   "extras": [
+    "backpack"
+   ],
+   "tail": "fox",
+   "ear_col": [
+    90,
+    90,
+    95
+   ]
+  },
+  {
+   "name": "lk2",
+   "role": "little kid",
+   "face": "kidg",
+   "skin": "light",
+   "shirt": [
+    250,
+    140,
+    170
+   ],
+   "pants": [
+    70,
+    80,
+    120
+   ],
+   "hair": "bob",
+   "hair_col": [
+    20,
+    20,
+    25
+   ],
+   "scale": 0.55,
+   "extras": [
+    "backpack"
+   ],
+   "tail": "cat",
+   "ear_col": [
+    200,
+    170,
+    120
+   ]
+  },
+  {
+   "name": "lk3",
+   "role": "little kid",
+   "face": "kid",
+   "skin": "dark",
+   "shirt": [
+    150,
+    220,
+    120
+   ],
+   "pants": [
+    70,
+    80,
+    120
+   ],
+   "hair": "curly",
+   "hair_col": [
+    160,
+    60,
+    40
+   ],
+   "scale": 0.55,
+   "extras": [
+    "backpack"
+   ],
+   "tail": "dog",
+   "ear_col": [
+    60,
+    40,
+    30
+   ]
+  },
+  {
+   "name": "lk4",
+   "role": "little kid",
+   "face": "kidg",
+   "skin": "tan",
+   "shirt": [
+    230,
+    120,
+    80
+   ],
+   "pants": [
+    70,
+    80,
+    120
+   ],
+   "hair": "pony",
+   "hair_col": [
+    60,
+    40,
+    30
+   ],
+   "scale": 0.55,
+   "extras": [
+    "backpack"
+   ],
+   "tail": "fox",
+   "ear_col": [
+    30,
+    30,
+    35
+   ]
+  },
+  {
+   "name": "a0",
+   "role": "townsperson",
+   "face": "adult",
+   "skin": "light",
+   "shirt": [
+    150,
+    60,
+    60
+   ],
+   "pants": [
+    55,
+    55,
+    65
+   ],
+   "sleeves": "long",
+   "hair": "short",
+   "hair_col": [
+    20,
+    20,
+    25
+   ],
+   "scale": 1.05,
+   "tail": "fox",
+   "ear_col": [
+    240,
+    240,
+    240
+   ]
+  },
+  {
+   "name": "a1",
+   "role": "townsperson",
+   "face": "adult",
+   "skin": "brown",
+   "shirt": [
+    70,
+    120,
+    90
+   ],
+   "pants": [
+    55,
+    55,
+    65
+   ],
+   "sleeves": "long",
+   "hair": "long",
+   "hair_col": [
+    160,
+    60,
+    40
+   ],
+   "scale": 1.05,
+   "tail": "cat",
+   "ear_col": [
+    150,
+    100,
+    60
+   ]
+  },
+  {
+   "name": "a2",
+   "role": "townsperson",
+   "face": "adult",
+   "skin": "tan",
+   "shirt": [
+    200,
+    170,
+    100
+   ],
+   "pants": [
+    55,
+    55,
+    65
+   ],
+   "sleeves": "long",
+   "hair": "bald",
+   "hair_col": [
+    60,
+    40,
+    30
+   ],
+   "scale": 1.05,
+   "tail": "dog",
+   "ear_col": [
+    230,
+    130,
+    60
+   ]
+  },
+  {
+   "name": "a3",
+   "role": "townsperson",
+   "face": "adult",
+   "skin": "fair",
+   "shirt": [
+    90,
+    90,
+    150
+   ],
+   "pants": [
+    55,
+    55,
+    65
+   ],
+   "sleeves": "long",
+   "hair": "bob",
+   "hair_col": [
+    230,
+    230,
+    235
+   ],
+   "scale": 1.05,
+   "tail": "fox",
+   "ear_col": [
+    90,
+    90,
+    95
+   ]
+  },
+  {
+   "name": "a4",
+   "role": "townsperson",
+   "face": "adult",
+   "skin": "dark",
+   "shirt": [
+    170,
+    110,
+    160
+   ],
+   "pants": [
+    55,
+    55,
+    65
+   ],
+   "sleeves": "long",
+   "hair": "swoop",
+   "hair_col": [
+    30,
+    25,
+    20
+   ],
+   "scale": 1.05,
+   "tail": "cat",
+   "ear_col": [
+    200,
+    170,
+    120
+   ]
+  },
+  {
+   "name": "a5",
+   "role": "townsperson",
+   "face": "adult",
+   "skin": "light",
+   "shirt": [
+    80,
+    140,
+    170
+   ],
+   "pants": [
+    55,
+    55,
+    65
+   ],
+   "sleeves": "long",
+   "hair": "cap",
+   "hair_col": [
+    200,
+    140,
+    60
+   ],
+   "scale": 1.05,
+   "tail": "dog",
+   "ear_col": [
+    60,
+    40,
+    30
+   ]
+  }
+ ]
+}
