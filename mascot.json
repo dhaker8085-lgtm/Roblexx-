@@ -1,0 +1,18 @@
+{
+  "name": "hero",
+  "display_name": "Pip",
+  "face": "hero",
+  "iris": [60, 150, 210],
+  "lash": false,
+  "skin": "light",
+  "shirt": [245, 185, 40],
+  "pants": [70, 80, 100],
+  "shoes": [210, 50, 45],
+  "sleeves": "long",
+  "hair": "spiky",
+  "hair_col": [30, 40, 90],
+  "scale": 0.85,
+  "extras": ["goggles", "toolbelt", "hood"],
+  "personality": "curious, kind, a little clumsy; builder and fixer; narrates every short in first person",
+  "voice_note": "young energetic male narrator"
+}

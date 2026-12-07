@@ -1,0 +1,11 @@
+{
+  "voice": {
+    "engine": "edge",
+    "voice": "en-US-AndrewNeural",
+    "rate": "+6%"
+  },
+  "channel": "",
+  "blender": "/usr/local/bin/blender",
+  "mascot": "mascot.json",
+  "samples": 24
+}
