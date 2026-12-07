@@ -15,3 +15,8 @@ These override the skill's defaults for voice and music. Follow them in every Sh
 - At **Step 6**, after `audio.py "<P>"` and before `compose.py "<P>"`, run `python tools/bg_music.py "<P>" --ws "<WS>"`.
   It replaces the code-made music with this track (looped, -16 LUFS, fade in/out). compose.py ducks it under the voice; SFX stay.
 - The `music` moods in story.json then do nothing; still fill `sfx`.
+
+## Cloud sessions
+- The environment's setup script runs `tools/cloud_setup.sh` (Blender 4.2 as the `bpy` module behind a `blender` wrapper, CPU/EEVEE,
+  plus Python deps with `av<16` for faster-whisper). If `blender` is missing, run `bash tools/cloud_setup.sh` once.
+- No GPU here: renders are slow (CPU). ai33_voice.py uses the small.en Whisper model on CPU and checks every ai33 chunk by ear.
