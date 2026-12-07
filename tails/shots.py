@@ -21,12 +21,12 @@ def kid_walk(n, t, dur, a, b, face="happy", **kw):
 
 
 # ---------------------------------------------------------------- 1 the rule
-@shot(0.0, "rule", focus=["k0", "k1"])
+@shot(0.0, "rule", focus=["k0"])
 def s01(S):
     S.mood = "day"
     S.anim("k0", lambda u, t: merge(stand((-6.5, -20.0, 0), 165, "cheeky", t), talk(t), wag(t)))
     S.anim("k1", lambda u, t: stand((-6.2, -21.5, 0), -15, "smug", t, aLf=60, aRf=60, aLs=-30, aRs=-30))
-    camlerp(S, (-4.1, -17.2, 1.15), (-4.4, -17.8, 1.1), (-6.4, -20.6, 0.85), (-6.4, -20.8, 0.95), 28, 4)
+    camlerp(S, (-4.4, -22.9, 1.15), (-4.6, -22.6, 1.1), (-6.4, -20.4, 0.85), (-6.4, -20.5, 0.95), 28, 4)
 
 
 @shot(2.86, "everyone", focus=[])
@@ -90,15 +90,15 @@ PIP_HOME = (-6.3, 0.0, 0)
 @shot(16.24, "pip_name", focus=["hero"])
 def s08(S):
     S.mood = "day"
-    S.anim("hero", lambda u, t: merge(stand(PIP_HOME, 115, "joy", t), wave(t)))
-    camlerp(S, (-3.7, -3.3, 1.4), (-4.0, -2.9, 1.4), head_pos(PIP_HOME), head_pos(PIP_HOME), 32, 3.2)
+    S.anim("hero", lambda u, t: merge(stand(PIP_HOME, 5, "joy", t), wave(t)))
+    camlerp(S, (-6.6, -3.4, 1.45), (-6.55, -3.0, 1.42), head_pos(PIP_HOME), head_pos(PIP_HOME), 32, 3.2)
 
 
 @shot(17.74, "no_tail", focus=["hero"])
 def s09(S):
     S.mood = "day"
     S.anim("hero", lambda u, t: stand(PIP_HOME, 70, "sad", t, twist=-35, hyaw=-55, aLs=20, aRs=20))
-    camlerp(S, (-8.1, -1.9, 1.15), (-8.0, -1.6, 1.05), (-6.3, 0.0, 0.85), (-6.3, 0.0, 0.8), 30, 3.5)
+    camlerp(S, (-8.0, 1.0, 1.15), (-7.9, 0.8, 1.05), (-6.3, 0.0, 0.85), (-6.3, 0.0, 0.8), 30, 3.5)
 
 
 @shot(19.66, "not_little", focus=["hero"])
@@ -164,12 +164,12 @@ def s16(S):
     camlerp(S, (-6.2, -8.2, 1.4), (-6.25, -8.45, 1.38), head_pos(JUNO_ST), head_pos(JUNO_ST), 40, 2.8)
 
 
-@shot(32.12, "fluffy_tail", focus=["juno", "hero"])
+@shot(32.12, "fluffy_tail", focus=["juno"])
 def s17(S):
     S.mood = "day"
     S.anim("juno", lambda u, t: stand(JUNO_ST, 180, "happy", t))
-    S.anim("hero", lambda u, t: stand((-6.0, -8.9, 0), -50, "love", t))
-    camlerp(S, (-8.4, -10.9, 1.0), (-8.3, -10.7, 1.0), (-6.3, -9.6, 1.0), (-6.3, -9.55, 1.05), 24, 3.5)
+    S.anim("hero", lambda u, t: stand((-5.7, -8.7, 0), -40, "love", t))
+    camlerp(S, (-7.7, -12.4, 0.95), (-7.6, -12.2, 0.95), (-6.2, -9.5, 0.9), (-6.2, -9.4, 0.95), 24, 3.5)
 
 
 # ---------------------------------------------------------------- 18-22 classroom
@@ -213,12 +213,12 @@ def s21(S):
     camlerp(S, (1.2, -0.8, 1.28), (1.25, -0.65, 1.26), (1.75, 1.45, 1.0), (1.75, 1.45, 1.0), 38, 2.8)
 
 
-@shot(42.78, "tail_still", focus=["juno"])
+@shot(42.78, "tail_still", focus=[])
 def s22(S):
     S.inroom("classroom"); S.mood = "day"
     S.anim("hero", lambda u, t: pip_sit("joy", t, hyaw=30))
     S.anim("juno", lambda u, t: sit(JUNO_DESK, -30, "happy", t))
-    camlerp(S, (2.85, 0.1, 0.85), (2.8, 0.25, 0.9), (1.75, 1.7, 0.65), (1.75, 1.7, 0.7), 30, 3.5)
+    camlerp(S, (0.9, 1.05, 0.65), (0.95, 1.1, 0.68), (1.8, 1.8, 0.5), (1.8, 1.8, 0.55), 28, 3.5)
 
 
 # ---------------------------------------------------------------- 23-27 by the canal at sunset (crack set-up)
@@ -270,7 +270,7 @@ def s27(S):
     S.mood = "rise"
     S.anim("hero", lambda u, t: seat(PIP_SEAT, "love", t, hyaw=-30))
     S.anim("juno", lambda u, t: seat(JUNO_SEAT, "happy", t, hyaw=30))
-    camlerp(S, (-6.3, -4.9, 0.65), (-6.2, -4.7, 0.7), (-5.0, -3.2, 0.4), (-5.0, -3.1, 0.45), 32, 3.5)
+    camlerp(S, (-6.7, -5.4, 0.95), (-6.6, -5.2, 0.95), (-5.0, -3.1, 0.5), (-5.0, -3.0, 0.55), 28, 3.5)
 
 
 # ---------------------------------------------------------------- 28-32 the storm
@@ -285,7 +285,7 @@ def s29(S):
     S.mood = "storm"; S.flashes = [1.2]
     S.anim("a0", lambda u, t: merge(walk_to(t, 2.0, (-6.2, -13.5, 0), (-6.2, -11.8, 0), "scared", 0.6), {"lean": 24, "aLf": 120, "aRf": 120}))
     S.anim("a2", lambda u, t: merge(walk_to(t, 2.0, (-7.4, -15.2, 0), (-7.4, -13.6, 0), "worried", 0.6), {"lean": 24, "aLf": 70, "aRf": 70}))
-    camlerp(S, (-3.9, -11.9, 1.4), (-4.0, -12.3, 1.4), (-6.7, -12.9, 1.2), (-6.7, -12.6, 1.2), 26, 4, shake=0.01)
+    camlerp(S, (-3.3, -11.6, 1.5), (-3.4, -11.9, 1.5), (-6.8, -13.2, 1.1), (-6.8, -12.9, 1.1), 24, 4, shake=0.01)
 
 
 @shot(60.94, "canal_rises", focus=[])
@@ -329,7 +329,7 @@ def crossing(S, t0, speed=0.75, face="happy", skip=()):
 @shot(64.78, "crossing", focus=[])
 def s32(S):
     S.mood = "storm"; flood_high(S); S.flashes = [1.8]
-    crossing(S, 0.0, face="worried")
+    crossing(S, 4.0, face="worried")
     camlerp(S, (1.0, -9.0, 2.6), (0.6, -8.0, 2.3), (1.5, 0.0, 1.2), (1.0, 0.0, 1.3), 24, 8)
 
 
@@ -340,8 +340,8 @@ PIP_BANK = (-4.9, -2.3, EDGE_Z)
 @shot(67.54, "look_down", focus=["hero"])
 def s33(S):
     S.mood = "storm"; flood_high(S)
-    S.anim("hero", lambda u, t: stand(PIP_BANK, heading(1, 0.5), "shock", t, hnod=-18, lean=10))
-    camlerp(S, (-3.6, -4.3, 1.55), (-3.75, -4.1, 1.5), head_pos(PIP_BANK), head_pos(PIP_BANK), 32, 3.2)
+    S.anim("hero", lambda u, t: stand(PIP_BANK, heading(1, 0.3), "shock", t, hnod=-18, lean=10))
+    camlerp(S, (-3.2, -2.9, 1.95), (-3.3, -2.85, 1.9), head_pos(PIP_BANK), head_pos(PIP_BANK), 34, 3.2)
 
 
 @shot(68.66, "huge_crack", focus=[])
@@ -353,15 +353,15 @@ def s34(S):
 @shot(70.86, "stop", focus=["hero"])
 def s35(S):
     S.mood = "storm"; flood_high(S); S.show("crack_b", "crack_b2")
-    crossing(S, 3.0)
+    crossing(S, 6.0)
     S.anim("hero", lambda u, t: merge(stand(PIP_BANK, heading(1, 0.9), "shock", t), {"aLs": 150, "aRs": 150, "aLt": 25 * math.sin(t * 10), "aRt": -25 * math.sin(t * 10)}, talk(t)))
-    camlerp(S, (-3.7, -4.6, 0.95), (-3.85, -4.3, 1.0), head_pos(PIP_BANK), head_pos(PIP_BANK), 30, 3.5, shake=0.015)
+    camlerp(S, (-3.0, -1.9, 1.3), (-3.1, -1.95, 1.32), head_pos(PIP_BANK), head_pos(PIP_BANK), 30, 3.5, shake=0.015)
 
 
 @shot(72.48, "breaking", focus=["hero"])
 def s36(S):
     S.mood = "storm"; flood_high(S); S.show("crack_b", "crack_b2"); S.flashes = [0.7]
-    crossing(S, 4.6)
+    crossing(S, 7.6)
     S.anim("hero", lambda u, t: merge(stand(PIP_BANK, heading(1, 0.8), "scared", t), {"aLs": 150, "aRs": 150, "aLt": 25 * math.sin(t * 10), "aRt": -25 * math.sin(t * 10)}, talk(t)))
     camlerp(S, (-1.0, -7.6, 1.9), (-1.2, -7.1, 1.85), (-3.6, -1.4, 1.0), (-3.6, -1.4, 1.0), 22, 8)
 
@@ -369,7 +369,7 @@ def s36(S):
 @shot(74.08, "nobody_slowed", focus=[])
 def s37(S):
     S.mood = "storm"; flood_high(S)
-    crossing(S, 6.2, face="neutral")
+    crossing(S, 9.2, face="neutral")
     camlerp(S, (-6.9, 0.35, 1.75), (-6.7, 0.3, 1.7), (1.0, 0.0, 1.3), (0.5, 0.0, 1.3), 26, 6)
 
 
@@ -407,7 +407,7 @@ def s40(S):
 @shot(82.08, "little_kids", focus=["lk3"])
 def s41(S):
     S.mood = "storm"; flood_high(S); S.show("crack_deck")
-    crossing(S, 9.2, face="neutral", skip=("rex", "mia"))
+    crossing(S, 11.0, face="neutral", skip=("rex", "mia"))
     camlerp(S, (-5.6, 0.3, 1.45), (-5.4, 0.3, 1.4), (-0.5, 0.0, 0.9), (-0.7, 0.0, 0.9), 26, 4)
 
 
@@ -438,7 +438,7 @@ def s43(S):
     S.mood = "storm"; flood_high(S); S.flashes = [2.2]
     S.anim("juno", lambda u, t: merge(juno_rail(t, "angry"), {"aLs": 140, "aRs": 140}, talk(t)))
     hz = rail_z(JX) + 1.27
-    camlerp(S, (-2.5, -3.7, 1.25), (-2.6, -3.5, 1.3), (JX, RAIL_Y, hz), (JX, RAIL_Y, hz), 30, 3.5)
+    camlerp(S, (JX + 2.2, -2.7, hz - 0.1), (JX + 2.0, -2.6, hz - 0.05), (JX, RAIL_Y, hz), (JX, RAIL_Y, hz), 30, 3.5)
 
 
 @shot(88.48, "look_tail", focus=["juno"])
@@ -554,7 +554,7 @@ def s52(S):
     for i, (n, x, y) in enumerate(crowd):
         face = "joy" if n in ("hero", "juno") else ("shock" if i % 2 else "happy")
         S.anim(n, (lambda n, x, y, face: lambda u, t: stand((x, y, 0), heading(-x, -y * 0.3), face, t))(n, x, y, face))
-    camlerp(S, (0.0, -14.0, 5.0), (0.0, -12.0, 4.3), (0.0, 0.0, 0.3), (0.0, 0.0, 0.5), 22, 10)
+    camlerp(S, (-3.0, -8.0, 2.4), (-3.2, -7.4, 2.2), (-5.8, -1.0, 1.0), (-5.6, -0.8, 1.0), 22, 8)
 
 
 PIP_TALK = (-6.5, -20.0, 0)
@@ -569,13 +569,13 @@ def s53(S):
     camlerp(S, (-6.6, -24.4, 1.35), (-6.6, -23.8, 1.3), (-6.5, -19.0, 1.05), (-6.5, -19.6, 1.1), 28, 4)
 
 
-@shot(104.22, "listen", focus=["hero", "k0"])
+@shot(104.22, "listen", focus=["hero"])
 def s54(S):
     S.mood = "day"
     S.anim("hero", lambda u, t: merge(stand(PIP_TALK, 180, "happy", t), talk(t)))
-    for i, (n, x) in enumerate([("k0", -7.3), ("k1", -6.5), ("k2", -5.7)]):
-        S.anim(n, (lambda n, x, i: lambda u, t: stand((x, -18.4, 0), heading(-6.5 - x, -1.6), "happy", t, hnod=5 * math.sin(t * 4 + i)))(n, x, i))
-    camlerp(S, (-8.2, -16.5, 2.0), (-8.1, -16.9, 1.95), head_pos(PIP_TALK), head_pos(PIP_TALK), 28, 4)
+    for i, (n, x) in enumerate([("k0", -7.6), ("k1", -5.4), ("k2", -8.1)]):
+        S.anim(n, (lambda n, x, i: lambda u, t: stand((x, -18.3 - (0.9 if x < -8 else 0), 0), heading(-6.5 - x, -1.6), "happy", t, hnod=5 * math.sin(t * 4 + i)))(n, x, i))
+    camlerp(S, (-6.5, -16.4, 1.7), (-6.5, -16.8, 1.65), head_pos(PIP_TALK), head_pos(PIP_TALK), 28, 4)
 
 
 @shot(105.3, "still_sits", focus=["hero", "juno"])
@@ -590,7 +590,7 @@ def s55(S):
 def s56(S):
     S.mood = "rise"
     S.anim("hero", lambda u, t: stand(PIP_HOME, 70, "happy", t, twist=-35, hyaw=-55, aLs=30, aRs=30))
-    camlerp(S, (-8.1, -1.9, 1.15), (-8.0, -1.6, 1.05), (-6.3, 0.0, 0.85), (-6.3, 0.0, 0.85), 30, 3.5)
+    camlerp(S, (-8.0, 1.0, 1.15), (-7.9, 0.8, 1.05), (-6.3, 0.0, 0.85), (-6.3, 0.0, 0.85), 30, 3.5)
 
 
 @shot(109.14, "truth_needs_none", focus=["hero", "juno"])
