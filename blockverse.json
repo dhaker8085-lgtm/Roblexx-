@@ -1,8 +1,9 @@
 {
   "voice": {
-    "engine": "edge",
-    "voice": "en-US-AndrewNeural",
-    "rate": "+6%"
+    "engine": "ai33",
+    "voice": "elevenlabs_TX3LPaxmHKxFdv7VOQHJ",
+    "speed": 1.0,
+    "how": "engine voice.py has no ai33 mode: run  python tools/ai33_voice.py <P> --ws <WS>  (records with ai33.pro, then voice.py --engine import)"
   },
   "channel": "",
   "blender": "/usr/local/bin/blender",
