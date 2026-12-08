@@ -1,173 +1,173 @@
 {
-  "title": "Tails Can't Lie 🦊",
-  "slug": "tails",
-  "logline": "Everyone's tail wags when they lie; Pip has no tail so nobody believes him, until new girl Juno's still tail proves his warning and saves the school kids on a breaking bridge.",
-  "world_rule": "everyone is born with a tail that wags whenever they lie",
-  "world": {
-    "preset": "canal",
-    "landmark": {
-      "type": "school",
-      "sign": "SCHOOL"
-    },
-    "hero_house": true,
-    "rooms": [
-      "bedroom",
-      "classroom"
-    ],
-    "seed": 42
+ "title": "Tails Can't Lie \ud83e\udd8a",
+ "slug": "tails",
+ "logline": "Everyone's tail wags when they lie; Pip has no tail so nobody believes him, until new girl Juno's still tail proves his warning and saves the school kids on a breaking bridge.",
+ "world_rule": "everyone is born with a tail that wags whenever they lie",
+ "world": {
+  "preset": "canal",
+  "landmark": {
+   "type": "school",
+   "sign": "SCHOOL"
   },
-  "music": [
-    {
-      "t": 0,
-      "mood": "hope"
-    },
-    {
-      "t": 56.86,
-      "mood": "tense"
-    },
-    {
-      "t": 83.88,
-      "mood": "suspense"
-    },
-    {
-      "t": 100.84,
-      "mood": "triumph"
-    }
+  "hero_house": true,
+  "rooms": [
+   "bedroom",
+   "classroom"
   ],
-  "sfx": [
-    {
-      "t": 0.9,
-      "type": "pop",
-      "gain": 0.4
-    },
-    {
-      "t": 12.7,
-      "type": "laugh",
-      "gain": 0.35
-    },
-    {
-      "t": 21.2,
-      "type": "laugh",
-      "gain": 0.35
-    },
-    {
-      "t": 25.9,
-      "type": "ding",
-      "gain": 0.4
-    },
-    {
-      "t0": 28.7,
-      "t1": 30.7,
-      "type": "steps",
-      "gap": 0.38
-    },
-    {
-      "t": 31.0,
-      "type": "sparkle",
-      "gain": 0.4
-    },
-    {
-      "t": 48.3,
-      "type": "crack",
-      "gain": 0.3
-    },
-    {
-      "t0": 56.86,
-      "t1": 100.84,
-      "type": "storm"
-    },
-    {
-      "t": 57.36,
-      "type": "thunder"
-    },
-    {
-      "t": 60.2,
-      "type": "thunder",
-      "gain": 0.4
-    },
-    {
-      "t0": 63.4,
-      "t1": 66.5,
-      "type": "steps",
-      "gap": 0.3
-    },
-    {
-      "t": 68.9,
-      "type": "crack",
-      "gain": 0.7
-    },
-    {
-      "t": 72.6,
-      "type": "thunder",
-      "gain": 0.5
-    },
-    {
-      "t": 76.6,
-      "type": "laugh",
-      "gain": 0.5
-    },
-    {
-      "t": 80.9,
-      "type": "crack",
-      "gain": 0.9
-    },
-    {
-      "t": 81.1,
-      "type": "rumble"
-    },
-    {
-      "t": 84.0,
-      "type": "whoosh"
-    },
-    {
-      "t": 85.6,
-      "type": "thunder",
-      "gain": 0.4
-    },
-    {
-      "t0": 92.7,
-      "t1": 97.4,
-      "type": "steps",
-      "gap": 0.25
-    },
-    {
-      "t": 97.9,
-      "type": "whoosh"
-    },
-    {
-      "t": 98.95,
-      "type": "snap",
-      "gain": 0.9
-    },
-    {
-      "t": 99.4,
-      "type": "boom"
-    },
-    {
-      "t": 99.9,
-      "type": "splash",
-      "gain": 0.9
-    },
-    {
-      "t": 101.0,
-      "type": "cheer",
-      "gain": 0.6
-    },
-    {
-      "t": 109.3,
-      "type": "sparkle",
-      "gain": 0.4
-    }
-  ],
-  "overlays": [
-    {
-      "type": "rain",
-      "t0": 56.86,
-      "t1": 100.84
-    }
-  ],
-  "always_visible": [],
-  "samples": 8,
-  "captions": true,
-  "end_t": 112.1
+  "seed": 42
+ },
+ "music": [
+  {
+   "t": 0,
+   "mood": "hope"
+  },
+  {
+   "t": 56.86,
+   "mood": "tense"
+  },
+  {
+   "t": 83.88,
+   "mood": "suspense"
+  },
+  {
+   "t": 100.84,
+   "mood": "triumph"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.9,
+   "type": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 12.7,
+   "type": "laugh",
+   "gain": 0.35
+  },
+  {
+   "t": 21.2,
+   "type": "laugh",
+   "gain": 0.35
+  },
+  {
+   "t": 25.9,
+   "type": "ding",
+   "gain": 0.4
+  },
+  {
+   "t0": 28.7,
+   "t1": 30.7,
+   "type": "steps",
+   "gap": 0.38
+  },
+  {
+   "t": 31.0,
+   "type": "sparkle",
+   "gain": 0.4
+  },
+  {
+   "t": 48.3,
+   "type": "crack",
+   "gain": 0.3
+  },
+  {
+   "t0": 56.86,
+   "t1": 100.84,
+   "type": "storm"
+  },
+  {
+   "t": 57.36,
+   "type": "thunder"
+  },
+  {
+   "t": 60.2,
+   "type": "thunder",
+   "gain": 0.4
+  },
+  {
+   "t0": 63.4,
+   "t1": 66.5,
+   "type": "steps",
+   "gap": 0.3
+  },
+  {
+   "t": 68.9,
+   "type": "crack",
+   "gain": 0.7
+  },
+  {
+   "t": 72.6,
+   "type": "thunder",
+   "gain": 0.5
+  },
+  {
+   "t": 76.6,
+   "type": "laugh",
+   "gain": 0.5
+  },
+  {
+   "t": 80.9,
+   "type": "crack",
+   "gain": 0.9
+  },
+  {
+   "t": 81.1,
+   "type": "rumble"
+  },
+  {
+   "t": 84.0,
+   "type": "whoosh"
+  },
+  {
+   "t": 85.6,
+   "type": "thunder",
+   "gain": 0.4
+  },
+  {
+   "t0": 92.7,
+   "t1": 97.4,
+   "type": "steps",
+   "gap": 0.25
+  },
+  {
+   "t": 97.9,
+   "type": "whoosh"
+  },
+  {
+   "t": 98.95,
+   "type": "snap",
+   "gain": 0.9
+  },
+  {
+   "t": 99.4,
+   "type": "boom"
+  },
+  {
+   "t": 99.9,
+   "type": "splash",
+   "gain": 0.9
+  },
+  {
+   "t": 101.0,
+   "type": "cheer",
+   "gain": 0.6
+  },
+  {
+   "t": 109.3,
+   "type": "sparkle",
+   "gain": 0.4
+  }
+ ],
+ "overlays": [
+  {
+   "type": "rain",
+   "t0": 56.86,
+   "t1": 100.84
+  }
+ ],
+ "always_visible": [],
+ "samples": 4,
+ "captions": true,
+ "end_t": 112.1
 }
