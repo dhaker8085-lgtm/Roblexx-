@@ -75,10 +75,11 @@ def s02(S):
 @shot(4.66, "sunshine", focus=["a0", "a1"])
 def s03(S):
     S.mood = "day"
-    S.anim("a0", lambda u, t: merge(stand((6.2, -6.0, 0), -135, "joy", t), wave(t)))
-    S.anim("a1", lambda u, t: merge(stand((7.1, -6.8, 0), -150, "happy", t), talk(t)))
-    S.anim("lk0", lambda u, t: merge(stand((6.6, -5.0, 0), -120, "laugh", t), cheer(t)))
-    camlerp(S, (3.6, -9.6, 1.0), (3.9, -9.2, 1.1), (6.6, -6.0, 1.7), (6.6, -6.0, 1.8), 26, 5)
+    C3 = (6.4, -10.6)
+    S.anim("a0", lambda u, t: merge(stand((6.0, -6.0, 0), face_to((6.0, -6.0), C3), "joy", t), wave(t)))
+    S.anim("a1", lambda u, t: merge(stand((7.1, -6.4, 0), face_to((7.1, -6.4), C3), "happy", t), talk(t)))
+    S.anim("lk0", lambda u, t: merge(stand((6.6, -7.2, 0), face_to((6.6, -7.2), C3), "laugh", t), cheer(t)))
+    camlerp(S, (6.4, -10.6, 1.2), (6.4, -10.1, 1.3), (6.6, -6.3, 1.8), (6.6, -6.3, 1.9), 26, 5)
 
 
 @shot(6.98, "thunder", focus=["teacher", "rex"])
@@ -86,7 +87,7 @@ def s04(S):
     S.inroom("classroom"); S.mood = "day"
     S.anim("teacher", lambda u, t: merge(stand((1.0, 2.2, 0), -95, "angry", t), point("R", 5), {"bob": 0.02 * math.sin(t * 20)}))
     S.anim("rex", lambda u, t: stand((-0.5, 2.2, 0), 90, "scared", t, **scared_pose(t)))
-    camlerp(S, (0.3, -2.2, 1.7), (0.3, -1.6, 1.75), (0.3, 2.1, 1.9), (0.3, 2.1, 1.95), 24, 5)
+    camlerp(S, (0.3, -1.3, 1.75), (0.3, -1.0, 1.75), (0.3, 2.2, 1.85), (0.3, 2.2, 1.9), 24, 4)
 
 
 @shot(9.92, "rainbow", focus=["grandpa"])
@@ -102,18 +103,18 @@ def s05(S):
 @shot(12.92, "crush", focus=["mia"])
 def s06(S):
     S.mood = "day"
-    S.anim("mia", lambda u, t: stand((6.3, 10.0, 0), 200, "blush", t, aLf=40, aRf=40, aLs=-30, aRs=-30))
+    S.anim("mia", lambda u, t: stand((6.3, 10.0, 0), face_to((6.3, 10.0), (5.3, 7.7)), "blush", t, aLf=40, aRf=40, aLs=-30, aRs=-30))
     S.anim("sam", lambda u, t: merge(walk_to(t, 2.6, (7.6, 6.5, 0), (7.6, 8.0, 0), "neutral")))
     camlerp(S, (5.2, 7.6, 1.45), (5.4, 8.0, 1.45), look((6.3, 10.0, 0)), look((6.3, 10.0, 0)), 30, 3.2)
 
 
-@shot(15.62, "party", focus=["k2", "k3"])
+@shot(15.62, "party", focus=["k3"])
 def s07(S):
     S.mood = "day"; S.show("party")
     names = ["k2", "k3", "k4", "k5", "a2", "lk3", "k6"]
     for i, n in enumerate(names):
         x, y = -6.0 + 0.95 * (i % 2) - 0.2 * i, -10.4 - 0.55 * i
-        S.anim(n, (lambda n, x, y, i: lambda u, t: merge(stand((x, y, 0), 110 + 25 * (i % 3), "joy", t), cheer(t, i)))(n, x, y, i))
+        S.anim(n, (lambda n, x, y, i: lambda u, t: merge(stand((x, y, 0), face_to((x, y), (-3.4, -16.6)) + 20 * (i % 3 - 1), "joy", t), cheer(t, i)))(n, x, y, i))
     camlerp(S, (-3.4, -16.6, 2.9), (-3.6, -15.6, 2.6), (-6.4, -12.0, 1.2), (-6.4, -12.0, 1.2), 22, 7)
 
 
@@ -277,7 +278,7 @@ def s26(S):
     names = ["k0", "k1", "k2", "a0", "k3"]
     for i, n in enumerate(names):
         x, y = 5.8 + 0.5 * i, -12.5 - 0.35 * i
-        S.anim(n, (lambda n, x, y, i: lambda u, t: stand((x, y, 0), 175, "scared", t + i, **scared_pose(t + i)))(n, x, y, i))
+        S.anim(n, (lambda n, x, y, i: lambda u, t: stand((x, y, 0), 5, "scared", t + i, **scared_pose(t + i)))(n, x, y, i))
     cloud_scale(S, names, 1.0, 0.45)
     camlerp(S, (6.8, -17.8, 1.2), (6.8, -17.4, 1.25), (6.8, -13.4, 1.9), (6.8, -13.4, 2.0), 24, 5)
 
@@ -410,7 +411,7 @@ def s40(S):
 def s41(S):
     S.mood = "storm"; S.show("bakery", "steam")
     S.objanim("bigcloud", lambda u, t: ((8.0, -20.0, 10.5), (0, 0, 0.1), True))
-    S.anim("baker", lambda u, t: merge(stand((6.3, -20.0, 0), 70, "shock", t), {"aLs": 40 + 100 * u, "aRs": 40 + 100 * u}))
+    S.anim("baker", lambda u, t: merge(stand((6.3, -20.0, 0), face_to((6.3, -20.0), (7.2, -16.8)), "shock", t), {"aLs": 40 + 100 * u, "aRs": 40 + 100 * u}))
     camlerp(S, (7.2, -16.8, 1.4), (7.2, -17.2, 1.45), (6.8, -20.5, 1.4), (6.8, -20.5, 1.5), 24, 5)
 
 
@@ -431,7 +432,7 @@ def s43(S):
     S.mood = "day"; S.show("party")
     for i, n in enumerate(["k0", "k1", "k2", "lk0", "lk1", "k3"]):
         x, y = -5.6 - 0.7 * (i % 3), -9.5 - 0.8 * i
-        S.anim(n, (lambda n, x, y, i: lambda u, t: merge(stand((x, y, 0), 60 + 40 * (i % 3), "laugh", t + i), cheer(t, i)))(n, x, y, i))
+        S.anim(n, (lambda n, x, y, i: lambda u, t: merge(stand((x, y, 0), face_to((x, y), (-3.2, -5.6)) + 25 * (i % 3 - 1), "laugh", t + i), cheer(t, i)))(n, x, y, i))
     camlerp(S, (-3.2, -5.6, 2.0), (-3.4, -6.2, 2.0), (-6.3, -11.8, 1.2), (-6.3, -11.8, 1.2), 22, 6)
 
 
@@ -439,8 +440,8 @@ def s43(S):
 def s44(S):
     S.mood = "day"
     p = (-6.6, 5.0, 0)
-    S.anim("grandpa", lambda u, t: merge(stand(p, 120, "laugh", t), cheer(t)))
-    S.anim("teacher", lambda u, t: merge(stand((-7.4, 6.2, 0), 130, "joy", t), cheer(t, 3)))
+    S.anim("grandpa", lambda u, t: merge(stand(p, face_to(p, (-4.4, 3.4)), "laugh", t), cheer(t)))
+    S.anim("teacher", lambda u, t: merge(stand((-7.4, 6.2, 0), face_to((-7.4, 6.2), (-4.4, 3.4)), "joy", t), cheer(t, 3)))
     camlerp(S, (-4.4, 3.4, 1.4), (-4.6, 3.7, 1.5), (-6.9, 5.5, 2.0), (-6.9, 5.5, 2.0), 26, 5)
 
 
@@ -456,6 +457,6 @@ def s45(S):
 def s46(S):
     S.mood = "rise"
     p = (6.5, -5.2, 0)
-    S.anim("hero", lambda u, t: merge(stand(p, -60, "happy", t), wave(t)))
-    S.anim("kiko", lambda u, t: stand((6.1, -6.0, 0), -60, "joy", t))
-    camlerp(S, (4.9, -4.4, 1.5), (3.2, -3.2, 3.4), look(p, 0.85, 0.3), (6.3, -6.0, 1.6), 30, 4, lens_b=22)
+    S.anim("hero", lambda u, t: merge(stand(p, 0, "happy", t), wave(t)))
+    S.anim("kiko", lambda u, t: stand((5.8, -5.4, 0), 10, "joy", t))
+    camlerp(S, (6.4, -7.4, 1.45), (6.3, -10.0, 2.8), look(p, 0.85, 0.3), (6.2, -5.4, 1.5), 30, 4, lens_b=22)

@@ -3,10 +3,10 @@ blender -b P/build/short.blend -P tools/look.py      (saves the file in place)""
 import bpy, colorsys
 sc = bpy.context.scene
 try:
-    sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Punchy"
+    sc.view_settings.view_transform = "Standard"; sc.view_settings.look = "None"
 except Exception as e:
     print("look:", e)
-sc.view_settings.exposure = 0.2
+sc.view_settings.exposure = -0.35
 sun = bpy.data.lights.get("SUN")
 if sun and sun.animation_data and sun.animation_data.action:
     for fc in sun.animation_data.action.fcurves:

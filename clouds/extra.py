@@ -75,6 +75,10 @@ def build_extra(W, K, G, PROPS, grp, grp_tree):
     for i, (x, y, z, s) in enumerate(((8.0, -22.0, 1.2, 1.1), (9.6, -19.0, 4.4, 1.4), (9.6, -25.5, 4.6, 1.2),
                                       (9.8, -15.5, 4.2, 1.0), (7.2, -23.4, 0.4, 0.8))):
         f = world.fx_fire(f"fire{i}", (x, y, z), s); f.parent = fire
+        for ch in f.children:
+            if ch.type == "MESH":
+                b = next(n for n in ch.active_material.node_tree.nodes if n.type == "BSDF_PRINCIPLED")
+                b.inputs["Emission Strength"].default_value = 1.2   # keep the flames orange (not blown out to white)
     grp_tree("fire", fire)
     smoke = empty("smoke", None, (0, 0, 0), "world")
     sm = mat(C(70, 70, 75), 1.0)
@@ -86,6 +90,10 @@ def build_extra(W, K, G, PROPS, grp, grp_tree):
     for i, (x, y) in enumerate(((8.0, -22.0), (8.6, -19.0), (8.6, -25.0))):
         sphere(f"steam_{i}", 0.7, (0, 0, 0), mat(C(235, 238, 242), 0.9), burnt, sub=2, loc=(x, y, 2.5 + i * 0.4))
     grp_tree("steam", burnt)
+
+    # ---- clear the garden corner: move the street tree + lamp that stand there
+    for nm in ("tr1_10", "lmp1_6"):
+        if nm in bpy.data.objects: bpy.data.objects[nm].location.z = -60.0
 
     # ---- Kiko's garden behind the bakery (dry and tall versions)
     for ver, h, droop, head in (("garden_dry", 0.35, 0.9, (150, 110, 70)), ("garden_tall", 1.75, 0.0, None)):
