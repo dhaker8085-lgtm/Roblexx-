@@ -20,3 +20,9 @@ These override the skill's defaults for voice and music. Follow them in every Sh
 - The environment's setup script runs `tools/cloud_setup.sh` (Blender 4.2 as the `bpy` module behind a `blender` wrapper, CPU/EEVEE,
   plus Python deps with `av<16` for faster-whisper). If `blender` is missing, run `bash tools/cloud_setup.sh` once.
 - No GPU here: renders are slow (CPU). ai33_voice.py uses the small.en Whisper model on CPU and checks every ai33 chunk by ear.
+
+## Final speed + music mix (matches the user's reference Short: ~217 words/min, music ~3 dB under the voice)
+- Voice is recorded at ai33 speed 1.2 (`voice.speed`; ElevenLabs-based voices top out at 1.2).
+- After `compose.py "<P>"`, run `python tools/speedup.py "<P>" --ws "<WS>"` (defaults: speed 1.04, music 1.45, light duck 1.5,
+  -9 LUFS). The upload files are `P/out/<slug>_fast.mp4` and `<slug>_fast_phone.mp4`. Send the `_fast_phone` copy.
+- For a video whose voice was recorded at speed 1.0 use `--speed 1.25`.

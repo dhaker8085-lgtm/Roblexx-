@@ -3,7 +3,7 @@
     "engine": "ai33",
     "voice": "clone_2746410",
     "voice_name": "AKG (ai33 clone)",
-    "speed": 1.22,
+    "speed": 1.2,
     "how": "engine voice.py has no ai33 mode: run  python tools/ai33_voice.py <P> --ws <WS>  (records with ai33.pro, then voice.py --engine import)"
   },
   "channel": "",
@@ -11,6 +11,6 @@
   "mascot": "mascot.json",
   "samples": 24,
   "bg_music": "assets/bg_music.mp3",
-  "bg_music_lufs": -6,
+  "bg_music_lufs": -16,
   "music_how": "after engine audio.py and before compose.py run  python tools/bg_music.py <P> --ws <WS>  (channel track replaces the code-made music; sfx stay)"
 }
