@@ -23,6 +23,6 @@ subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-i", os.path.j
                 "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-c:a", "aac", "-b:a", "256k",
                 "-t", f"{dur:.3f}", "-movflags", "+faststart", out], check=True)
 phone = out.replace(".mp4", "_phone.mp4")
-subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", out, "-c:v", "libx264", "-preset", "medium", "-crf", "25",
-                "-maxrate", "4M", "-bufsize", "8M", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", phone], check=True)
+subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", out, "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+                "-maxrate", "10M", "-bufsize", "20M", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", phone], check=True)
 print("FAST OK", out, phone, f"{dur:.1f}s")

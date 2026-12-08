@@ -9,3 +9,5 @@ __pycache__/
 */out/*.mp4
 */out/*.mov
 */out/*.jpg
+*/frames_raw/
+*/frames_dn/
