@@ -26,3 +26,9 @@ These override the skill's defaults for voice and music. Follow them in every Sh
 - After `compose.py "<P>"`, run `python tools/speedup.py "<P>" --ws "<WS>"` (defaults: speed 1.04, music 1.45, light duck 1.5,
   -9 LUFS). The upload files are `P/out/<slug>_fast.mp4` and `<slug>_fast_phone.mp4`. Send the `_fast_phone` copy.
 - For a video whose voice was recorded at speed 1.0 use `--speed 1.25`.
+
+## Usage rule (user's standing instruction)
+- Blender does all the video work (build, render, frames). Use Claude only for what it is best at: the script/story, shots.py staging,
+  fixing check.py blocking shots, the upload text.
+- No QA / story-critic agents, no extra subagents. Do a quick self-check of a few sheets instead. Keep Claude usage low (≤ 25%).
+- While a render runs, only check in rarely (2-hour background watcher) and reply in 1-2 lines.
