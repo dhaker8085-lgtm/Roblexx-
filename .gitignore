@@ -6,3 +6,5 @@
 */audio/
 */voice/ai33_chunks/
 __pycache__/
+*/out/*.mp4
+*/out/*.mov
