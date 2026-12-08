@@ -14,6 +14,8 @@ When the old bridge started to crack, nobody believed me — until Juno's tail d
 
 **Pinned comment:** If you had a tail that wagged when you lied, would you still lie? 🦊
 
-**Cover:** out/cover.jpg (frame at 4 s)
+**Cover:** out/cover.jpg (frame at 3.2 s)
 
-**Files:** out/tails.mp4 (master 1080x1920, 112 s) · out/tails_phone.mp4 (phone copy)
+**Files to upload:** out/tails_fast.mp4 (master 1080x1920, 90 s) · out/tails_fast_phone.mp4 (phone copy)
+
+**Upload tips:** Shorts tab se upload karo · Audience: "No, it's not made for kids" (ya kids content ho to "Yes") · best time shaam 6-9 baje
