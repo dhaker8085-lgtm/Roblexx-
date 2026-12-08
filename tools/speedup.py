@@ -4,7 +4,7 @@ Reads P/out/<slug>.mp4 (captions already burned in), P/voice/vo.wav, P/audio/sfx
 Writes P/out/<slug>_fast.mp4 + <slug>_fast_phone.mp4. Music is NOT sped up (same tune), only looped and ducked lightly."""
 import argparse, json, os, subprocess
 ap = argparse.ArgumentParser(); ap.add_argument("P"); ap.add_argument("--ws", default=".")
-ap.add_argument("--speed", type=float, default=1.12); ap.add_argument("--music", type=float, default=0.7)
+ap.add_argument("--speed", type=float, default=1.22); ap.add_argument("--music", type=float, default=1.0)
 a = ap.parse_args(); P = os.path.abspath(a.P); slug = os.path.basename(P.rstrip("/"))
 cfg = json.load(open(os.path.join(a.ws, "blockverse.json")))
 bg = os.path.join(a.ws, cfg.get("bg_music", "assets/bg_music.mp3"))
