@@ -1,0 +1,125 @@
+{
+ "title": "My Cloud Only Rains 🌧️",
+ "slug": "clouds",
+ "logline": "In a world where everyone's cloud shows how they feel, Pip's only rains - until a fire needs rain.",
+ "world_rule": "Everyone has a little cloud above their head that shows how they feel.",
+ "world": {
+  "preset": "canal",
+  "landmark": {
+   "type": "school",
+   "sign": "SCHOOL"
+  },
+  "hero_house": true,
+  "rooms": [
+   "classroom"
+  ],
+  "seed": 42
+ },
+ "music": [
+  {
+   "t": 0,
+   "mood": "happy"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.3,
+   "type": "sparkle"
+  },
+  {
+   "t": 7.2,
+   "type": "thunder",
+   "gain": 0.25
+  },
+  {
+   "t": 10.2,
+   "type": "laugh"
+  },
+  {
+   "t": 15.8,
+   "type": "cheer",
+   "gain": 0.35
+  },
+  {
+   "t": 22.3,
+   "type": "laugh"
+  },
+  {
+   "t": 29.3,
+   "type": "sparkle"
+  },
+  {
+   "t0": 42.0,
+   "t1": 44.4,
+   "type": "storm",
+   "gain": 0.2
+  },
+  {
+   "t": 47.5,
+   "type": "pop"
+  },
+  {
+   "t": 51.3,
+   "type": "boom"
+  },
+  {
+   "t0": 51.3,
+   "t1": 88.6,
+   "type": "fire"
+  },
+  {
+   "t0": 59.3,
+   "t1": 61.3,
+   "type": "steps",
+   "gap": 0.25
+  },
+  {
+   "t": 61.6,
+   "type": "splash",
+   "gain": 0.3
+  },
+  {
+   "t": 75.8,
+   "type": "sparkle"
+  },
+  {
+   "t": 77.5,
+   "type": "whoosh"
+  },
+  {
+   "t": 84.1,
+   "type": "thunder"
+  },
+  {
+   "t0": 84.1,
+   "t1": 98.9,
+   "type": "storm"
+  },
+  {
+   "t": 88.7,
+   "type": "splash"
+  },
+  {
+   "t": 90.6,
+   "type": "cheer"
+  },
+  {
+   "t": 93.6,
+   "type": "laugh"
+  },
+  {
+   "t": 101.2,
+   "type": "ding"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "rain",
+   "t0": 86.92,
+   "t1": 98.9
+  }
+ ],
+ "always_visible": [],
+ "samples": 8,
+ "captions": true
+}
