@@ -390,17 +390,27 @@ def make_cat(name, size, body_mat, belly_mat, eye_mat, kitten=False):
     s = size
     root = empty(name)
     P = dict(root=root, size=s)
-    body_z = 0.17 * s if not kitten else 0.15 * s
+    body_z = 0.2 * s if not kitten else 0.15 * s
     bodyp = empty(name + '_bodyp', (0, 0, body_z), par=root)
     P['bodyp'] = bodyp
-    L = 0.23 * s if not kitten else 0.2 * s
-    sph(name + '_body', (0, 0, body_z), 0.1 * s, body_mat, scale=(2.2 if not kitten else 1.7, 1.0, 0.95), par=bodyp)
-    sph(name + '_chest', (L * 0.55, 0, body_z - 0.01 * s), 0.075 * s, belly_mat, scale=(1, 1.05, 1.05), par=bodyp)
+    L = 0.25 * s if not kitten else 0.2 * s
+    if kitten:
+        sph(name + '_body', (0, 0, body_z), 0.1 * s, body_mat, scale=(1.7, 1.0, 0.95), par=bodyp)
+        sph(name + '_chest', (L * 0.55, 0, body_z - 0.01 * s), 0.075 * s, belly_mat, scale=(1, 1.05, 1.05), par=bodyp)
+    else:
+        # slim adult: long torso + haunch + narrow chest, small white bib
+        sph(name + '_body', (0, 0, body_z), 0.1 * s, body_mat, scale=(2.55, 0.78, 0.78), par=bodyp)
+        sph(name + '_haunch', (-L * 0.62, 0, body_z - 0.005 * s), 0.085 * s, body_mat, scale=(1.15, 0.92, 0.98), par=bodyp)
+        sph(name + '_shoulder', (L * 0.55, 0, body_z + 0.004 * s), 0.078 * s, body_mat, scale=(1.05, 0.9, 1.0), par=bodyp)
+        sph(name + '_chest', (L * 0.78, 0, body_z - 0.035 * s), 0.045 * s, belly_mat, scale=(1, 1.05, 1.1), par=bodyp)
     # head
     hp = empty(name + '_neck', (L * 0.75, 0, body_z + 0.06 * s), par=bodyp)
     P['neck'] = hp
-    hs = 0.078 * s if not kitten else 0.092 * s
-    hc = (L * 0.75 + 0.05 * s, 0, body_z + 0.1 * s)
+    hs = 0.07 * s if not kitten else 0.092 * s
+    hc = (L * 0.75 + 0.06 * s, 0, body_z + 0.09 * s) if not kitten else (L * 0.75 + 0.05 * s, 0, body_z + 0.1 * s)
+    if not kitten:
+        cyl(name + '_neckc', (L * 0.75 + 0.03 * s, 0, body_z + 0.045 * s), 0.042 * s, 0.09 * s, body_mat, verts=14,
+            rot=(0, 0.7, 0), par=hp)
     sph(name + '_head', hc, hs, body_mat, scale=(1, 1.08, 0.95), par=hp)
     sph(name + '_muzzle', (hc[0] + hs * 0.75, 0, hc[2] - hs * 0.3), hs * 0.45, belly_mat, scale=(0.8, 1.3, 0.8), par=hp)
     sph(name + '_nose', (hc[0] + hs * 1.02, 0, hc[2] - hs * 0.12), hs * 0.12, PINK, scale=(0.7, 1, 0.8), par=hp, seg=12)
@@ -428,8 +438,15 @@ def make_cat(name, size, body_mat, belly_mat, eye_mat, kitten=False):
     for i, (lx, ly) in enumerate([(L * 0.55, 1), (L * 0.55, -1), (-L * 0.6, 1), (-L * 0.6, -1)]):
         pv = empty(name + f'_hip{i}', (lx, ly * 0.05 * s, body_z - 0.02 * s), par=bodyp)
         ll = body_z - 0.02 * s - 0.012 * s
-        cyl(name + f'_leg{i}', (lx, ly * 0.05 * s, body_z - 0.02 * s - ll / 2), 0.022 * s, ll, body_mat, verts=12, par=pv)
-        sph(name + f'_paw{i}', (lx + 0.008 * s, ly * 0.05 * s, 0.014 * s), 0.026 * s, belly_mat, scale=(1.3, 1, 0.7), par=pv, seg=12)
+        if kitten:
+            cyl(name + f'_leg{i}', (lx, ly * 0.05 * s, body_z - 0.02 * s - ll / 2), 0.022 * s, ll, body_mat, verts=12, par=pv)
+            sph(name + f'_paw{i}', (lx + 0.008 * s, ly * 0.05 * s, 0.014 * s), 0.026 * s, belly_mat, scale=(1.3, 1, 0.7), par=pv, seg=12)
+        else:
+            # tapered leg: thigh/upper + slim lower + white sock paw
+            top = 0.03 * s if i >= 2 else 0.026 * s
+            cyl(name + f'_leg{i}', (lx, ly * 0.045 * s, body_z - 0.02 * s - ll / 2), 0.016 * s, ll, body_mat, verts=14,
+                r2=top, par=pv)
+            sph(name + f'_paw{i}', (lx + 0.01 * s, ly * 0.045 * s, 0.013 * s), 0.02 * s, belly_mat, scale=(1.5, 1, 0.7), par=pv, seg=12)
         legs.append(pv)
     P['legs'] = legs
     # tail: chain of spheres (positions set per frame)

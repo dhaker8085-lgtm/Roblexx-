@@ -137,7 +137,7 @@ def place_cat(name, pos, yaw, mode='stand', ph=0.0, g=1.0, roll=0.0, pitch=0.0, 
         bob = 0.03 * s * abs(sw)
         pitch += 0.12 * math.cos(ph)
     elif mode in ('lie', 'tuck'):
-        hips = [-1.3, -1.3, 1.35, 1.35] if mode == 'tuck' else [-0.5, -0.7, 0.45, 0.6]
+        hips = [-1.3, -1.3, 1.35, 1.35] if mode == 'tuck' else ([-0.95, -0.6, 0.5, 0.8] if name == 'Mom' else [-0.5, -0.7, 0.45, 0.6])
         if mode == 'tuck':
             body_off = -0.035 * s
     elif mode == 'loaf':
@@ -155,8 +155,8 @@ def place_cat(name, pos, yaw, mode='stand', ph=0.0, g=1.0, roll=0.0, pitch=0.0, 
         hips = legs
     # root transform
     if mode in ('lie',):
-        r = Euler((roll if roll else math.radians(-82), 0, yaw), 'XYZ')
-        centre = Vector((pos[0], pos[1], pos[2] + 0.092 * s * g))
+        r = Euler((roll if roll else math.radians(-86), 0, yaw), 'XYZ')
+        centre = Vector((pos[0], pos[1], pos[2] + (0.078 if name == 'Mom' else 0.092) * s * g))
         rp = centre - r.to_matrix() @ Vector((0, 0, bz))
         root.location = rp
         root.rotation_euler = r
@@ -228,8 +228,8 @@ CAT = {}
 for n in ['Mom', 'K0', 'K1', 'K2', 'K3', 'K4']:
     kit = n != 'Mom'
     s = 0.32 if kit else 1.0
-    bz = (0.15 if kit else 0.17) * s
-    L = (0.2 if kit else 0.23) * s
+    bz = (0.15 if kit else 0.2) * s
+    L = (0.2 if kit else 0.25) * s
     CAT[n] = dict(size=s, body_z=bz, legs=[O[f'{n}_hip{i}'] for i in range(4)],
                   tail=[O[f'{n}_tail{k}'] for k in range(10 if not kit else 5)],
                   tail_base=(-L * 0.95, 0, bz + 0.02 * s),
@@ -810,7 +810,35 @@ def cam_keys():
     k(T['end'] + 0.9, (1.55, -1.85, 1.75), (-0.35, 0.55, 0.25))
     k(DUR + 1, (1.6, -1.9, 1.8), (-0.35, 0.55, 0.25))
     K.sort(key=lambda x: x[0])
-    return K
+    # reference look: high, looking down on the box, wider framing
+    close = [(T['bowl'] - 0.1, T['outside']), (T['trapped'] - 0.2, T['rail']), (T['gap'], T['guard']),
+             (T['day10'], T['week3']), (T['kfood'] - 0.1, T['between']), (T['vet'], T['uselitter'] - 0.2)]
+    people = [(T['hold'] - 0.3, T['vet'] - 0.05)]
+    climb = [(T['climb'] - 0.3, T['nbox'] - 0.1)]
+    inw = lambda t, W: any(a <= t <= b for a, b in W)
+    out = []
+    for t, loc, tgt in K:
+        dx, dy, dz = (loc[0] - tgt[0], loc[1] - tgt[1], loc[2] - tgt[2])
+        h = math.hypot(dx, dy)
+        r = math.sqrt(h * h + dz * dz)
+        el = math.atan2(dz, h)
+        az = math.atan2(dy, dx)
+        if inw(t, people):
+            emin, rr = math.radians(28), r
+        elif inw(t, [(T['trapped'] - 0.2, T['rail']), (T['gap'], T['guard'])]):
+            emin, rr = math.radians(76), r * 1.1
+        elif inw(t, close):
+            emin, rr = math.radians(58), r * 1.05
+        elif inw(t, climb):
+            emin, rr = math.radians(40), max(r * 1.1, 1.1)
+        elif r > 2.2:
+            emin, rr = math.radians(46), r
+        else:
+            emin, rr = math.radians(54), max(r * 1.12, 1.05)
+        el = max(el, emin)
+        nl = (tgt[0] + rr * math.cos(el) * math.cos(az), tgt[1] + rr * math.cos(el) * math.sin(az), tgt[2] + rr * math.sin(el))
+        out.append((t, nl, tgt))
+    return out
 
 
 CAMK = cam_keys()
