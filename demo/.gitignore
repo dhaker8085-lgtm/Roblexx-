@@ -9,3 +9,5 @@ task.json
 ref/prev/
 ref/*.wav
 ref/voices.json
+ref/voices2.json
+ref/voices_all.json
