@@ -1,0 +1,7 @@
+frames/
+qa/
+*.blend
+*.blend1
+__pycache__/
+comp/
+*.log
