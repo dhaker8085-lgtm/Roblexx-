@@ -1,0 +1,11 @@
+frames/
+qa/
+comp/
+*.blend
+*.blend1
+__pycache__/
+*.log
+music.wav
+sfx.wav
+voice_t.wav
+_kit.py

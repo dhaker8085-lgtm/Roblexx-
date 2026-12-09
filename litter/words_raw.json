@@ -1,0 +1,2117 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "If you have one cat, you need two litter boxes. Sounds crazy? Here's why. Cats are super picky about their bathroom. If the box is even a little dirty, many cats will hold it or go somewhere else, like right behind your sofa. Vets use a simple rule, one box per cat plus one extra. So one cat gets two boxes, and two cats get three. But where you put them matters just as much. Never put a litter box next to the food and water. Cats don't wanna eat where they go to the bathroom. And don't put both boxes side by side, because to your cat, two boxes together count as one big box. Keep them away from the washing machine too. One loud bang while she's using it, and your cat may never trust that box again. Put each box in a quiet spot, on a different side of the room, and scoop them every day. Do this, and you'll have a happy cat, and far fewer accidents. And that's how it works.",
+    "words": [
+      {
+        "text": "If",
+        "start": 0.19,
+        "end": 0.364,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.364,
+        "end": 0.38,
+        "type": "spacing"
+      },
+      {
+        "text": "you",
+        "start": 0.38,
+        "end": 0.509,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.509,
+        "end": 0.52,
+        "type": "spacing"
+      },
+      {
+        "text": "have",
+        "start": 0.52,
+        "end": 0.739,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.739,
+        "end": 0.76,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 0.76,
+        "end": 0.968,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.968,
+        "end": 1,
+        "type": "spacing"
+      },
+      {
+        "text": "cat,",
+        "start": 1,
+        "end": 1.546,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.546,
+        "end": 1.57,
+        "type": "spacing"
+      },
+      {
+        "text": "you",
+        "start": 1.57,
+        "end": 1.709,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.709,
+        "end": 1.72,
+        "type": "spacing"
+      },
+      {
+        "text": "need",
+        "start": 1.72,
+        "end": 1.939,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.939,
+        "end": 1.96,
+        "type": "spacing"
+      },
+      {
+        "text": "two",
+        "start": 1.96,
+        "end": 2.227,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.227,
+        "end": 2.28,
+        "type": "spacing"
+      },
+      {
+        "text": "litter",
+        "start": 2.28,
+        "end": 2.516,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.516,
+        "end": 2.53,
+        "type": "spacing"
+      },
+      {
+        "text": "boxes.",
+        "start": 2.53,
+        "end": 3.188,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.188,
+        "end": 3.53,
+        "type": "spacing"
+      },
+      {
+        "text": "Sounds",
+        "start": 3.53,
+        "end": 3.938,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.938,
+        "end": 3.96,
+        "type": "spacing"
+      },
+      {
+        "text": "crazy?",
+        "start": 3.96,
+        "end": 4.696,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.696,
+        "end": 4.76,
+        "type": "spacing"
+      },
+      {
+        "text": "Here's",
+        "start": 4.76,
+        "end": 5.076,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.076,
+        "end": 5.09,
+        "type": "spacing"
+      },
+      {
+        "text": "why.",
+        "start": 5.09,
+        "end": 5.506,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.506,
+        "end": 5.93,
+        "type": "spacing"
+      },
+      {
+        "text": "Cats",
+        "start": 5.93,
+        "end": 6.172,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.172,
+        "end": 6.194,
+        "type": "spacing"
+      },
+      {
+        "text": "are",
+        "start": 6.194,
+        "end": 6.402,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.402,
+        "end": 6.434,
+        "type": "spacing"
+      },
+      {
+        "text": "super",
+        "start": 6.434,
+        "end": 6.674,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.674,
+        "end": 6.69,
+        "type": "spacing"
+      },
+      {
+        "text": "picky",
+        "start": 6.69,
+        "end": 7.041,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.041,
+        "end": 7.073,
+        "type": "spacing"
+      },
+      {
+        "text": "about",
+        "start": 7.073,
+        "end": 7.267,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.267,
+        "end": 7.28,
+        "type": "spacing"
+      },
+      {
+        "text": "their",
+        "start": 7.28,
+        "end": 7.451,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.451,
+        "end": 7.473,
+        "type": "spacing"
+      },
+      {
+        "text": "bathroom.",
+        "start": 7.473,
+        "end": 8.109,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.109,
+        "end": 8.432,
+        "type": "spacing"
+      },
+      {
+        "text": "If",
+        "start": 8.432,
+        "end": 8.594,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.594,
+        "end": 8.61,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 8.61,
+        "end": 8.741,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.741,
+        "end": 8.752,
+        "type": "spacing"
+      },
+      {
+        "text": "box",
+        "start": 8.752,
+        "end": 9.027,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.027,
+        "end": 9.04,
+        "type": "spacing"
+      },
+      {
+        "text": "is",
+        "start": 9.04,
+        "end": 9.154,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.154,
+        "end": 9.17,
+        "type": "spacing"
+      },
+      {
+        "text": "even",
+        "start": 9.17,
+        "end": 9.402,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.402,
+        "end": 9.42,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 9.42,
+        "end": 9.54,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.54,
+        "end": 9.551,
+        "type": "spacing"
+      },
+      {
+        "text": "little",
+        "start": 9.551,
+        "end": 9.805,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.805,
+        "end": 9.81,
+        "type": "spacing"
+      },
+      {
+        "text": "dirty,",
+        "start": 9.81,
+        "end": 10.527,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.527,
+        "end": 10.59,
+        "type": "spacing"
+      },
+      {
+        "text": "many",
+        "start": 10.59,
+        "end": 10.82,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.82,
+        "end": 10.83,
+        "type": "spacing"
+      },
+      {
+        "text": "cats",
+        "start": 10.83,
+        "end": 11.049,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.049,
+        "end": 11.07,
+        "type": "spacing"
+      },
+      {
+        "text": "will",
+        "start": 11.07,
+        "end": 11.289,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.289,
+        "end": 11.31,
+        "type": "spacing"
+      },
+      {
+        "text": "hold",
+        "start": 11.31,
+        "end": 11.507,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.507,
+        "end": 11.52,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 11.52,
+        "end": 11.796,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.796,
+        "end": 11.87,
+        "type": "spacing"
+      },
+      {
+        "text": "or",
+        "start": 11.87,
+        "end": 12.078,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.078,
+        "end": 12.11,
+        "type": "spacing"
+      },
+      {
+        "text": "go",
+        "start": 12.11,
+        "end": 12.377,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.377,
+        "end": 12.43,
+        "type": "spacing"
+      },
+      {
+        "text": "somewhere",
+        "start": 12.43,
+        "end": 12.684,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.684,
+        "end": 12.69,
+        "type": "spacing"
+      },
+      {
+        "text": "else,",
+        "start": 12.69,
+        "end": 13.268,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.268,
+        "end": 13.31,
+        "type": "spacing"
+      },
+      {
+        "text": "like",
+        "start": 13.31,
+        "end": 13.528,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.528,
+        "end": 13.55,
+        "type": "spacing"
+      },
+      {
+        "text": "right",
+        "start": 13.55,
+        "end": 13.724,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.724,
+        "end": 13.73,
+        "type": "spacing"
+      },
+      {
+        "text": "behind",
+        "start": 13.73,
+        "end": 14.078,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.078,
+        "end": 14.11,
+        "type": "spacing"
+      },
+      {
+        "text": "your",
+        "start": 14.11,
+        "end": 14.277,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.277,
+        "end": 14.28,
+        "type": "spacing"
+      },
+      {
+        "text": "sofa.",
+        "start": 14.28,
+        "end": 14.856,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.856,
+        "end": 15.37,
+        "type": "spacing"
+      },
+      {
+        "text": "Vets",
+        "start": 15.37,
+        "end": 15.667,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.667,
+        "end": 15.71,
+        "type": "spacing"
+      },
+      {
+        "text": "use",
+        "start": 15.71,
+        "end": 15.866,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.866,
+        "end": 15.88,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 15.88,
+        "end": 16.018,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.018,
+        "end": 16.03,
+        "type": "spacing"
+      },
+      {
+        "text": "simple",
+        "start": 16.03,
+        "end": 16.344,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.344,
+        "end": 16.36,
+        "type": "spacing"
+      },
+      {
+        "text": "rule,",
+        "start": 16.36,
+        "end": 16.938,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.938,
+        "end": 17.15,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 17.15,
+        "end": 17.431,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.431,
+        "end": 17.464,
+        "type": "spacing"
+      },
+      {
+        "text": "box",
+        "start": 17.464,
+        "end": 17.762,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.762,
+        "end": 17.783,
+        "type": "spacing"
+      },
+      {
+        "text": "per",
+        "start": 17.783,
+        "end": 17.991,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.991,
+        "end": 18.023,
+        "type": "spacing"
+      },
+      {
+        "text": "cat",
+        "start": 18.023,
+        "end": 18.418,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.418,
+        "end": 18.503,
+        "type": "spacing"
+      },
+      {
+        "text": "plus",
+        "start": 18.503,
+        "end": 18.801,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.801,
+        "end": 18.822,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 18.822,
+        "end": 19.03,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.03,
+        "end": 19.062,
+        "type": "spacing"
+      },
+      {
+        "text": "extra.",
+        "start": 19.062,
+        "end": 19.669,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.669,
+        "end": 20.17,
+        "type": "spacing"
+      },
+      {
+        "text": "So",
+        "start": 20.17,
+        "end": 20.389,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.389,
+        "end": 20.421,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 20.421,
+        "end": 20.577,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.577,
+        "end": 20.59,
+        "type": "spacing"
+      },
+      {
+        "text": "cat",
+        "start": 20.59,
+        "end": 20.879,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.879,
+        "end": 20.9,
+        "type": "spacing"
+      },
+      {
+        "text": "gets",
+        "start": 20.9,
+        "end": 21.119,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.119,
+        "end": 21.14,
+        "type": "spacing"
+      },
+      {
+        "text": "two",
+        "start": 21.14,
+        "end": 21.349,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.349,
+        "end": 21.38,
+        "type": "spacing"
+      },
+      {
+        "text": "boxes,",
+        "start": 21.38,
+        "end": 22.225,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.225,
+        "end": 22.27,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 22.27,
+        "end": 22.468,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.468,
+        "end": 22.5,
+        "type": "spacing"
+      },
+      {
+        "text": "two",
+        "start": 22.5,
+        "end": 22.708,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.708,
+        "end": 22.74,
+        "type": "spacing"
+      },
+      {
+        "text": "cats",
+        "start": 22.74,
+        "end": 23.018,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.018,
+        "end": 23.06,
+        "type": "spacing"
+      },
+      {
+        "text": "get",
+        "start": 23.06,
+        "end": 23.268,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.268,
+        "end": 23.3,
+        "type": "spacing"
+      },
+      {
+        "text": "three.",
+        "start": 23.3,
+        "end": 23.771,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.771,
+        "end": 24.02,
+        "type": "spacing"
+      },
+      {
+        "text": "But",
+        "start": 24.02,
+        "end": 24.235,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.235,
+        "end": 24.235,
+        "type": "spacing"
+      },
+      {
+        "text": "where",
+        "start": 24.235,
+        "end": 24.434,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.434,
+        "end": 24.44,
+        "type": "spacing"
+      },
+      {
+        "text": "you",
+        "start": 24.44,
+        "end": 24.569,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.569,
+        "end": 24.58,
+        "type": "spacing"
+      },
+      {
+        "text": "put",
+        "start": 24.58,
+        "end": 24.729,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.729,
+        "end": 24.74,
+        "type": "spacing"
+      },
+      {
+        "text": "them",
+        "start": 24.74,
+        "end": 24.958,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.958,
+        "end": 24.98,
+        "type": "spacing"
+      },
+      {
+        "text": "matters",
+        "start": 24.98,
+        "end": 25.386,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.386,
+        "end": 25.46,
+        "type": "spacing"
+      },
+      {
+        "text": "just",
+        "start": 25.46,
+        "end": 25.678,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.678,
+        "end": 25.7,
+        "type": "spacing"
+      },
+      {
+        "text": "as",
+        "start": 25.7,
+        "end": 25.848,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.848,
+        "end": 25.86,
+        "type": "spacing"
+      },
+      {
+        "text": "much.",
+        "start": 25.86,
+        "end": 26.596,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.596,
+        "end": 26.66,
+        "type": "spacing"
+      },
+      {
+        "text": "Never",
+        "start": 26.66,
+        "end": 26.887,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.887,
+        "end": 26.9,
+        "type": "spacing"
+      },
+      {
+        "text": "put",
+        "start": 26.9,
+        "end": 27.054,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.054,
+        "end": 27.07,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 27.07,
+        "end": 27.203,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.203,
+        "end": 27.215,
+        "type": "spacing"
+      },
+      {
+        "text": "litter",
+        "start": 27.215,
+        "end": 27.443,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.443,
+        "end": 27.454,
+        "type": "spacing"
+      },
+      {
+        "text": "box",
+        "start": 27.454,
+        "end": 27.811,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.811,
+        "end": 27.854,
+        "type": "spacing"
+      },
+      {
+        "text": "next",
+        "start": 27.854,
+        "end": 28.072,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.072,
+        "end": 28.094,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 28.094,
+        "end": 28.217,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.217,
+        "end": 28.22,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 28.22,
+        "end": 28.322,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.322,
+        "end": 28.334,
+        "type": "spacing"
+      },
+      {
+        "text": "food",
+        "start": 28.334,
+        "end": 28.586,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.586,
+        "end": 28.62,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 28.62,
+        "end": 28.802,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.802,
+        "end": 28.813,
+        "type": "spacing"
+      },
+      {
+        "text": "water.",
+        "start": 28.813,
+        "end": 29.318,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.318,
+        "end": 29.612,
+        "type": "spacing"
+      },
+      {
+        "text": "Cats",
+        "start": 29.612,
+        "end": 29.916,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.916,
+        "end": 29.94,
+        "type": "spacing"
+      },
+      {
+        "text": "don't",
+        "start": 29.94,
+        "end": 30.185,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.185,
+        "end": 30.19,
+        "type": "spacing"
+      },
+      {
+        "text": "wanna",
+        "start": 30.19,
+        "end": 30.401,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.401,
+        "end": 30.412,
+        "type": "spacing"
+      },
+      {
+        "text": "eat",
+        "start": 30.412,
+        "end": 30.63,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.63,
+        "end": 30.651,
+        "type": "spacing"
+      },
+      {
+        "text": "where",
+        "start": 30.651,
+        "end": 30.793,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.793,
+        "end": 30.811,
+        "type": "spacing"
+      },
+      {
+        "text": "they",
+        "start": 30.811,
+        "end": 30.955,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.955,
+        "end": 30.955,
+        "type": "spacing"
+      },
+      {
+        "text": "go",
+        "start": 30.955,
+        "end": 31.069,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.069,
+        "end": 31.09,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 31.09,
+        "end": 31.214,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.214,
+        "end": 31.23,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 31.23,
+        "end": 31.36,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.36,
+        "end": 31.371,
+        "type": "spacing"
+      },
+      {
+        "text": "bathroom.",
+        "start": 31.371,
+        "end": 32.208,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.208,
+        "end": 32.25,
+        "type": "spacing"
+      },
+      {
+        "text": "And",
+        "start": 32.25,
+        "end": 32.407,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.407,
+        "end": 32.42,
+        "type": "spacing"
+      },
+      {
+        "text": "don't",
+        "start": 32.42,
+        "end": 32.65,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.65,
+        "end": 32.65,
+        "type": "spacing"
+      },
+      {
+        "text": "put",
+        "start": 32.65,
+        "end": 32.858,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.858,
+        "end": 32.89,
+        "type": "spacing"
+      },
+      {
+        "text": "both",
+        "start": 32.89,
+        "end": 33.189,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.189,
+        "end": 33.21,
+        "type": "spacing"
+      },
+      {
+        "text": "boxes",
+        "start": 33.21,
+        "end": 33.637,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.637,
+        "end": 33.69,
+        "type": "spacing"
+      },
+      {
+        "text": "side",
+        "start": 33.69,
+        "end": 33.937,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.937,
+        "end": 33.94,
+        "type": "spacing"
+      },
+      {
+        "text": "by",
+        "start": 33.94,
+        "end": 34.138,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.138,
+        "end": 34.17,
+        "type": "spacing"
+      },
+      {
+        "text": "side,",
+        "start": 34.17,
+        "end": 34.889,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.889,
+        "end": 34.89,
+        "type": "spacing"
+      },
+      {
+        "text": "because",
+        "start": 34.89,
+        "end": 35.178,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.178,
+        "end": 35.21,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 35.21,
+        "end": 35.307,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.307,
+        "end": 35.31,
+        "type": "spacing"
+      },
+      {
+        "text": "your",
+        "start": 35.31,
+        "end": 35.529,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.529,
+        "end": 35.53,
+        "type": "spacing"
+      },
+      {
+        "text": "cat,",
+        "start": 35.53,
+        "end": 36.186,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.186,
+        "end": 36.25,
+        "type": "spacing"
+      },
+      {
+        "text": "two",
+        "start": 36.25,
+        "end": 36.458,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.458,
+        "end": 36.49,
+        "type": "spacing"
+      },
+      {
+        "text": "boxes",
+        "start": 36.49,
+        "end": 36.857,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.857,
+        "end": 36.89,
+        "type": "spacing"
+      },
+      {
+        "text": "together",
+        "start": 36.89,
+        "end": 37.337,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 37.337,
+        "end": 37.37,
+        "type": "spacing"
+      },
+      {
+        "text": "count",
+        "start": 37.37,
+        "end": 37.663,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 37.663,
+        "end": 37.685,
+        "type": "spacing"
+      },
+      {
+        "text": "as",
+        "start": 37.685,
+        "end": 37.892,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 37.892,
+        "end": 37.925,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 37.925,
+        "end": 38.132,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 38.132,
+        "end": 38.164,
+        "type": "spacing"
+      },
+      {
+        "text": "big",
+        "start": 38.164,
+        "end": 38.431,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 38.431,
+        "end": 38.484,
+        "type": "spacing"
+      },
+      {
+        "text": "box.",
+        "start": 38.484,
+        "end": 38.952,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 38.952,
+        "end": 39.683,
+        "type": "spacing"
+      },
+      {
+        "text": "Keep",
+        "start": 39.683,
+        "end": 39.93,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 39.93,
+        "end": 39.93,
+        "type": "spacing"
+      },
+      {
+        "text": "them",
+        "start": 39.93,
+        "end": 40.117,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.117,
+        "end": 40.13,
+        "type": "spacing"
+      },
+      {
+        "text": "away",
+        "start": 40.13,
+        "end": 40.376,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.376,
+        "end": 40.41,
+        "type": "spacing"
+      },
+      {
+        "text": "from",
+        "start": 40.41,
+        "end": 40.595,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.595,
+        "end": 40.595,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 40.595,
+        "end": 40.711,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.711,
+        "end": 40.722,
+        "type": "spacing"
+      },
+      {
+        "text": "washing",
+        "start": 40.722,
+        "end": 41.031,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 41.031,
+        "end": 41.042,
+        "type": "spacing"
+      },
+      {
+        "text": "machine",
+        "start": 41.042,
+        "end": 41.479,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 41.479,
+        "end": 41.521,
+        "type": "spacing"
+      },
+      {
+        "text": "too.",
+        "start": 41.521,
+        "end": 41.941,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 41.941,
+        "end": 42.241,
+        "type": "spacing"
+      },
+      {
+        "text": "One",
+        "start": 42.241,
+        "end": 42.508,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 42.508,
+        "end": 42.56,
+        "type": "spacing"
+      },
+      {
+        "text": "loud",
+        "start": 42.56,
+        "end": 42.87,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 42.87,
+        "end": 42.88,
+        "type": "spacing"
+      },
+      {
+        "text": "bang",
+        "start": 42.88,
+        "end": 43.238,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 43.238,
+        "end": 43.28,
+        "type": "spacing"
+      },
+      {
+        "text": "while",
+        "start": 43.28,
+        "end": 43.415,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 43.415,
+        "end": 43.42,
+        "type": "spacing"
+      },
+      {
+        "text": "she's",
+        "start": 43.42,
+        "end": 43.67,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 43.67,
+        "end": 43.68,
+        "type": "spacing"
+      },
+      {
+        "text": "using",
+        "start": 43.68,
+        "end": 43.931,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 43.931,
+        "end": 43.95,
+        "type": "spacing"
+      },
+      {
+        "text": "it,",
+        "start": 43.95,
+        "end": 44.321,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 44.321,
+        "end": 44.35,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 44.35,
+        "end": 44.469,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 44.469,
+        "end": 44.48,
+        "type": "spacing"
+      },
+      {
+        "text": "your",
+        "start": 44.48,
+        "end": 44.699,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 44.699,
+        "end": 44.72,
+        "type": "spacing"
+      },
+      {
+        "text": "cat",
+        "start": 44.72,
+        "end": 44.939,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 44.939,
+        "end": 44.96,
+        "type": "spacing"
+      },
+      {
+        "text": "may",
+        "start": 44.96,
+        "end": 45.227,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 45.227,
+        "end": 45.28,
+        "type": "spacing"
+      },
+      {
+        "text": "never",
+        "start": 45.28,
+        "end": 45.509,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 45.509,
+        "end": 45.52,
+        "type": "spacing"
+      },
+      {
+        "text": "trust",
+        "start": 45.52,
+        "end": 45.818,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 45.818,
+        "end": 45.84,
+        "type": "spacing"
+      },
+      {
+        "text": "that",
+        "start": 45.84,
+        "end": 46.058,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 46.058,
+        "end": 46.08,
+        "type": "spacing"
+      },
+      {
+        "text": "box",
+        "start": 46.08,
+        "end": 46.365,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 46.365,
+        "end": 46.41,
+        "type": "spacing"
+      },
+      {
+        "text": "again.",
+        "start": 46.41,
+        "end": 46.85,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 46.85,
+        "end": 47.12,
+        "type": "spacing"
+      },
+      {
+        "text": "Put",
+        "start": 47.12,
+        "end": 47.418,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 47.418,
+        "end": 47.44,
+        "type": "spacing"
+      },
+      {
+        "text": "each",
+        "start": 47.44,
+        "end": 47.658,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 47.658,
+        "end": 47.68,
+        "type": "spacing"
+      },
+      {
+        "text": "box",
+        "start": 47.68,
+        "end": 47.905,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 47.905,
+        "end": 47.93,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 47.93,
+        "end": 48.061,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 48.061,
+        "end": 48.07,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 48.07,
+        "end": 48.152,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 48.152,
+        "end": 48.16,
+        "type": "spacing"
+      },
+      {
+        "text": "quiet",
+        "start": 48.16,
+        "end": 48.522,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 48.522,
+        "end": 48.555,
+        "type": "spacing"
+      },
+      {
+        "text": "spot,",
+        "start": 48.555,
+        "end": 49.023,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 49.023,
+        "end": 49.2,
+        "type": "spacing"
+      },
+      {
+        "text": "on",
+        "start": 49.2,
+        "end": 49.354,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 49.354,
+        "end": 49.37,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 49.37,
+        "end": 49.5,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 49.5,
+        "end": 49.514,
+        "type": "spacing"
+      },
+      {
+        "text": "different",
+        "start": 49.514,
+        "end": 49.812,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 49.812,
+        "end": 49.833,
+        "type": "spacing"
+      },
+      {
+        "text": "side",
+        "start": 49.833,
+        "end": 50.049,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 50.049,
+        "end": 50.07,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 50.07,
+        "end": 50.148,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 50.148,
+        "end": 50.16,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 50.16,
+        "end": 50.255,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 50.255,
+        "end": 50.26,
+        "type": "spacing"
+      },
+      {
+        "text": "room,",
+        "start": 50.26,
+        "end": 50.788,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 50.788,
+        "end": 50.96,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 50.96,
+        "end": 51.129,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 51.129,
+        "end": 51.15,
+        "type": "spacing"
+      },
+      {
+        "text": "scoop",
+        "start": 51.15,
+        "end": 51.435,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 51.435,
+        "end": 51.44,
+        "type": "spacing"
+      },
+      {
+        "text": "them",
+        "start": 51.44,
+        "end": 51.65,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 51.65,
+        "end": 51.672,
+        "type": "spacing"
+      },
+      {
+        "text": "every",
+        "start": 51.672,
+        "end": 51.901,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 51.901,
+        "end": 51.912,
+        "type": "spacing"
+      },
+      {
+        "text": "day.",
+        "start": 51.912,
+        "end": 52.458,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 52.458,
+        "end": 52.711,
+        "type": "spacing"
+      },
+      {
+        "text": "Do",
+        "start": 52.711,
+        "end": 52.919,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 52.919,
+        "end": 52.951,
+        "type": "spacing"
+      },
+      {
+        "text": "this,",
+        "start": 52.951,
+        "end": 53.437,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 53.437,
+        "end": 53.44,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 53.44,
+        "end": 53.58,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 53.58,
+        "end": 53.59,
+        "type": "spacing"
+      },
+      {
+        "text": "you'll",
+        "start": 53.59,
+        "end": 53.772,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 53.772,
+        "end": 53.78,
+        "type": "spacing"
+      },
+      {
+        "text": "have",
+        "start": 53.78,
+        "end": 53.954,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 53.954,
+        "end": 53.97,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 53.97,
+        "end": 54.059,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 54.059,
+        "end": 54.07,
+        "type": "spacing"
+      },
+      {
+        "text": "happy",
+        "start": 54.07,
+        "end": 54.358,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 54.358,
+        "end": 54.39,
+        "type": "spacing"
+      },
+      {
+        "text": "cat,",
+        "start": 54.39,
+        "end": 54.825,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 54.825,
+        "end": 54.95,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 54.95,
+        "end": 55.158,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 55.158,
+        "end": 55.19,
+        "type": "spacing"
+      },
+      {
+        "text": "far",
+        "start": 55.19,
+        "end": 55.457,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 55.457,
+        "end": 55.51,
+        "type": "spacing"
+      },
+      {
+        "text": "fewer",
+        "start": 55.51,
+        "end": 55.878,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 55.878,
+        "end": 55.91,
+        "type": "spacing"
+      },
+      {
+        "text": "accidents.",
+        "start": 55.91,
+        "end": 56.607,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 56.607,
+        "end": 56.79,
+        "type": "spacing"
+      },
+      {
+        "text": "And",
+        "start": 56.79,
+        "end": 57,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 57,
+        "end": 57,
+        "type": "spacing"
+      },
+      {
+        "text": "that's",
+        "start": 57,
+        "end": 57.238,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 57.238,
+        "end": 57.238,
+        "type": "spacing"
+      },
+      {
+        "text": "how",
+        "start": 57.238,
+        "end": 57.346,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 57.346,
+        "end": 57.36,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 57.36,
+        "end": 57.499,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 57.499,
+        "end": 57.51,
+        "type": "spacing"
+      },
+      {
+        "text": "works.",
+        "start": 57.51,
+        "end": 57.969,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "bed87f9ec0a03f049dd9",
+    "audio_duration_secs": 58.346
+  }
+]
