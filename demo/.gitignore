@@ -1,0 +1,8 @@
+frames/
+comp/
+testframes/
+qa/
+*.blend
+*.blend1
+*.log
+task.json
