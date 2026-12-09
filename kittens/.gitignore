@@ -5,3 +5,5 @@ qa/
 __pycache__/
 comp/
 *.log
+music.wav
+sfx.wav
