@@ -6,3 +6,6 @@ qa/
 *.blend1
 *.log
 task.json
+ref/prev/
+ref/*.wav
+ref/voices.json
