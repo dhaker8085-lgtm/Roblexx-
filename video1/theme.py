@@ -20,7 +20,7 @@ THE = {1: 'THE JUMPING SPIDERS', 2: 'THE TRAPDOOR SPIDERS', 3: 'THE BLACK WIDOWS
        6: 'THE SPIDER ARMY'}
 SINGLE = {1: 'JUMPING SPIDERS', 2: 'THE TRAPDOOR SPIDER', 3: 'THE BLACK WIDOW', 4: 'THE TARANTULA', 5: 'THE GOLIATH QUEEN'}
 POWER = {1: 'POUNCE', 2: 'AMBUSH', 3: 'WEB TRAP', 4: 'STAMPEDE', 5: 'VENOM'}
-RULE = {1: 'pounces 1-2 squares, any direction', 2: 'up to 3 knight bites in a row', 3: 'webs everything on its diagonals',
+RULE = {1: 'pounces 1-2 squares, any direction', 2: 'up to 3 knight bites in a row', 3: 'webs the first enemy on each diagonal',
         4: 'stampedes over everything in a line', 5: 'one bite = it joins my side', 6: ''}
 # the stage cards show a real fact behind each monster: (headline, line 1, line 2)
 FACT_LABEL = 'SPIDER FACT: '

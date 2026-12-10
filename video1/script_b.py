@@ -67,7 +67,7 @@ GAME4 = [
      ('g4h', .5, "{z:full}{s18}E3. {s19}Knight takes F3. {s20}My last tarantula goes to F1. {s21!}{sf:free pawn.}Rook takes E3. And {hi:f3 f7 f8|A4|1.6}look up that line.")],
     [('g4i', .3, "{z:f7,1.3}{s22!}{pt}Feeding time! {rampage}The knight, {rampage}F7, {rampage}{t:3 IN ONE RUN!|A4|160|bot|1.6}and the bishop! {s23!}{sf:got it.}But the knight takes it back."),
      ('g4j', .5, "{z:full}{score}My spiders are gone, and Stockfish is still {t:8 POINTS AHEAD|RED|110|top|1.6}about eight points ahead. {danger}{s24}C4. {s25}Knight D7. {s26}G4. {s27}H takes G4. {s28!}{pt}Feeding time, with nobody to feed. King C1.")],
-    [('g4k', .6, "{s29}Rook H3. {s30}A4. {s31}Rook takes H2. {s32}A5. {s33!}{sf:new piece soon.}G3. {s34}C5. {s35}G2. {s36}B3."),
+    [('g4k', .6, "{s29}Rook H3. {s30}A4. {s31}Rook takes H2. {s32}A5. {s33!}{sf:new piece soon.}G3. {s34}{pt}Feeding time, still nobody. C5. {s35}G2. {s36}B3."),
      ('g4l', .3, "{s37!}{sf:style points.}And the pawn turns into {t:A ROOK?!|RED|150|top|1.6}a rook. Not even a queen. {t:CHECKMATE|RED|170|botl|2}Checkmate.")],
 ]
 REP4 = [

@@ -3,7 +3,7 @@ Markers are explained at the top of render.py."""
 
 INTRO = [
     [('i1', .3, "There is one room in my house that {k:hook0}nobody goes into. {k:hook}The attic."),
-     ('i2', .35, "Last night, I went up there, under all the cobwebs, {k:normal}and I found an old chessboard. {k:eyes}Then eight little eyes opened. {k:big}And then eight big ones.")],
+     ('i2', .35, "Last night, under all the cobwebs, {k:normal}I found an old chessboard. {k:eyes}Then eight little eyes opened. {k:big}And then eight big ones.")],
     [('i3', .45, "{k:transform}So I caught every spider up there, {k:change}and turned them into my chess pieces.")],
     [('i4', .4, "{k:pawns}The jumping spiders {k:lunge}pounce in any direction, right over anything."),
      ('i5', .4, "{k:knight}The trapdoor spider {k:hunt}bursts out of the ground, and bites three times in one turn."),
@@ -12,7 +12,7 @@ INTRO = [
      ('i8', .4, "{k:queen}And the Goliath Queen? One {k:bite}bite of her venom, {k:turn}and your piece fights for me.")],
     [('i9', .5, "{k:sf}Stockfish took one look at the board, {k:err}and found a piece with eight legs."),
      ('i10', .5, "{k:so}So tonight, we find out. Can spiders {k:beat}beat Stockfish eighteen, one of the strongest chess engines in the world?"),
-     ('i11', .45, "{k:but}But in the final battle, Stockfish brings the one thing every spider is scared of. {k:silver}Bug spray.")],
+     ('i11', .45, "{k:but}But in the final battle, Stockfish brings the one thing spiders fear. {k:silver}Bug spray.")],
 ]
 
 RULES = [
