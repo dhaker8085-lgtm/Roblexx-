@@ -40,19 +40,20 @@ REP2 = [
 
 GAME3 = [
     [('g3a', .7, "{plan}The plan? {pl:FIND THE BIG PIECES|GLOW}Find the big pieces,"),
-     ('g3b', .2, "{pl:GRAB THEIR SHADOWS|A3}and grab their shadows.{planend}")],
-    [('g3c', .6, "{z:full}{s0}H3. {s1}E5. {s2}G4. {s3}D5. {s4}Lights out, but my shadow walkers are still stuck at home. {s5}D4. {s6}C3."),
-     ('g3d', .3, "{z:full}{s7}D takes E3. {s8}I take back. {s9!}{sf:free pawn.}Bishop takes G4. {s10}And my pawn takes the bishop.")],
-    [('g3e', .6, "{z:full}{s11}E4. {s12}B4. {s13}H5. {s14}Takes. {s15!}{sf:open file.}Rook takes H5. {score}Stockfish is {t:17 POINTS AHEAD|RED|110|top|1.6}seventeen points ahead. {s16}Lights out, and a walker comes out to C4. But there's nothing to grab."),
-     ('g3f', .3, "{z:full}{danger}{s17!}{sf:check.}Rook H1, check. {s18}The walker has to run back and block. {s19}Knight C6. {s20}Bishop A3. {s21!}{sf:winning.}And the queen comes to D3.")],
-    [('g3g', .6, "{z:d3,1.5}{s22!}{pt}Lights out! The shadow walker {howl}{t:SHADOW GRIP!|A3|160|bot|1.3}grabs the queen's shadow! {t:QUEEN FROZEN|ICE|120|top|1.6}{sf:!I can't move?!}The queen can't move!"),
-     ('g3h', .3, "{s23!}{sf:I don't need her.}But Stockfish doesn't need the queen. Rook takes F1. {t:CHECKMATE|RED|170|botl|2}Checkmate.")],
+     ('g3b', .2, "{pl:WEB THEM UP|A3}and web them up.{planend}")],
+    [('g3c', .6, "{z:full}{s0}E3. {s1}Knight C6. {s2}A4. {s3}Knight F6. {s4!}{pt}Feeding time, but my black widow is still at home. She comes out to E2. {s5}Rook G8."),
+     ('g3d', .3, "{z:full}{s6}The widow climbs to B5. {s7!}{sf:jump in.}Knight B4. {s8}D4. {s9!}{sf:block her.}And C6. Right in her line.")],
+    [('g3e', .3, "{z:c6,1.4}{s10!}{pt}Feeding time! The black widow {howl}{t:WEB TRAP!|A3|160|bot|1.3}shoots her web. {t:PAWN STUCK|ICE|110|top|1.6}{sf:!sticky!}The pawn is stuck."),
+     ('g3f', .5, "{z:full}But that's only a pawn. {s11!}{sf:check. fork.}Knight takes C2, check. {s12}King E2. {s13}D5. {s14}B4. {s15!}{sf:free pawn.}Knight takes B4.")],
+    [('g3g', .3, "{z:c6,1.4}{s16!}{pt}Feeding time. {howl}Another web, on the same little pawn. {s17}Queen D6. {s18!}{t:CHECK!|A3|130|bot|1.2}So the widow eats it, check. {s19!}{sf:got the spider.}And the knight eats the widow."),
+     ('g3h', .5, "{z:full}{score}Stockfish is {t:13 POINTS AHEAD|RED|110|top|1.6}thirteen points ahead. {danger}{s20}G3. {s21!}{sf:check.}Bishop G4, check. {s22!}{pt}Feeding time, and no spiders left. King D2.")],
+    [('g3i', .6, "{s23}Queen B4, check. {s24}King C2. {s25}Knight takes D4, check. {s26}King D3. {s27!}{sf:good game.}Bishop E2. {t:CHECKMATE|RED|170|botl|2}Checkmate.")],
 ]
 REP3 = [
     [('e3a', .9, "Stage three. {stamp:FAILED}Failed."),
-     ('e3b', .25, "The shadow walkers froze {got}the queen, but they never ate a thing. And one of them {lost}got eaten."),
-     ('e3c', .35, "The problem? {note:FREEZING IS NOT EATING|GOLD}Freezing is not eating."),
-     ('e3d', .3, "So next, a monster that {note:NEXT: CRUSH EVERYTHING|A4}crushes everything in its way.")],
+     ('e3b', .25, "The black widows ate {got}one pawn. One. And I lost {lost}a widow."),
+     ('e3c', .35, "The problem? A web only works if {note:THE BIG PIECES ARE IN HER LINE|GOLD}the big pieces are in her line. Stockfish never let them."),
+     ('e3d', .3, "I need something that {note:NEXT: EATS A WHOLE LINE|A4}eats a whole line.")],
 ]
 
 GAME4 = [
