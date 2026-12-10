@@ -77,7 +77,16 @@ def leg(c, pts, w, cols, hair=0., band=None, lw=9.):
                 for s in (-1, 1):
                     c.drawLine(px + nx * s * wd * .7, py + ny * s * wd * .7,
                                px + nx * s * (wd + hair) + ux * hair * .5, py + ny * s * (wd + hair) + uy * hair * .5, paint(INKB, 6))
-    limb(c, pts, ws, cols, lw, True)
+    for k in range(4):
+        try:
+            limb(c, [(x + .37 * k, y + .29 * k) for x, y in pts], ws, cols, lw, True)
+            break
+        except RuntimeError:          # skia's path union can fail on rare shapes: nudge the points and retry
+            continue
+    else:
+        for (p, q), w0 in zip(zip(pts, pts[1:]), ws):
+            c.drawLine(p[0], p[1], q[0], q[1], paint(INKB, w0 * 2 + lw * 2))
+            c.drawLine(p[0], p[1], q[0], q[1], paint(cols[1], w0 * 2))
     if band:
         for p, wd in list(zip(pts, ws))[1:3]:
             c.drawCircle(p[0], p[1], wd * .98, paint(band))
