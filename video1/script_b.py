@@ -20,22 +20,22 @@ REP1 = [
 ]
 
 GAME2 = [
-    [('g2a', .7, "{plan}The plan? {pl:HIDE IN THE LIGHT|GLOW}Hide in the light,"),
-     ('g2b', .2, "{pl:TUNNEL IN THE DARK|A2}and tunnel in the dark.{planend}")],
-    [('g2c', .6, "{z:full}{s0}Knight C3. {s1}E5. {s2}Knight F3. {s3!}{sf:solid.}Knight C6. And now, {hi:e5 c6 d8|A2|1.6}look at this."),
-     ('g2d', .3, "{z:c6,1.4}{s4!}{pt}Lights out! The worm goes underground. It bites {hunt}E5, {hunt}the knight, {hunt}{t:THE QUEEN!!|GOLD|180|botl|1.7}{sf:!where did it come from?!}and the queen!")],
-    [('g2e', .6, "{z:full}{s5!}{sf:got it.}The king takes it. {s6}G3. {s7}Bishop D6. {s8}A3. {s9}F6. {s10}Lights out, but there's nothing to bite. My other worm moves to D5. {s11}B6."),
-     ('g2f', .3, "{z:full}{s12}E4. {s13}G5. {s14}B4. {s15!}{sf:pawn attack.}A5. And now, {hi:c7 a8 b6|A2|1.6}look.")],
-    [('g2g', .6, "{z:b6,1.4}{s16!}{pt}Darkness! {hunt}C7, {hunt}{t:THE ROOK!|GOLD|150|botl|1.4}the rook, {hunt}B6! Three more bites!"),
-     ('g2h', .3, "{z:full}{s17}A takes B4. {s18}The worm grabs D7. {s19}B takes A3. {s20}King D1. {s21!}{sf:new queen soon.}A2. {score}And Stockfish is still {t:14 POINTS AHEAD|RED|110|top|1.6}fourteen points ahead.")],
-    [('g2i', .6, "{z:f6,1.4}{s22!}{pt}Lights out! {hunt}F6, {hunt}H7, {hunt}G5! Nine bites with one worm!"),
-     ('g2j', .3, "{z:full}{danger}But look at my king. {s23!}{sf:check.}Bishop G4, check. {s24}F3. {s25!}{t:NEW QUEEN|RED|120|left|1.4}New queen, check. {s26}King E2. {s27}Rook takes H2, check. {s28}King E3. {s29}Bishop C5, check. {s30}King D3. {s31!}{sf:good game.}Queen D4. {t:CHECKMATE|RED|170|botl|2}Checkmate.")],
+    [('g2a', .7, "{plan}The plan? {pl:HIDE UNDERGROUND|GLOW}Hide underground,"),
+     ('g2b', .2, "{pl:AMBUSH AT FEEDING TIME|A2}and ambush at feeding time.{planend}")],
+    [('g2c', .6, "{z:full}{s0}D3. {s1}D5. My king {s2}steps to D1. {s3!}{sf:what is that king doing?}H5. {s4!}{pt}Feeding time, but nothing is close yet. Knight A3. {s5}C6."),
+     ('g2d', .3, "{z:full}{s6}C4. {s7}D4. {s8}The trapdoor spider sneaks to B5. {s9!}{sf:develop.}Knight H6. And now, {hi:a7 c6 d8|A2|1.6}look at this.")],
+    [('g2e', .3, "{z:c6,1.4}{s10!}{pt}Feeding time! The trapdoor opens. It bites {hunt}A7, {hunt}C6, {hunt}{t:THE QUEEN!!|GOLD|180|botl|1.7}{sf:!where did it come from?!}and the queen!"),
+     ('g2f', .5, "{z:full}{s11!}{sf:got it.}The king takes it. {s12}B4. {s13}E5. {s14}My other spider hides on F3. {s15!}{sf:free pawn.}Bishop takes B4. And now, {hi:e5 f7 h8|A2|1.6}look.")],
+    [('g2g', .3, "{z:f7,1.4}{s16!}{pt}Feeding time! {hunt}E5, {hunt}F7, {hunt}{t:THE ROOK!|GOLD|150|botl|1.4}{sf:!not again!}and the rook! Three more bites!"),
+     ('g2h', .5, "{z:full}{s17}Rook takes A2. {s18!}{t:CHECK!|A2|130|bot|1.2}Knight F7, check. {s19!}{sf:got the biter.}Knight takes F7. {score}And Stockfish is still {t:10 POINTS AHEAD|RED|110|top|1.6}about ten points ahead.")],
+    [('g2i', .6, "{z:full}{danger}{s20}F3. {s21!}{sf:mate in four.}Bishop D7. {s22!}{pt}Feeding time, but I have no spiders left. E4. {s23}Bishop A4, check."),
+     ('g2j', .3, "{s24}King C1. {s25}Rook A1, check. {s26}King B2. {s27!}{sf:good game.}Bishop C3. {t:CHECKMATE|RED|170|botl|2}Checkmate.")],
 ]
 REP2 = [
     [('e2a', .9, "Stage two. {stamp:FAILED}Failed."),
-     ('e2b', .25, "Ten pieces! {got}The queen, a rook, a knight and seven pawns. But one worm {lost}got eaten, and my king had nowhere to hide."),
-     ('e2c', .35, "The problem? Worms bite a lot, {note:BUT THEY CAN'T STOP ANYONE|GOLD}but they can't stop anyone."),
-     ('e2d', .3, "So next, a monster that {note:NEXT: FREEZE THE ENEMY|A3}stops the enemy from moving.")],
+     ('e2b', .25, "Six pieces! {got}The queen, a rook and four pawns. But both trapdoor spiders {lost}got eaten, and my king had nowhere to hide."),
+     ('e2c', .35, "The problem? They bite a lot, {note:BUT THEY CAN'T STOP ANYONE|GOLD}but they can't stop anyone."),
+     ('e2d', .3, "So next, a spider that {note:NEXT: STOP THE ENEMY|A3}stops the enemy from moving.")],
 ]
 
 GAME3 = [
