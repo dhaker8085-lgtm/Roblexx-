@@ -1,0 +1,51 @@
+STAGE 6: I WON in 25 moves (816 games searched, seed 916572881)
+step | who (me = my monsters, SF = Stockfish) | move | SAN | Stockfish eval in centipawns (+ = good for me, - = good for Stockfish) | what happened
+  s0  me  c2c3           c3         
+  s1  SF  e7e5           e5       3  
+  s2  me  g1h3           Nh3        POWER TURN
+  s3  SF  d7d5           d5       -80  
+  s4  me  b2b3           b3         
+  s5  SF  b8c6           Nc6      -148  
+  s6  me  c1a3           Ba3        POWER TURN
+  s7  SF  f8a3           Bxa3     -188  x Ba3
+  s8  me  b1a3           Nxa3       x ba3
+  s9  SF  c8h3           Bxh3     -191  x Nh3
+  s10 me  h2-h3                     x bh3; LUNGE h2-h3; POWER TURN
+  s11 SF  d8d6           Qd6      -87  
+  s12 me  a3b5           Nb5        
+  s13 SF  d6e7           Qe7      -104  
+  s14 me  b5-a7-c6-e7               x pa7; x nc6; x qe7; HUNT b5-a7-c6-e7 (3 bites); BURNED by the weakness at e7; POWER TURN
+  s15 SF  g8f6           Nf6      722  
+  s16 me  a1c1           Rc1        
+  s17 SF  a8a2           Rxa2     598  x Pa2
+  s18 me  b3-a2                     x ra2; LUNGE b3-a2; POWER TURN
+  s19 SF  e8g8           O-O      818  
+  s20 me  h1g1           Rg1        
+  s21 SF  f8a8           Ra8      800  
+  s22 me  g2g4           g4         POWER TURN
+  s23 SF  a8a2           Rxa2     776  x Pa2
+  s24 me  c1c2           Rc2        
+  s25 SF  a2a8           Ra8      763  
+  s26 me  c3-e5                     x pe5; LUNGE c3-e5; BURNED by the weakness at e5; POWER TURN
+  s27 SF  d5d4           d4       756  
+  s28 me  c2c7           Rxc7       x pc7
+  s29 SF  d4d3           d3       773  
+  s30 me  c7-h7                     x pf7; x pg7; x ph7; RAMPAGE c7-f7-g7-h7; BURNED by the weakness at h7; POWER TURN
+  s31 SF  f6d5           Nd5      672  
+  s32 me  e2d3           exd3       x pd3
+  s33 SF  a8e8           Re8+     657  
+  s34 me  f1e2           Be2        POWER TURN
+  s35 SF  d5f4           Nf4      658  
+  s36 me  d1a4           Qa4        
+  s37 SF  e8f8           Rf8      707  
+  s38 me  g4-f4                     x nf4; LUNGE g4-f4; POWER TURN
+  s39 SF  g8f7           Kf7      9997  
+  s40 me  a4d7           Qd7+       
+  s41 SF  f7f6           Kf6      9998  
+  s42 me  g1g7           Rg7        POWER TURN
+  s43 SF  b7b6           b6       9998  
+  s44 me  e2g4           Bg4        
+  s45 SF  f8e8           Re8+     9997  
+  s46 me  d7-e8                     BITE re8 TURNED; POWER TURN
+  s47 SF  b6b5           b5       9999  
+  s48 me  e8f8           Rf8#       

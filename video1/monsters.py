@@ -440,7 +440,7 @@ TOPS = dict(pup=490, prowler=110, howler=25, brute=435, alpha=40, silver=225)
 draw, sprite, EYES = P.monster_api(FUNCS, TOPS)
 
 # the thumbnail: the white tarantula bites the black queen
-THUMB = dict(kind='brute', h=700, act=1., flip=True, mouth=(.0, -.38), whiten=.3, accent=0xFFFF3B4A)
+THUMB = dict(kind='brute', h=800, act=.45, flip=True, mouth=(.0, -.40), whiten=.3, accent=0xFFFF3B4A)
 
 
 def thumb_setup():

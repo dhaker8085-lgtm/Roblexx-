@@ -22,25 +22,27 @@ REP5 = [
 ]
 
 GAME6 = [
-    [('g6a', .7, "{plan}The plan? {pl:DON'T TOUCH THE SUN PAWNS|SIL}Don't touch the sun pawns,"),
+    [('g6a', .7, "{plan}The plan? {pl:DON'T TOUCH THE SPRAY PAWNS|SIL}Don't touch the spray pawns,"),
      ('g6b', .2, "{pl:EAT EVERYTHING ELSE|GRN}and eat everything else.{planend}")],
-    [('g6c', .6, "{z:full}{s0}Knight C3. {s1!}{sf:normal opening.}D5. And it's already dark."),
-     ('g6d', .3, "{z:c7,1.3}{s2!}{pt}My worm can't help it. {hunt}D5, {hunt}C7, {hunt}{t:THE ROOK!|A2|150|bot|1.2}the rook! But two of those were {burn}{sf:!heh.}sun pawns. It burns."),
-     ('g6e', .3, "{z:full}My plan lasted {t:ONE MOVE|RED|120|top|1.5}one move. {s3}Knight C6. {s4}D4. {s5!}{sf:free pawn.}And their queen takes D4.")],
-    [('g6f', .3, "{z:d4,1.5}{s6!}{pt}Total darkness! The crawler on F2 {lunge}{t:THE QUEEN!!|GOLD|180|botl|1.6}{sf:!no!}jumps onto the queen!"),
-     ('g6g', .5, "{z:full}{s7}Bishop G4. {s8}D5. {s9}Knight B4. {s10!}{pt}Darkness. Another crawler {lunge}{t:MOON JUMP!|A1|160|bot|1.2}{sf:!again?!}jumps on the bishop.")],
-    [('g6h', .5, "{z:full}{s11}E5. {s12}A3. {s13}Knight A6. {s14!}{pt}Lights out. The crawler on D5 {lunge}jumps on E5. But that was a {burn}{sf:!heh.}sun pawn. Burned."),
-     ('g6i', .3, "{z:full}{s15}Knight C7. My shadow walker {s16}goes to C4. {s17}Bishop C5. {s18!}{pt}Darkness. {lunge}{t:MOON JUMP!|A1|160|bot|1.2}Another crawler eats the bishop.")],
-    [('g6j', .5, "{z:full}{score}{s19}Knight F6. My golem {s20}takes A7. {s21!}{sf:king safety.}And Stockfish castles. Now look at {hi:b7 c7 f7 g7|A4|1.6}this row."),
-     ('g6k', .3, "{z:c7,1.3}{s22!}{pt}Total darkness! The golem rolls. {rampage}B7, {rampage}the knight, {rampage}F7, {rampage}{t:ROLL!|A4|180|bot|1.4}{sf:!stop it!}G7! But those were sun pawns. {burn}It burns too.")],
-    [('g6l', .5, "{z:full}{s23}Rook F7. {s24}My other shadow walker goes to H6. {s25!}{sf:!this is lost.}Knight E8. And Stockfish sees it. {t:MATE IS COMING|GRN|130|top|1.8}Checkmate is coming."),
-     ('g6m', .3, "{z:f7,1.4}{s26!}{pt}Lights out. The shadow walker {howl}{t:SHADOW GRIP!|A3|160|bot|1.2}grabs the rook's shadow. {s27}Knight D6. {s28}The Eclipse eats it. {s29}King H8. {s30!}{pt}And one more {howl}shadow grip, just to be sure."),
-     ('g6n', .3, "{s31!}{sf:!...}King G8. {s32!}And the Eclipse flies to B8. {t:CHECKMATE!|GOLD|190|botl|2.4}Checkmate!")],
+    [('g6c', .6, "{z:full}{s0}C3. {s1!}{sf:normal opening.}E5. {s2!}{pt}Feeding frenzy already, but nothing is close. Knight H3. {s3}D5. {s4}B3. {s5}Knight C6."),
+     ('g6d', .3, "{z:full}{s6!}{pt}Frenzy again. My black widow comes out to A3. {s7!}{sf:trade.}And their bishop takes her. {s8}My trapdoor spider takes back. {s9!}{sf:another one.}And their other bishop takes my other trapdoor spider on H3.")],
+    [('g6e', .3, "{z:h3,1.5}{s10!}{pt}Feeding time! The jumping spider on H2 {lunge}{t:POUNCE!|A1|160|bot|1.2}{sf:!again?!}pounces on that bishop."),
+     ('g6f', .5, "{z:full}{s11}Queen D6. {s12}My trapdoor spider sneaks to B5. {s13!}{sf:safe now.}Queen E7. And now, {hi:a7 c6 e7|A2|1.6}look.")],
+    [('g6g', .3, "{z:c6,1.4}{s14!}{pt}Feeding time! {hunt}A7, {hunt}the knight, {hunt}{t:THE QUEEN!!|GOLD|180|botl|1.6}{sf:!NO!}and the queen! But A7 was a {burn}{sf:!heh.}spray pawn. My spider gets sprayed."),
+     ('g6h', .5, "{z:full}{score}Still worth it. Now we're {t:7 POINTS AHEAD|GRN|110|top|1.6}about seven points ahead. {s15}Knight F6. {s16}Rook C1. {s17!}{sf:free pawn.}Rook takes A2.")],
+    [('g6i', .3, "{z:a2,1.5}{s18!}{pt}Feeding time! The jumping spider on B3 {lunge}{t:THE ROOK!|GOLD|160|botl|1.4}eats the rook! {s19}Stockfish castles. {s20}Rook G1. {s21}Rook A8."),
+     ('g6j', .5, "{z:full}{s22!}{pt}Feeding time. G4. {s23}Rook takes A2. {s24}Rook C2. {s25}Rook back to A8. {s26!}{pt}And here my spider on C3 can't help it. It {lunge}pounces on E5. A {burn}{sf:!heh.}spray pawn. Sprayed.")],
+    [('g6k', .5, "{z:full}{s27}D4. {s28}My rook takes C7. A normal move, so it's safe. {s29!}{sf:push.}D3. And now, look at {hi:f7 g7 h7|A4|1.6}that row."),
+     ('g6l', .3, "{z:g7,1.3}{s30!}{pt}Feeding time! The tarantula stampedes. {rampage}F7, {rampage}G7, {rampage}{t:STAMPEDE!|A4|170|bot|1.4}H7! But all three were spray pawns. {burn}{sf:!heh heh.}Sprayed.")],
+    [('g6m', .5, "{z:full}{s31}Knight D5. {s32}E takes D3. {s33!}{sf:check.}Rook E8, check. {s34!}{pt}Feeding time, but I have to block. Bishop E2. {s35}Knight F4. {s36}The Goliath Queen crawls to A4. {s37}Rook F8."),
+     ('g6n', .3, "{z:f4,1.5}{s38!}{pt}Feeding time! The jumping spider on G4 {lunge}{t:POUNCE!|A1|160|bot|1.2}eats the knight. {s39!}{sf:!this is lost.}King F7. And Stockfish sees it. {t:MATE IS COMING|GRN|130|top|1.8}Checkmate is coming.")],
+    [('g6o', .5, "{z:full}{s40!}{t:CHECK!|A5|130|bot|1.2}Queen D7, check. {s41}King F6. {s42!}{pt}Feeding time. My rook goes to G7. {s43}B6. {s44}Bishop G4. {s45!}{sf:!check!}Rook E8, check."),
+     ('g6p', .3, "{z:e8,1.6}{s46!}{pt}Feeding time! The Goliath Queen {bite}{t:BITTEN!|A5|180|bot|1.3}{sf:!...}bites the rook. Now it's mine. {s47}B5. {s48!}And the new rook slides to F8. {t:CHECKMATE!|GOLD|190|botl|2.4}Checkmate!")],
 ]
 REP6 = [
-    [('e6a', .9, "{stamp:WE WON!}We did it. {got}We beat Stockfish nineteen. With monsters from the dark side of the Moon."),
-     ('e6b', .25, "Stockfish lost thirteen pieces, including the queen. We lost {lost}a worm, two crawlers and a golem."),
-     ('e6c', .35, "And the sunlight? {note:THE SUN BURNED 3 MONSTERS|SIL}It burned three of my monsters. But it wasn't enough.")],
+    [('e6a', .9, "{stamp:WE WON!}We did it. {got}We beat Stockfish eighteen. With spiders from my attic."),
+     ('e6b', .25, "Stockfish lost fourteen pieces, including the queen. We lost {lost}six spiders."),
+     ('e6c', .35, "And the bug spray? {note:THE SPRAY GOT 3 SPIDERS|SIL}It got three of my spiders. But it wasn't enough.")],
 ]
 
 OUTRO = [
