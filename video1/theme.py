@@ -117,16 +117,15 @@ WHISPER_PROMPT = ('A chess video about spiders. Jumping spiders, trapdoor spider
 # ---------------------------------------------------------------- upload pack (make_upload.py) - no links, no channel names
 UPLOAD = dict(
     titles=['Chess, But My Pieces Are SPIDERS...',
-            'I Found a Chessboard Full of Spiders in the Attic...',
-            'Can SPIDERS Beat Stockfish 18?'],
-    hook="Chess, but my pieces are SPIDERS! \U0001F577️ Every third move it is FEEDING TIME, and my pieces wake up as spiders "
-         "with real powers. Can jumping spiders, trapdoor spiders, black widows, tarantulas and the Goliath Queen beat "
-         "Stockfish 18, one of the strongest chess engines in the world?",
-    story="Nobody goes up to the attic. I did, and under the cobwebs I found an old chessboard... and eight little eyes opened. "
-          "Stockfish can't see spiders. On its screen, this is just a normal game of chess... until a little pawn pounces on its "
-          "queen. \U0001F631",
-    stakes="Each stage unlocks a new spider. From stage 5, feeding time comes every other move: FEEDING FRENZY. And in the final "
-           "battle, every spider fights at once, but all of Stockfish's pawns are loaded with BUG SPRAY. Who wins?",
+            "Chess, But It's a SPIDER INFESTATION...",
+            'Chess, But My Pieces Are GIANT SPIDERS...'],
+    hook="Can an army of giant spiders beat Stockfish 18, the strongest chess engine in the world? \U0001F577️♟️",
+    story="In this modded chess challenge, I found an old chessboard in the attic, and my pieces woke up as SPIDERS. Every one "
+          "of them has a superpower. I unlock one spider per round, and in the final round the whole spider army fights "
+          "Stockfish at once. Stockfish can't see any of their powers. It thinks it's playing a normal game of chess.",
+    stakes="Pounces, ambushes, webs, stampedes, venom... is it enough to beat an engine that never makes a mistake? "
+           "From stage 5 it's a FEEDING FRENZY, and in the final battle every one of Stockfish's pawns is loaded with BUG SPRAY. "
+           "Watch to the end to see who wins the war, and play the spider gambit with me. \U0001F608",
     army_head='\U0001F577️ THE SPIDER ARMY',
     lines={1: ('\U0001F998', 'Jumping spiders (pawns)', 'POUNCE, 1 or 2 squares in any direction, over anything'),
            2: ('\U0001F6AA', 'Trapdoor spiders (knights)', 'AMBUSH, up to three bites in one turn'),
@@ -134,14 +133,14 @@ UPLOAD = dict(
            4: ('\U0001F43E', 'Tarantulas (rooks)', 'STAMPEDE down a line, eating everything in the way'),
            5: ('\U0001F451', 'The Goliath Queen (queen)', 'one VENOM bite, and the piece fights for me'),
            6: ('\U0001F9F4', "Stockfish's bug spray pawns", 'use a power on one, and the spider is sprayed')},
-    question='Which spider was the best? And what should my pieces turn into next?',
+    question='Which spider was the strongest? Tell me in the comments! And what army should fight Stockfish next?',
     chapters={'intro': 'I found a chessboard full of spiders', 'rules': 'The rules: every 3rd move is feeding time',
               1: 'The jumping spiders', 2: 'The trapdoor spiders', 3: 'The black widows', 4: 'The tarantulas',
               5: 'The Goliath Queen (and the feeding frenzy)', 6: 'FINAL BATTLE: spiders vs bug spray', 'outro': 'Which spider was best?'},
-    tags=['chess but my pieces are', 'chess but', 'chess but my pieces are spiders', 'spiders', 'spider chess', 'chess monsters',
-          'monster chess', 'modded chess', 'chess with powers', 'chess vs stockfish', 'can stockfish be beaten', 'stockfish 18',
-          'stockfish', 'chess army', 'chess variants', 'funny chess', 'chess animation', 'chess challenge', 'tarantula', 'chess'],
-    hashtags='#chess #stockfish #spiders',
+    tags=['spiders', 'stockfish', 'chess', 'spider gambit', 'chess but', 'army chess', 'chess memes',
+          'chess but my pieces are', 'chess but my pieces are spiders', 'spider chess', 'stockfish 18', 'chess vs stockfish',
+          'modded chess', 'chess variants', 'monster chess', 'tarantula', 'black widow', 'funny chess', 'chess animation'],
+    hashtags='#stockfish #chess #chessvariants',
     emoji='\U0001F577️',
 )
 END_QUESTION = 'Which spider was the best?'      # end screen / pinned comment question
