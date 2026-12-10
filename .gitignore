@@ -1,0 +1,12 @@
+.env
+secrets/
+stockfish/
+__pycache__/
+*.pyc
+video*/voice/rec/
+video*/tmp/
+video*/out/
+video*/logs/*.txt
+video*/game/best*.json
+*.mp4
+*.wav
