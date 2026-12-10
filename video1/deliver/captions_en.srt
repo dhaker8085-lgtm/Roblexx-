@@ -1,0 +1,1399 @@
+1
+00:00:00,300 --> 00:00:03,920
+There is one room in my
+house that nobody goes into.
+
+2
+00:00:04,200 --> 00:00:05,200
+The attic.
+
+3
+00:00:05,470 --> 00:00:09,450
+Last night, under all the cobwebs,
+I found an old chessboard.
+
+4
+00:00:09,690 --> 00:00:11,650
+Then eight little eyes opened.
+
+5
+00:00:11,830 --> 00:00:13,350
+And then eight big ones.
+
+6
+00:00:13,850 --> 00:00:17,850
+So I caught every spider up there,
+and turned them into my chess pieces.
+
+7
+00:00:18,300 --> 00:00:22,380
+The jumping spiders pounce in any
+direction, right over anything.
+
+8
+00:00:22,900 --> 00:00:26,560
+The trapdoor spider bursts out of the
+ground, and bites three times in one
+
+9
+00:00:26,600 --> 00:00:27,570
+turn.
+
+10
+00:00:27,610 --> 00:00:30,443
+The black widow shoots her
+web, and you can't move.
+
+11
+00:00:30,840 --> 00:00:33,618
+The tarantula stampedes
+over everything in a line.
+
+12
+00:00:34,020 --> 00:00:35,242
+And the Goliath Queen?
+
+13
+00:00:35,520 --> 00:00:38,440
+One bite of her venom,
+and your piece fights for me.
+
+14
+00:00:38,896 --> 00:00:43,356
+Stockfish took one look at the board,
+and found a piece with eight legs.
+
+15
+00:00:43,936 --> 00:00:45,696
+So tonight, we find out.
+
+16
+00:00:45,736 --> 00:00:49,736
+Can spiders beat Stockfish eighteen,
+one of the strongest chess engines in
+
+17
+00:00:49,776 --> 00:00:50,776
+the world?
+
+18
+00:00:50,966 --> 00:00:54,846
+But in the final battle, Stockfish
+brings the one thing spiders fear.
+
+19
+00:00:55,006 --> 00:00:56,006
+Bug spray.
+
+20
+00:00:56,436 --> 00:00:57,856
+Here's how it works.
+
+21
+00:00:57,916 --> 00:00:59,716
+Stockfish can't see spiders.
+
+22
+00:00:59,916 --> 00:01:01,416
+We see a jumping spider.
+
+23
+00:01:01,536 --> 00:01:03,416
+Stockfish sees a normal pawn.
+
+24
+00:01:03,826 --> 00:01:06,166
+And the spiders only attack
+when they're hungry.
+
+25
+00:01:06,206 --> 00:01:08,506
+On every third move, it's feeding time.
+
+26
+00:01:08,546 --> 00:01:11,046
+The rest of the time,
+it's just normal chess.
+
+27
+00:01:11,186 --> 00:01:13,586
+The spiders come in five stages.
+
+28
+00:01:13,786 --> 00:01:15,186
+Jumping spiders first.
+
+29
+00:01:15,386 --> 00:01:16,926
+The Goliath Queen last.
+
+30
+00:01:17,266 --> 00:01:21,766
+Each stage, I get my king, my pawns,
+and only the newest spiders.
+
+31
+00:01:22,036 --> 00:01:25,116
+And in the final battle,
+I get all of them, at once.
+
+32
+00:01:26,166 --> 00:01:27,886
+Stage one.
+
+33
+00:01:28,176 --> 00:01:29,516
+The jumping spiders!
+
+34
+00:01:30,476 --> 00:01:33,143
+Jumping spiders don't jump
+with big leg muscles.
+
+35
+00:01:33,376 --> 00:01:37,316
+They push blood into their back legs,
+so fast that the legs snap straight
+
+36
+00:01:37,356 --> 00:01:38,396
+and launch them.
+
+37
+00:01:41,146 --> 00:01:44,166
+Normally, a jumping spider
+moves like a normal pawn.
+
+38
+00:01:44,316 --> 00:01:46,436
+But at feeding time, it can pounce.
+
+39
+00:01:46,756 --> 00:01:50,534
+One or two squares in any direction,
+right over anything in the way.
+
+40
+00:01:51,646 --> 00:01:54,286
+The plan? Wait for feeding time,
+
+41
+00:01:54,506 --> 00:01:55,506
+then pounce.
+
+42
+00:01:56,036 --> 00:02:02,076
+F4. D6. B3. And Stockfish pushes H5.
+
+43
+00:02:02,136 --> 00:02:03,176
+Now look at this.
+
+44
+00:02:03,496 --> 00:02:06,896
+Feeding time! The spider
+on F4 pounces two squares,
+
+45
+00:02:06,936 --> 00:02:11,176
+onto D6! But C takes D6, and it's gone.
+
+46
+00:02:11,842 --> 00:02:15,542
+E3. Rook H7. C3.
+
+47
+00:02:15,582 --> 00:02:17,522
+And the queen comes out to A5.
+
+48
+00:02:17,562 --> 00:02:19,182
+Two squares from a spider.
+
+49
+00:02:19,512 --> 00:02:21,932
+Feeding time! It pounces on the queen!
+
+50
+00:02:22,582 --> 00:02:27,582
+Knight A6. G4. Bishop takes G4.
+
+51
+00:02:27,622 --> 00:02:30,102
+H4. Rook C8.
+
+52
+00:02:30,322 --> 00:02:31,742
+Feeding time again.
+
+53
+00:02:31,922 --> 00:02:34,302
+The spider on H4 eats the bishop.
+
+54
+00:02:34,502 --> 00:02:36,322
+But H takes G4.
+
+55
+00:02:36,972 --> 00:02:40,872
+I only have pawns, and Stockfish is
+still about twelve points ahead.
+
+56
+00:02:40,932 --> 00:02:43,772
+King F1. G5. E4.
+
+57
+00:02:43,852 --> 00:02:45,092
+Bishop G7.
+
+58
+00:02:45,382 --> 00:02:46,802
+One last feeding time.
+
+59
+00:02:46,842 --> 00:02:49,102
+The queen eater grabs the knight on A6.
+
+60
+00:02:49,222 --> 00:02:50,302
+But look at my king.
+
+61
+00:02:50,342 --> 00:02:53,102
+Rook H2. A4. Rook C1.
+
+62
+00:02:53,142 --> 00:02:54,202
+Checkmate.
+
+63
+00:02:56,122 --> 00:02:58,262
+Stage one. Failed.
+
+64
+00:02:58,632 --> 00:03:02,692
+The jumping spiders ate the queen,
+a bishop, a knight and a pawn.
+
+65
+00:03:02,832 --> 00:03:04,512
+But I lost three spiders.
+
+66
+00:03:04,962 --> 00:03:08,862
+The problem? A jumping spider
+only gets one bite per pounce.
+
+67
+00:03:09,282 --> 00:03:11,115
+I need something that bites more.
+
+68
+00:03:12,012 --> 00:03:14,292
+Stage two. Watch the floor.
+
+69
+00:03:14,532 --> 00:03:16,032
+The trapdoor spiders!
+
+70
+00:03:17,052 --> 00:03:21,212
+A trapdoor spider digs a hole, closes
+it with a little door made of silk
+
+71
+00:03:21,252 --> 00:03:22,932
+and dirt, and waits.
+
+72
+00:03:23,132 --> 00:03:26,592
+When something walks past,
+it grabs it in a split second.
+
+73
+00:03:29,342 --> 00:03:32,162
+The trapdoor spider moves like a knight.
+
+74
+00:03:32,432 --> 00:03:34,752
+But at feeding time, it can ambush:
+
+75
+00:03:34,992 --> 00:03:36,572
+bite, bite, bite.
+
+76
+00:03:36,612 --> 00:03:40,652
+Up to three knight jumps in
+one turn, eating on every one.
+
+77
+00:03:41,756 --> 00:03:43,736
+The plan? Hide underground,
+
+78
+00:03:43,776 --> 00:03:46,056
+and ambush at feeding time.
+
+79
+00:03:46,672 --> 00:03:50,632
+D3. D5. My king steps to D1.
+
+80
+00:03:50,832 --> 00:03:53,832
+H5. Feeding time,
+but nothing is close yet.
+
+81
+00:03:53,912 --> 00:03:56,112
+Knight A3. C6.
+
+82
+00:03:56,292 --> 00:04:00,432
+C4. D4. The trapdoor
+spider sneaks to B5.
+
+83
+00:04:00,532 --> 00:04:03,172
+Knight H6. And now, look at this.
+
+84
+00:04:03,522 --> 00:04:06,722
+Feeding time! The trapdoor opens.
+
+85
+00:04:06,842 --> 00:04:09,702
+It bites A7, C6, and the queen!
+
+86
+00:04:10,292 --> 00:04:11,472
+The king takes it.
+
+87
+00:04:11,512 --> 00:04:15,632
+B4. E5. My other spider hides on F3.
+
+88
+00:04:15,732 --> 00:04:17,272
+Bishop takes B4.
+
+89
+00:04:17,312 --> 00:04:18,632
+And now, look.
+
+90
+00:04:18,982 --> 00:04:20,682
+Feeding time!
+
+91
+00:04:21,202 --> 00:04:23,402
+E5, F7, and the rook!
+
+92
+00:04:23,762 --> 00:04:24,922
+Three more bites!
+
+93
+00:04:25,412 --> 00:04:28,332
+Rook takes A2. Knight F7, check.
+
+94
+00:04:28,552 --> 00:04:29,952
+Knight takes F7.
+
+95
+00:04:30,092 --> 00:04:32,852
+And Stockfish is still
+about ten points ahead.
+
+96
+00:04:33,502 --> 00:04:38,762
+F3. Bishop D7. Feeding time,
+but I have no spiders left.
+
+97
+00:04:38,882 --> 00:04:41,402
+E4. Bishop A4, check.
+
+98
+00:04:41,822 --> 00:04:44,622
+King C1. Rook A1, check.
+
+99
+00:04:44,842 --> 00:04:46,802
+King B2. Bishop C3.
+
+100
+00:04:46,842 --> 00:04:48,022
+Checkmate.
+
+101
+00:04:49,972 --> 00:04:52,232
+Stage two. Failed.
+
+102
+00:04:52,582 --> 00:04:56,242
+Six pieces! The queen,
+a rook and four pawns.
+
+103
+00:04:56,282 --> 00:05:00,202
+But both trapdoor spiders got eaten,
+and my king had nowhere to hide.
+
+104
+00:05:00,632 --> 00:05:04,112
+The problem? They bite a lot,
+but they can't stop anyone.
+
+105
+00:05:04,462 --> 00:05:07,422
+So next, a spider that stops
+the enemy from moving.
+
+106
+00:05:08,336 --> 00:05:11,436
+Stage three. Don't touch the web.
+
+107
+00:05:11,806 --> 00:05:13,346
+The black widows!
+
+108
+00:05:14,356 --> 00:05:17,896
+Spider silk is stronger than a
+steel wire of the same weight.
+
+109
+00:05:17,976 --> 00:05:19,476
+And it can stretch, too.
+
+110
+00:05:22,216 --> 00:05:24,656
+The black widow moves like a bishop.
+
+111
+00:05:24,846 --> 00:05:27,586
+But at feeding time,
+she can shoot her web.
+
+112
+00:05:27,926 --> 00:05:31,126
+The first enemy she sees on
+every diagonal can't move,
+
+113
+00:05:31,166 --> 00:05:32,426
+for two moves.
+
+114
+00:05:32,716 --> 00:05:34,605
+Stockfish wants to move its queen.
+
+115
+00:05:34,756 --> 00:05:37,076
+It can't. It's stuck in the web.
+
+116
+00:05:38,219 --> 00:05:40,559
+The plan? Find the big pieces,
+
+117
+00:05:40,599 --> 00:05:42,139
+and web them up.
+
+118
+00:05:42,743 --> 00:05:46,263
+E3. Knight C6. A4.
+
+119
+00:05:46,323 --> 00:05:50,563
+Knight F6. Feeding time, but my
+black widow is still at home.
+
+120
+00:05:50,623 --> 00:05:52,003
+She comes out to E2.
+
+121
+00:05:52,043 --> 00:05:53,143
+Rook G8.
+
+122
+00:05:53,423 --> 00:05:55,183
+The widow climbs to B5.
+
+123
+00:05:55,223 --> 00:05:58,363
+Knight B4. D4. And C6.
+
+124
+00:05:58,403 --> 00:05:59,663
+Right in her line.
+
+125
+00:05:59,918 --> 00:06:03,378
+Feeding time! The black
+widow shoots her web.
+
+126
+00:06:03,418 --> 00:06:04,538
+The pawn is stuck.
+
+127
+00:06:05,098 --> 00:06:06,418
+But that's only a pawn.
+
+128
+00:06:06,458 --> 00:06:08,438
+Knight takes C2, check.
+
+129
+00:06:08,498 --> 00:06:11,398
+King E2. D5. B4.
+
+130
+00:06:11,478 --> 00:06:12,878
+Knight takes B4.
+
+131
+00:06:13,141 --> 00:06:16,641
+Feeding time. Another web,
+on the same little pawn.
+
+132
+00:06:16,701 --> 00:06:19,781
+Queen D6. So the widow eats it, check.
+
+133
+00:06:19,921 --> 00:06:21,588
+And the knight eats the widow.
+
+134
+00:06:22,071 --> 00:06:24,231
+Stockfish is thirteen points ahead.
+
+135
+00:06:24,271 --> 00:06:26,951
+G3. Bishop G4, check.
+
+136
+00:06:27,051 --> 00:06:29,331
+Feeding time, and no spiders left.
+
+137
+00:06:29,411 --> 00:06:30,471
+King D2.
+
+138
+00:06:30,937 --> 00:06:32,897
+Queen B4, check.
+
+139
+00:06:32,937 --> 00:06:36,557
+King C2. Knight takes D4, check.
+
+140
+00:06:36,597 --> 00:06:38,997
+King D3. Bishop E2.
+
+141
+00:06:39,037 --> 00:06:40,037
+Checkmate.
+
+142
+00:06:41,927 --> 00:06:43,887
+Stage three. Failed.
+
+143
+00:06:44,197 --> 00:06:45,677
+The black widows ate one pawn.
+
+144
+00:06:45,717 --> 00:06:47,857
+One. And I lost a widow.
+
+145
+00:06:48,287 --> 00:06:52,067
+The problem? A web only works if
+the big pieces are in her line.
+
+146
+00:06:52,167 --> 00:06:53,667
+Stockfish never let them.
+
+147
+00:06:53,927 --> 00:06:56,149
+I need something that eats a whole line.
+
+148
+00:06:57,061 --> 00:07:01,321
+Quick break! Two spiders are still hiding,
+and one of them is the Goliath
+
+149
+00:07:01,361 --> 00:07:04,941
+Queen. After that, it's all
+of them, against bug spray.
+
+150
+00:07:05,351 --> 00:07:07,411
+If you want to see that, hit subscribe.
+
+151
+00:07:07,451 --> 00:07:10,151
+It's free, and it only
+bites at feeding time.
+
+152
+00:07:11,157 --> 00:07:14,377
+Stage four. Don't stand in a line.
+
+153
+00:07:14,697 --> 00:07:15,757
+The tarantulas!
+
+154
+00:07:16,717 --> 00:07:20,157
+Some female tarantulas live for
+more than twenty-five years.
+
+155
+00:07:20,417 --> 00:07:23,306
+That's older than a lot of
+the people watching this.
+
+156
+00:07:25,574 --> 00:07:27,594
+The tarantula moves like a rook.
+
+157
+00:07:27,824 --> 00:07:30,204
+But at feeding time, it can stampede:
+
+158
+00:07:30,304 --> 00:07:34,384
+eight hairy legs, full speed,
+and it eats every enemy in the way.
+
+159
+00:07:35,534 --> 00:07:38,554
+The plan? Find an open line,
+
+160
+00:07:38,694 --> 00:07:39,854
+then stampede.
+
+161
+00:07:40,415 --> 00:07:45,095
+D4. D6. A tarantula walks to D1.
+
+162
+00:07:45,155 --> 00:07:49,575
+Knight F6. Feeding time,
+but no open line yet.
+
+163
+00:07:49,735 --> 00:07:51,095
+It climbs to D3.
+
+164
+00:07:51,235 --> 00:07:52,575
+Knight C6.
+
+165
+00:07:52,895 --> 00:07:57,135
+G3. H5. The tarantula slides over to A3.
+
+166
+00:07:57,295 --> 00:07:58,675
+Knight takes D4.
+
+167
+00:07:58,755 --> 00:08:00,855
+And now, this line is open.
+
+168
+00:08:01,013 --> 00:08:03,993
+Feeding time! The tarantula stampedes.
+
+169
+00:08:04,033 --> 00:08:05,573
+A7, and the rook!
+
+170
+00:08:06,153 --> 00:08:08,473
+Rook H6. King D1.
+
+171
+00:08:08,553 --> 00:08:11,853
+Knight D7. F3. Rook E6.
+
+172
+00:08:11,893 --> 00:08:13,613
+And now, look at that row.
+
+173
+00:08:13,908 --> 00:08:17,328
+Feeding time! The bishop, and the queen!
+
+174
+00:08:17,368 --> 00:08:19,188
+But the king takes my tarantula.
+
+175
+00:08:19,628 --> 00:08:21,728
+E3. Knight takes F3.
+
+176
+00:08:21,768 --> 00:08:23,868
+My last tarantula goes to F1.
+
+177
+00:08:23,908 --> 00:08:26,388
+Rook takes E3. And look up that line.
+
+178
+00:08:26,686 --> 00:08:30,426
+Feeding time! The knight,
+F7, and the bishop!
+
+179
+00:08:30,586 --> 00:08:32,197
+But the knight takes it back.
+
+180
+00:08:32,506 --> 00:08:36,386
+My spiders are gone, and Stockfish
+is still about eight points ahead.
+
+181
+00:08:36,486 --> 00:08:39,226
+C4. Knight D7. G4.
+
+182
+00:08:39,266 --> 00:08:43,466
+H takes G4. Feeding time,
+with nobody to feed.
+
+183
+00:08:43,546 --> 00:08:44,646
+King C1.
+
+184
+00:08:45,202 --> 00:08:49,182
+Rook H3. A4. Rook takes H2.
+
+185
+00:08:49,242 --> 00:08:52,962
+A5. G3. Feeding time, still nobody.
+
+186
+00:08:53,002 --> 00:08:56,162
+C5. G2. B3.
+
+187
+00:08:56,482 --> 00:08:58,204
+And the pawn turns into a rook.
+
+188
+00:08:58,282 --> 00:08:59,342
+Not even a queen.
+
+189
+00:08:59,542 --> 00:09:00,542
+Checkmate.
+
+190
+00:09:02,142 --> 00:09:04,342
+Stage four. Failed.
+
+191
+00:09:04,562 --> 00:09:08,262
+The tarantulas ate seven pieces,
+including the queen and a rook.
+
+192
+00:09:08,302 --> 00:09:09,962
+But both of them got caught.
+
+193
+00:09:10,332 --> 00:09:14,272
+The problem? Every time they eat,
+Stockfish eats them right back.
+
+194
+00:09:14,552 --> 00:09:18,385
+I need pieces that can't be eaten back,
+because they work for me now.
+
+195
+00:09:19,248 --> 00:09:21,448
+Stage five. The boss.
+
+196
+00:09:21,868 --> 00:09:22,988
+The Goliath Queen!
+
+197
+00:09:24,008 --> 00:09:27,708
+She's based on the Goliath birdeater,
+the heaviest spider on Earth.
+
+198
+00:09:27,748 --> 00:09:30,415
+Its legs can be up to
+thirty centimeters across.
+
+199
+00:09:30,548 --> 00:09:32,381
+That's as wide as a dinner plate.
+
+200
+00:09:32,918 --> 00:09:35,118
+And from now on, it gets worse.
+
+201
+00:09:35,418 --> 00:09:37,578
+Feeding time comes every other move.
+
+202
+00:09:40,328 --> 00:09:42,908
+The Goliath Queen moves like a queen.
+
+203
+00:09:42,948 --> 00:09:44,888
+But at feeding time, she can bite.
+
+204
+00:09:45,228 --> 00:09:48,188
+Whatever she bites joins
+my side, as a spider.
+
+205
+00:09:48,568 --> 00:09:50,428
+That rook is a tarantula now.
+
+206
+00:09:50,468 --> 00:09:52,008
+It even gets its own power.
+
+207
+00:09:53,035 --> 00:09:55,075
+The plan? Bite everything,
+
+208
+00:09:55,115 --> 00:09:56,855
+and build my own army.
+
+209
+00:09:57,454 --> 00:09:59,834
+The Goliath Queen crawls to A1.
+
+210
+00:09:59,874 --> 00:10:03,274
+D6. Feeding frenzy,
+but nothing to bite yet.
+
+211
+00:10:03,334 --> 00:10:07,094
+E4. Knight H6. She moves to C1.
+
+212
+00:10:07,214 --> 00:10:08,574
+Knight C6.
+
+213
+00:10:08,854 --> 00:10:10,814
+Frenzy again. Still nothing.
+
+214
+00:10:10,954 --> 00:10:14,074
+B4. Rook G8. G4.
+
+215
+00:10:14,154 --> 00:10:15,614
+Bishop takes G4.
+
+216
+00:10:15,774 --> 00:10:18,974
+Frenzy. D4. Knight takes D4.
+
+217
+00:10:19,054 --> 00:10:20,834
+And the queen climbs to F4.
+
+218
+00:10:20,874 --> 00:10:22,318
+Right next to that bishop.
+
+219
+00:10:22,734 --> 00:10:24,694
+F6. Feeding time!
+
+220
+00:10:24,734 --> 00:10:26,634
+The Goliath Queen bites the bishop.
+
+221
+00:10:26,674 --> 00:10:28,014
+Now it's my black widow!
+
+222
+00:10:28,554 --> 00:10:29,943
+The knight takes it back.
+
+223
+00:10:29,994 --> 00:10:32,354
+C3. And the knight jumps to E5.
+
+224
+00:10:32,394 --> 00:10:33,754
+Next to the queen again.
+
+225
+00:10:34,034 --> 00:10:35,814
+Frenzy! The knight is mine.
+
+226
+00:10:35,854 --> 00:10:37,454
+Knight C2, check.
+
+227
+00:10:37,574 --> 00:10:39,994
+King F1. And F takes E5.
+
+228
+00:10:40,034 --> 00:10:41,478
+They eat their own knight.
+
+229
+00:10:41,904 --> 00:10:44,984
+Frenzy again, so she bites pawn E5.
+
+230
+00:10:45,064 --> 00:10:46,404
+Now it's a jumping spider.
+
+231
+00:10:46,444 --> 00:10:48,764
+Queen D7. King G1.
+
+232
+00:10:48,804 --> 00:10:50,504
+And their queen comes to E6.
+
+233
+00:10:50,544 --> 00:10:52,224
+Right next to my new spider.
+
+234
+00:10:52,534 --> 00:10:55,814
+Feeding time! The jumping
+spider pounces on the queen!
+
+235
+00:10:56,134 --> 00:10:58,914
+Stockfish's own pawn
+just ate its own queen!
+
+236
+00:10:59,506 --> 00:11:02,686
+And now Stockfish is only
+about three points ahead.
+
+237
+00:11:02,866 --> 00:11:04,066
+It castles long.
+
+238
+00:11:04,106 --> 00:11:05,706
+My queen goes to F7.
+
+239
+00:11:05,746 --> 00:11:06,846
+Rook H8.
+
+240
+00:11:07,126 --> 00:11:09,906
+Feeding time! The bishop on F8 is mine.
+
+241
+00:11:09,946 --> 00:11:11,186
+The rook takes it.
+
+242
+00:11:11,226 --> 00:11:12,826
+So my queen takes E7.
+
+243
+00:11:12,866 --> 00:11:15,686
+Rook F6. And look where
+the king is hiding.
+
+244
+00:11:15,986 --> 00:11:18,706
+Feeding time! She bites the rook on D8.
+
+245
+00:11:18,766 --> 00:11:21,066
+Now it's my rook,
+right next to the king.
+
+246
+00:11:21,166 --> 00:11:22,166
+Checkmate!
+
+247
+00:11:23,836 --> 00:11:26,016
+Stage five. We won!
+
+248
+00:11:26,056 --> 00:11:27,816
+We actually beat Stockfish.
+
+249
+00:11:28,146 --> 00:11:33,226
+Stockfish lost its queen, a rook,
+two bishops, a knight and two pawns.
+
+250
+00:11:33,266 --> 00:11:35,226
+Five of them were bitten to my side.
+
+251
+00:11:35,266 --> 00:11:37,433
+And the Goliath Queen was never caught.
+
+252
+00:11:37,766 --> 00:11:40,586
+The trick? Stockfish's
+own pieces beat it.
+
+253
+00:11:40,826 --> 00:11:43,046
+Now imagine all the spiders at once.
+
+254
+00:11:44,046 --> 00:11:45,646
+Everybody is here.
+
+255
+00:11:45,806 --> 00:11:49,986
+Eight jumping spiders, two trapdoor
+spiders, two black widows,
+
+256
+00:11:50,026 --> 00:11:52,406
+two tarantulas, and the Goliath Queen.
+
+257
+00:11:53,126 --> 00:11:54,466
+In a feeding frenzy.
+
+258
+00:11:54,506 --> 00:11:55,926
+This is the final battle.
+
+259
+00:11:57,006 --> 00:11:58,646
+But Stockfish came prepared.
+
+260
+00:11:58,706 --> 00:12:01,428
+All eight of its pawns are
+loaded with bug spray.
+
+261
+00:12:03,946 --> 00:12:05,866
+Here's how the bug spray works.
+
+262
+00:12:06,006 --> 00:12:08,728
+Every one of Stockfish's
+pawns is loaded with it.
+
+263
+00:12:08,916 --> 00:12:12,136
+If a spider uses its power
+on one, it gets sprayed.
+
+264
+00:12:12,586 --> 00:12:15,686
+But outside feeding time,
+my pieces are just pieces,
+
+265
+00:12:15,826 --> 00:12:17,586
+so a normal capture is safe.
+
+266
+00:12:18,936 --> 00:12:21,576
+The plan? Don't touch the spray pawns,
+
+267
+00:12:21,616 --> 00:12:23,116
+and eat everything else.
+
+268
+00:12:23,766 --> 00:12:28,766
+C3. E5. Feeding frenzy already,
+but nothing is close.
+
+269
+00:12:28,846 --> 00:12:31,966
+Knight H3. D5. B3.
+
+270
+00:12:32,146 --> 00:12:33,406
+Knight C6.
+
+271
+00:12:33,756 --> 00:12:36,936
+Frenzy again. My black
+widow comes out to A3.
+
+272
+00:12:37,116 --> 00:12:38,456
+And their bishop takes her.
+
+273
+00:12:38,496 --> 00:12:40,316
+My trapdoor spider takes back.
+
+274
+00:12:40,396 --> 00:12:43,729
+And their other bishop takes my
+other trapdoor spider on H3.
+
+275
+00:12:43,980 --> 00:12:48,680
+Feeding time! The jumping spider
+on H2 pounces on that bishop.
+
+276
+00:12:49,190 --> 00:12:52,590
+Queen D6. My trapdoor
+spider sneaks to B5.
+
+277
+00:12:52,630 --> 00:12:54,950
+Queen E7. And now, look.
+
+278
+00:12:55,300 --> 00:12:58,800
+Feeding time! A7,
+the knight, and the queen!
+
+279
+00:12:58,980 --> 00:13:00,980
+But A7 was a spray pawn.
+
+280
+00:13:01,080 --> 00:13:02,560
+My spider gets sprayed.
+
+281
+00:13:03,050 --> 00:13:04,090
+Still worth it.
+
+282
+00:13:04,170 --> 00:13:06,110
+Now we're about seven points ahead.
+
+283
+00:13:06,150 --> 00:13:08,450
+Knight F6. Rook C1.
+
+284
+00:13:08,550 --> 00:13:09,830
+Rook takes A2.
+
+285
+00:13:10,149 --> 00:13:13,989
+Feeding time! The jumping
+spider on B3 eats the rook!
+
+286
+00:13:14,149 --> 00:13:15,369
+Stockfish castles.
+
+287
+00:13:15,409 --> 00:13:17,529
+Rook G1. Rook A8.
+
+288
+00:13:17,959 --> 00:13:19,639
+Feeding time. G4.
+
+289
+00:13:19,679 --> 00:13:21,979
+Rook takes A2. Rook C2.
+
+290
+00:13:22,019 --> 00:13:23,239
+Rook back to A8.
+
+291
+00:13:23,279 --> 00:13:26,359
+Feeding time, and my
+spider on C3 can't resist.
+
+292
+00:13:26,419 --> 00:13:27,919
+It pounces on E5.
+
+293
+00:13:27,959 --> 00:13:29,679
+A spray pawn. Sprayed.
+
+294
+00:13:30,229 --> 00:13:32,869
+D4. My rook takes C7.
+
+295
+00:13:32,909 --> 00:13:34,729
+A normal move, so it's safe.
+
+296
+00:13:34,769 --> 00:13:37,369
+D3. And now, look at that row.
+
+297
+00:13:37,619 --> 00:13:40,019
+Feeding time! The tarantula stampedes.
+
+298
+00:13:40,059 --> 00:13:44,119
+F7, G7, H7! But all
+three were spray pawns.
+
+299
+00:13:44,159 --> 00:13:45,159
+Sprayed.
+
+300
+00:13:45,463 --> 00:13:48,883
+Knight D5. E takes D3.
+
+301
+00:13:49,003 --> 00:13:50,743
+Rook E8, check.
+
+302
+00:13:50,803 --> 00:13:52,703
+Feeding time, but I have to block.
+
+303
+00:13:52,803 --> 00:13:55,203
+Bishop E2. Knight F4.
+
+304
+00:13:55,243 --> 00:13:57,423
+The Goliath Queen crawls to A4.
+
+305
+00:13:57,463 --> 00:13:58,703
+Rook F8.
+
+306
+00:13:59,043 --> 00:14:02,443
+Feeding time! The jumping
+spider on G4 eats the knight.
+
+307
+00:14:02,523 --> 00:14:04,943
+King F7. And Stockfish sees it.
+
+308
+00:14:04,983 --> 00:14:06,094
+Checkmate is coming.
+
+309
+00:14:06,418 --> 00:14:08,698
+Queen D7, check.
+
+310
+00:14:08,998 --> 00:14:11,598
+King F6. Feeding time.
+
+311
+00:14:11,718 --> 00:14:13,438
+My rook goes to G7.
+
+312
+00:14:13,478 --> 00:14:17,818
+B6. Bishop G4. Rook E8, check.
+
+313
+00:14:18,178 --> 00:14:21,218
+Feeding time! The Goliath
+Queen bites the rook.
+
+314
+00:14:21,318 --> 00:14:23,398
+Now it's mine. B5.
+
+315
+00:14:23,498 --> 00:14:25,498
+And the new rook slides to F8.
+
+316
+00:14:25,598 --> 00:14:26,598
+Checkmate!
+
+317
+00:14:29,668 --> 00:14:32,828
+We did it. We beat Stockfish eighteen.
+
+318
+00:14:32,868 --> 00:14:34,708
+With spiders from my attic.
+
+319
+00:14:34,908 --> 00:14:38,208
+Stockfish lost fourteen pieces,
+including the queen.
+
+320
+00:14:38,328 --> 00:14:39,988
+We lost seven spiders.
+
+321
+00:14:40,308 --> 00:14:41,368
+And the bug spray?
+
+322
+00:14:41,408 --> 00:14:43,128
+It got three of my spiders.
+
+323
+00:14:43,268 --> 00:14:44,448
+But it wasn't enough.
+
+324
+00:14:45,498 --> 00:14:47,758
+So, which spider was the best?
+
+325
+00:14:47,878 --> 00:14:51,238
+The jumping spiders, the trapdoor
+spiders, the black widows,
+
+326
+00:14:51,278 --> 00:14:53,498
+the tarantulas, or the Goliath Queen?
+
+327
+00:14:53,718 --> 00:14:55,051
+Tell me in the comments.
+
+328
+00:14:55,178 --> 00:14:57,618
+And subscribe, so you
+don't miss the next one.
+
+329
+00:14:57,658 --> 00:14:59,938
+Wait. Why are there eyes in the attic?

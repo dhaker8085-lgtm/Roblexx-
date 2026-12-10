@@ -1,0 +1,86 @@
+﻿========================================================================
+SEO PACK - Chess, But My Pieces Are SPIDERS...
+========================================================================
+
+--- TITLE (use this one) ---
+Chess, But My Pieces Are SPIDERS...
+
+--- OTHER TITLES (for A/B tests) ---
+I Found a Chessboard Full of Spiders in the Attic...
+Can SPIDERS Beat Stockfish 18?
+
+--- THUMBNAIL ---
+thumbnail_1.jpg (1280x720, upload this), thumbnail_1.png (1920x1080). AI prompts in the same style: thumbnail_prompts.txt
+
+--- DESCRIPTION ---
+Chess, but my pieces are SPIDERS! 🕷️ Every third move it is FEEDING TIME, and my pieces wake up as spiders with real powers. Can jumping spiders, trapdoor spiders, black widows, tarantulas and the Goliath Queen beat Stockfish 18, one of the strongest chess engines in the world?
+
+Nobody goes up to the attic. I did, and under the cobwebs I found an old chessboard... and eight little eyes opened. Stockfish can't see spiders. On its screen, this is just a normal game of chess... until a little pawn pounces on its queen. 😱
+
+Each stage unlocks a new spider. From stage 5, feeding time comes every other move: FEEDING FRENZY. And in the final battle, every spider fights at once, but all of Stockfish's pawns are loaded with BUG SPRAY. Who wins?
+
+🕷️ THE SPIDER ARMY
+🦘 Jumping spiders (pawns): POUNCE, 1 or 2 squares in any direction, over anything
+🚪 Trapdoor spiders (knights): AMBUSH, up to three bites in one turn
+🕸️ Black widows (bishops): WEB TRAP, enemies on its diagonals can't move for two moves
+🐾 Tarantulas (rooks): STAMPEDE down a line, eating everything in the way
+👑 The Goliath Queen (queen): one VENOM bite, and the piece fights for me
+🧴 Stockfish's bug spray pawns: use a power on one, and the spider is sprayed
+
+💬 Which spider was the best? And what should my pieces turn into next?
+
+🔔 Subscribe for more weird chess armies!
+
+⏱️ CHAPTERS
+0:00 I found a chessboard full of spiders
+0:56 The rules: every 3rd move is feeding time
+1:25 Stage 1: The jumping spiders
+3:11 Stage 2: The trapdoor spiders
+5:07 Stage 3: The black widows
+7:10 Stage 4: The tarantulas
+9:18 Stage 5: The Goliath Queen (and the feeding frenzy)
+11:43 FINAL BATTLE: spiders vs bug spray
+14:45 Which spider was best?
+
+⚙️ HOW IT WORKS
+This is a modded chess show. Every Stockfish move is a real Stockfish move (60,000 nodes per move, choosing from its normal legal moves). Stockfish doesn't know about the monsters or their powers. My moves were picked for a fun game, and the six games were chosen from 10,143 computer-played attempts.
+
+#chess #stockfish #spiders
+
+--- TAGS ---
+chess but my pieces are, chess but, chess but my pieces are spiders, spiders, spider chess, chess monsters, monster chess, modded chess, chess with powers, chess vs stockfish, can stockfish be beaten, stockfish 18, stockfish, chess army, chess variants, funny chess, chess animation, chess challenge, tarantula, chess
+
+--- SETTINGS ---
+Video file        : Chess_But_My_Pieces_Are_SPIDERS.mp4
+Subtitles         : captions_en.srt (English)
+Category          : Gaming
+Video language    : English
+Made for kids     : answer this yourself when you publish (suggested: No)
+Altered / AI      : No (a cartoon that does not look real)
+Comments          : On
+
+--- END SCREEN ---
+A subscribe button and one more video, from 14:57 to the end.
+
+--- PINNED COMMENT ---
+Be honest: which spider was the best? And what should my pieces turn into next? 🕷️
+🦘 Jumping spiders (pawns)
+🚪 Trapdoor spiders (knights)
+🕸️ Black widows (bishops)
+🐾 Tarantulas (rooks)
+👑 The Goliath Queen (queen)
+
+--- THE GAMES (real Stockfish moves) ---
+Stage 1 (Jumpers): lost in 13 moves
+Stage 2 (Trapdoors): lost in 14 moves
+Stage 3 (Widows): lost in 14 moves
+Stage 4 (Tarantulas): lost in 19 moves
+Stage 5 (Goliath): WON in 18 moves
+Stage 6 (final battle): WON in 25 moves
+Games tried per stage: 1,712, 1,905, 1,934, 1,822, 1,954, 816 (total 10,143)
+
+--- BEFORE YOU PUBLISH ---
+[ ] watched the whole video once with sound
+[ ] the voice you used allows commercial use (Edge voices / your ElevenLabs plan)
+[ ] answered the audience and AI questions
+[ ] added the end screen, pinned the comment
