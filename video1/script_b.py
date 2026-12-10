@@ -57,20 +57,22 @@ REP3 = [
 ]
 
 GAME4 = [
-    [('g4a', .7, "{plan}The plan? {pl:OPEN A LINE|GLOW}Open a line,"),
-     ('g4b', .2, "{pl:THEN ROLL|A4}then roll.{planend}")],
-    [('g4c', .6, "{z:full}{s0}C4. {s1}E5. {s2}Rook C1. {s3}C5. {s4!}{pt}Lights out, but there are no open lines yet. F4. {s5}Bishop E7."),
-     ('g4d', .3, "{z:full}So I give away {s6!}a pawn on H4. {s7!}{sf:free pawn. check.}Bishop takes, check. {s8}King D1. {s9}Queen E7. And now, {hi:h4 h7 h8|A4|1.6}this line is open.")],
-    [('g4e', .3, "{z:h7,1.3}{s10!}{pt}Lights out! The golem rolls. {rampage}The bishop, {rampage}a pawn, {rampage}{t:THE ROOK!|GOLD|160|botl|1.4}{sf:!what?!}and the rook!"),
-     ('g4f', .5, "{z:full}{s11}King F8. {s12}A3. {s13}E takes F4. {s14!}My golem steps back to H7. {s15!}{sf:develop.}Knight C6. And now, look at {hi:g7 f7 e7 d7 b7 a7|A4|1.6}that row.")],
-    [('g4g', .3, "{z:e7,1.2}{s16!}{pt}Lights out! The golem rolls down the whole row. {rampage}G7, {rampage}F7, {rampage}{t:THE QUEEN!!|GOLD|180|botl|1.6}{sf:!STOP!}the queen, {rampage}D7, {rampage}B7, {rampage}{t:6 IN ONE ROLL!|A4|160|bot|1.6}A7! Six pieces in one move!"),
-     ('g4h', .5, "{z:full}{s17!}{sf:got it.}But the rook takes my golem. {score}And Stockfish is still {t:7 POINTS AHEAD|RED|110|top|1.6}seven points ahead.")],
-    [('g4i', .6, "{z:full}{danger}{s18}D4. {s19}Knight takes. {s20}G4. {s21}Bishop takes. {s22!}{pt}Lights out, but my other golem has no open line. King E1. {s23}Rook E7. {s24}Rook A1."),
-     ('g4j', .3, "{s25!}{sf:check.}Rook takes E2, check. {s26}King D1. {s27}F3. {s28!}{pt}Lights out, and nothing to roll over. King C1. {s29}Bishop F5. {s30}A4. {s31}Knight B3, check. {s32}King D1. {s33!}{sf:good game.}Bishop C2. {t:CHECKMATE|RED|170|botl|2}Checkmate.")],
+    [('g4a', .7, "{plan}The plan? {pl:FIND AN OPEN LINE|GLOW}Find an open line,"),
+     ('g4b', .2, "{pl:THEN STAMPEDE|A4}then stampede.{planend}")],
+    [('g4c', .6, "{z:full}{s0}D4. {s1}D6. A tarantula {s2}walks to D1. {s3}Knight F6. {s4!}{pt}Feeding time, but no open line yet. It climbs to D3. {s5}Knight C6."),
+     ('g4d', .3, "{z:full}{s6}G3. {s7}H5. {s8}The tarantula slides over to A3. {s9!}{sf:free pawn.}Knight takes D4. And now, {hi:a3 a7 a8|A4|1.6}this line is open.")],
+    [('g4e', .3, "{z:a7,1.3}{s10!}{pt}Feeding time! The tarantula stampedes. {rampage}A7, {rampage}{t:THE ROOK!|GOLD|160|botl|1.4}{sf:!what?!}and the rook!"),
+     ('g4f', .5, "{z:full}{s11}Rook H6. {s12}King D1. {s13}Knight D7. {s14}F3. {s15!}{sf:defend.}Rook E6. And now, look at {hi:a8 c8 d8|A4|1.6}that row.")],
+    [('g4g', .3, "{z:c8,1.3}{s16!}{pt}Feeding time! {rampage}The bishop, {rampage}{t:THE QUEEN!!|GOLD|180|botl|1.6}{sf:!STOP!}and the queen! {s17!}{sf:got it.}But the king takes my tarantula."),
+     ('g4h', .5, "{z:full}{s18}E3. {s19}Knight takes F3. {s20}My last tarantula goes to F1. {s21!}{sf:free pawn.}Rook takes E3. And {hi:f3 f7 f8|A4|1.6}look up that line.")],
+    [('g4i', .3, "{z:f7,1.3}{s22!}{pt}Feeding time! {rampage}The knight, {rampage}F7, {rampage}{t:3 IN ONE RUN!|A4|160|bot|1.6}and the bishop! {s23!}{sf:got it.}But the knight takes it back."),
+     ('g4j', .5, "{z:full}{score}My spiders are gone, and Stockfish is still {t:8 POINTS AHEAD|RED|110|top|1.6}about eight points ahead. {danger}{s24}C4. {s25}Knight D7. {s26}G4. {s27}H takes G4. {s28!}{pt}Feeding time, with nobody to feed. King C1.")],
+    [('g4k', .6, "{s29}Rook H3. {s30}A4. {s31}Rook takes H2. {s32}A5. {s33!}{sf:new piece soon.}G3. {s34}C5. {s35}G2. {s36}B3."),
+     ('g4l', .3, "{s37!}{sf:style points.}And the pawn turns into {t:A ROOK?!|RED|150|top|1.6}a rook. Not even a queen. {t:CHECKMATE|RED|170|botl|2}Checkmate.")],
 ]
 REP4 = [
     [('e4a', .9, "Stage four. {stamp:FAILED}Failed."),
-     ('e4b', .25, "The golems ate {got}nine pieces, including the queen and a rook. But one golem {lost}got caught."),
-     ('e4c', .35, "The problem? While they were rolling, {note:NOBODY GUARDED MY KING|GOLD}nobody guarded my king."),
-     ('e4d', .3, "Time for the boss. {note:NEXT: THE ECLIPSE|A5}The Eclipse.")],
+     ('e4b', .25, "The tarantulas ate {got}seven pieces, including the queen and a rook. But both of them {lost}got caught."),
+     ('e4c', .35, "The problem? Every time they eat, {note:STOCKFISH EATS THEM BACK|GOLD}Stockfish eats them right back."),
+     ('e4d', .3, "I need pieces that can't be eaten back, because {note:NEXT: THE GOLIATH QUEEN|A5}they work for me now.")],
 ]
