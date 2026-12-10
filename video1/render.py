@@ -613,7 +613,7 @@ def hud(c, G, t, danger=0.):
     if th.startswith('!'): th, mood = th[1:], 'bad'
     panel(c, 1500, 40, 384, 100, bc)
     avatar_fish(c, 1514, 52, 76, t, mood=mood)
-    label(c, 'STOCKFISH 19', 1606, 88, 32, WHITE, 'title')
+    label(c, getattr(TH, 'SF_NAME', 'STOCKFISH 18'), 1606, 88, 32, WHITE, 'title')
     label(c, 'chess engine', 1606, 120, 22, 0xFFD9BBA0, 'bold')
     panel(c, 1500, 158, 384, 506, bc)
     label(c, 'WHAT STOCKFISH SEES', 1692, 198, 25, 0xFF8FE3D0, 'black', 'c')
