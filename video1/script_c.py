@@ -1,25 +1,24 @@
-"""Script part C (moon video): stages 5 and 6 and the outro. Game lines are written from the verified logs (game/game5-6.json)."""
+"""Script part C (spider video): stages 5 and 6 and the outro. Game lines are written from the verified logs (game/game5-6.json)."""
 
 GAME5 = [
-    [('g5a', .7, "{plan}The plan? {pl:SWALLOW EVERYTHING|A5}Swallow everything,"),
+    [('g5a', .7, "{plan}The plan? {pl:BITE EVERYTHING|A5}Bite everything,"),
      ('g5b', .2, "{pl:BUILD MY OWN ARMY|GRN}and build my own army.{planend}")],
-    [('g5c', .6, "{z:full}{s0}C3. {s1}E6. {s2!}{pt}Lights out, but there's nothing to swallow yet. B4. {s3!}{sf:free pawn.}Their bishop takes it. {s4}And I take the bishop back."),
-     ('g5d', .3, "{z:full}{s5}Queen H4. {s6}G3. {s7}Queen E7. {s8}My Eclipse floats to B3. {s9}E5. {s10}H3. {s11}Knight C6. {s12}E3. {s13!}{sf:free pawn.}And the knight takes B4. Right next to the Eclipse.")],
-    [('g5e', .3, "{z:b4,1.5}{s14!}{pt}Lights out! The Eclipse opens its mouth, and {bite}{t:SWALLOWED!|A5|180|bot|1.2}{sf:!my knight?!}swallows the knight! Now it's my knight. And on my side, a knight is a moon worm."),
-     ('g5f', .5, "{z:full}{s15}C6. {s16}The Eclipse moves to A3. {s17!}{sf:nothing to see.}H5. And now, {hi:c6 e7 g8|A2|1.6}look at this."),
-     ('g5g', .3, "{z:e7,1.4}{s18!}{pt}Darkness! My new worm goes underground. {hunt}C6, {hunt}{t:THE QUEEN!!|GOLD|180|botl|1.6}{sf:!WHAT?!}the queen, {hunt}and the knight! Stockfish's own knight just ate its own queen!")],
-    [('g5h', .6, "{z:full}{s19!}{sf:got it.}The rook takes my worm. {score}But now Stockfish is only {t:4 POINTS AHEAD|GOLD|110|top|1.6}four points ahead. {s20}The Eclipse goes to D6. {s21}F6."),
-     ('g5i', .3, "{z:e5,1.5}{s22!}{pt}Lights out. {bite}{t:SWALLOWED!|A5|170|bot|1.2}Pawn E5. Mine. {s23}Rook F8. {s24}D4. {s25}A5. {s26!}{pt}Darkness again. {bite}Pawn D7. Mine too."),
-     ('g5j', .3, "{z:full}{s27}The bishop takes it. {s28}My new pawn steps to E6. {s29!}{sf:free pawn.}And the bishop takes that one too. {s30!}{pt}Lights out. {bite}{t:SWALLOWED!|A5|170|bot|1.2}{sf:!not my bishop!}And now the bishop is mine.")],
-    [('g5k', .6, "{z:full}{calm}{score}And for the first time in this video, {t:WE'RE WINNING|GRN|130|top|1.8}the score is on our side. {s31}Rook F7. {s32}King E2. {s33!}{sf:attack.}Rook E7."),
-     ('g5l', .3, "{z:e7,1.5}{s34!}{pt}Lights out. {bite}{t:SWALLOWED!|A5|180|bot|1.2}{sf:!...}The rook is mine too. {s35}King F8. {s36}My new bishop goes to D5. {s37!}{sf:last rook.}Rook E8."),
-     ('g5m', .3, "{z:e7,1.6}{s38!}{pt}My new rook steps away, and {t:CHECK!|RED|150|top|1.2}the Eclipse gives check! {s39}Their last rook blocks. {s40!}{sf:!...}And the Eclipse eats it. {t:CHECKMATE!|GOLD|190|botl|2.4}Checkmate!")],
+    [('g5c', .6, "{z:full}{s0}The Goliath Queen crawls to A1. {s1}D6. {s2!}{pt}Feeding frenzy, but nothing to bite yet. E4. {s3}Knight H6. {s4}She moves to C1. {s5}Knight C6."),
+     ('g5d', .3, "{z:full}{s6!}{pt}Frenzy again. Still nothing. B4. {s7}Rook G8. {s8}G4. {s9!}{sf:free pawn.}Bishop takes G4. {s10!}{pt}D4. {s11!}{sf:another one.}Knight takes D4. {s12}And the queen climbs to F4. Right next to that bishop.")],
+    [('g5e', .3, "{z:g4,1.5}{s13}F6. {s14!}{pt}Feeding time! The Goliath Queen {bite}{t:BITTEN!|A5|180|bot|1.2}{sf:!my bishop?!}bites the bishop. Now it's my black widow!"),
+     ('g5f', .5, "{z:full}{s15!}{sf:got it.}The knight takes it back. {s16}C3. {s17!}{sf:centre knight.}And the knight jumps to E5. Next to the queen again."),
+     ('g5g', .3, "{z:e5,1.5}{s18!}{pt}Bite! {bite}{t:BITTEN!|A5|170|bot|1.2}The knight is mine. {s19!}{sf:check.}Knight C2, check. {s20}King F1. {s21}And F takes E5. They eat their own knight.")],
+    [('g5h', .6, "{z:e5,1.5}{s22!}{pt}So she bites again. {bite}{t:BITTEN!|A5|170|bot|1.2}Pawn E5. Now it's a jumping spider. {s23}Queen D7. {s24}King G1. {s25!}{sf:attack.}And their queen comes to E6. Right next to my new spider."),
+     ('g5i', .3, "{z:e6,1.6}{s26!}{pt}Feeding time! The jumping spider {lunge}{t:THE QUEEN!!|GOLD|190|botl|1.8}{sf:!WHAT?!}pounces on the queen! Stockfish's own pawn just ate its own queen!")],
+    [('g5j', .6, "{z:full}{calm}{score}And now Stockfish is only {t:3 POINTS AHEAD|GOLD|110|top|1.6}about three points ahead. {s27!}{sf:king safety.}It castles long. {s28}My queen goes to F7. {s29}Rook H8."),
+     ('g5k', .3, "{z:f8,1.5}{s30!}{pt}Bite! {bite}The bishop on F8 is mine. {s31}The rook takes it. {s32}So my queen takes E7. {s33!}{sf:defend.}Rook F6. And look {hi:e7 d8 c8|A5|1.6}where the king is hiding."),
+     ('g5l', .3, "{z:d8,1.6}{s34!}{pt}Feeding time! {bite}{t:BITTEN!|A5|180|bot|1.4}{sf:!...}She bites the rook on D8. Now it's my rook, right next to the king. {t:CHECKMATE!|GOLD|190|botl|2.4}Checkmate!")],
 ]
 REP5 = [
     [('e5a', .9, "Stage five. {stamp:WE WON!}We won! {got}We actually beat Stockfish."),
-     ('e5b', .25, "Stockfish lost its queen, both rooks, both bishops, both knights and three pawns. Five of them got swallowed to my side. And the Eclipse {lost}was never caught."),
+     ('e5b', .25, "Stockfish lost its queen, a rook, two bishops, a knight and two pawns. Five of them were bitten to my side. And the Goliath Queen {lost}was never caught."),
      ('e5c', .35, "The trick? {note:STOCKFISH'S OWN PIECES BEAT IT|GOLD}Stockfish's own pieces beat it."),
-     ('e5d', .3, "Now imagine {note:NEXT: ALL THE MONSTERS|GRN}all the monsters at once.")],
+     ('e5d', .3, "Now imagine {note:NEXT: ALL THE SPIDERS|GRN}all the spiders at once.")],
 ]
 
 GAME6 = [

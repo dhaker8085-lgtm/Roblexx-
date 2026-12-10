@@ -1,0 +1,37 @@
+STAGE 5: I WON in 18 moves (1954 games searched, seed 918274015)
+step | who (me = my monsters, SF = Stockfish) | move | SAN | Stockfish eval in centipawns (+ = good for me, - = good for Stockfish) | what happened
+  s0  me  d1a1           Qa1        
+  s1  SF  d7d6           d6       -1201  
+  s2  me  e2e4           e4         POWER TURN
+  s3  SF  g8h6           Nh6      -1180  
+  s4  me  a1c1           Qc1        
+  s5  SF  b8c6           Nc6      -1174  
+  s6  me  b2b4           b4         POWER TURN
+  s7  SF  h8g8           Rg8      -1176  
+  s8  me  g2g4           g4         
+  s9  SF  c8g4           Bxg4     -1192  x Pg4
+  s10 me  d2d4           d4         POWER TURN
+  s11 SF  c6d4           Nxd4     -1207  x Pd4
+  s12 me  c1f4           Qf4        
+  s13 SF  f7f6           f6       -1258  
+  s14 me  f4-g4                     BITE bg4 TURNED; POWER TURN
+  s15 SF  h6g4           Nxg4     -954  x Bg4
+  s16 me  c2c3           c3         
+  s17 SF  g4e5           Ne5      -1059  
+  s18 me  f4-e5                     BITE ne5 TURNED; POWER TURN
+  s19 SF  d4c2           Nc2+     -938  
+  s20 me  e1f1           Kf1        
+  s21 SF  f6e5           fxe5     -849  x Ne5
+  s22 me  f4-e5                     BITE pe5 TURNED; POWER TURN
+  s23 SF  d8d7           Qd7      -828  
+  s24 me  f1g1           Kg1        
+  s25 SF  d7e6           Qe6      -888  
+  s26 me  e5-e6                     x qe6; LUNGE e5-e6; POWER TURN
+  s27 SF  e8c8           O-O-O    -339  
+  s28 me  f4f7           Qf7        
+  s29 SF  g8h8           Rh8      -378  
+  s30 me  f7-f8                     BITE bf8 TURNED; POWER TURN
+  s31 SF  h8f8           Rhxf8    -244  x Bf8
+  s32 me  f7e7           Qxe7       x pe7
+  s33 SF  f8f6           Rf6      -262  
+  s34 me  e7-d8                     BITE rd8 TURNED; POWER TURN
