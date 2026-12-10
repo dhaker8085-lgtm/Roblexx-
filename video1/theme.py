@@ -67,8 +67,8 @@ PARTICLES = {1: 'dust', 2: 'dust', 3: 'dust', 4: 'dust', 5: 'embers', 6: 'embers
 # the sky of the intro, stage cards and outro (2D, drawn by render.night_sky)
 SKY = dict(
     stars=110,
-    orb='crater', orb_col=0xFFFFF3D0, orb_glow=0xFFFFE9A8, orb_rim=0xFFFFF7DC,
-    land='trees', land_col=0xFF0C0E10, land_rim=0xFF5A5A70,
+    orb='none', orb_col=0xFFFFF3D0, orb_glow=0xFFFFE9A8, orb_rim=0xFFFFF7DC,
+    land='none', land_col=0xFF0C0E10, land_rim=0xFF5A5A70,
     dark=0xFF2A0610,
 )
 

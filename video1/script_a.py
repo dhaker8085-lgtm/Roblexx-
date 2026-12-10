@@ -41,7 +41,7 @@ CARD4 = [[('c4a', .5, "{k:stage}Stage four. Don't stand in a line."), ('c4b', .2
           ('c4c', .9, "{k:fact}Some female tarantulas live for more than twenty-five years. That's older than a lot of the people watching this.")]]
 CARD5 = [[('c5a', .5, "{k:stage}Stage five. The boss."), ('c5b', .3, "{k:name}The Goliath Queen!"),
           ('c5c', .9, "{k:fact}She's based on the Goliath birdeater, the heaviest spider on Earth. Its legs can be up to thirty centimeters across. That's as wide as a dinner plate."),
-          ('c5d', .5, "And from now on, it gets worse. {k:dark}{t:FEEDING FRENZY|VIOL|100|left|2.2}Feeding time comes every other move.")]]
+          ('c5d', .5, "And from now on, it gets worse. {k:dark}{t:FEEDING FRENZY|VIOL|100|top|2.2}Feeding time comes every other move.")]]
 CARD6 = [[('c6a', .6, "Everybody is here. Eight {k:m1}jumping spiders, two {k:m2}trapdoor spiders, two {k:m3}black widows, two {k:m4}tarantulas, and the {k:all}Goliath Queen."),
           ('c6b', .6, "{k:dark}In a feeding frenzy. This is the {k:name}final battle."),
           ('c6c', 1.2, "{k:silver}But Stockfish came prepared. All eight of its pawns are {k:burn}loaded with bug spray.")]]
@@ -52,23 +52,23 @@ POW1 = [
      ('p1c', .2, "{t:1 OR 2 SQUARES, ANY DIRECTION|WHITE|80|top|2.2}One or two squares in any direction, {k:a2}right over anything in the way.")],
 ]
 POW2 = [
-    [('p2a', 2.2, "{k:a}{z:d5,1.4,.7}The trapdoor spider {t:MOVES LIKE A KNIGHT|WHITE|92|bot}moves like a knight."),
-     ('p2b', .15, "But at {k:a0}feeding time, it can {t:AMBUSH!|A2|170|bot|1.3}ambush:"),
-     ('p2c', .2, "{k:a1}bite, {k:a2}bite, {k:a3}bite. {t:UP TO 3 BITES IN 1 TURN|GOLD|96|top|2}Up to three knight jumps in one turn, eating on every one.")],
+    [('p2a', 2.2, "{k:a}{z:e6,1.3,.7}The trapdoor spider {t:MOVES LIKE A KNIGHT|WHITE|92|bot}moves like a knight."),
+     ('p2b', .15, "But at {k:a0}feeding time, it can {t:AMBUSH!|A2|170|top|1.3}ambush:"),
+     ('p2c', .2, "{k:a1}bite, {k:a2}bite, {k:a3}bite. {t:UP TO 3 BITES IN 1 TURN|GOLD|96|bot|2}Up to three knight jumps in one turn, eating on every one.")],
 ]
 POW3 = [
     [('p3a', 2.2, "{k:a}{z:d4,1.35,.7}The black widow {t:MOVES LIKE A BISHOP|WHITE|92|bot}moves like a bishop."),
-     ('p3b', .15, "But at {k:a0}feeding time, she can {k:a1}{t:WEB TRAP!|A3|160|bot|1.3}shoot her web."),
+     ('p3b', .15, "But at {k:a0}feeding time, she can {k:a1}{t:WEB TRAP!|A3|160|top|1.3}shoot her web."),
      ('p3c', .3, "The first enemy she sees on every diagonal {t:STUCK FOR 2 MOVES|ICE|100|top|2}can't move, for two moves."),
      ('p3d', .3, "Stockfish wants to {hi:f6|RED|1.6}move its queen. {k:b}It can't. {k:b1}It's stuck in the web.")],
 ]
 POW4 = [
-    [('p4a', 2.2, "{k:a}{z:a4,1.4,.7}The tarantula {t:MOVES LIKE A ROOK|WHITE|92|bot}moves like a rook."),
-     ('p4b', .15, "But at {k:a0}feeding time, it can {t:STAMPEDE!|A4|170|bot|1.3}stampede:"),
+    [('p4a', 2.2, "{k:a}{z:full}The tarantula {t:MOVES LIKE A ROOK|WHITE|92|bot}moves like a rook."),
+     ('p4b', .15, "But at {k:a0}feeding time, it can {t:STAMPEDE!|A4|170|top|1.3}stampede:"),
      ('p4c', .2, "eight hairy legs, full speed, and it {k:a1}eats {k:a2}every {k:a3}enemy in the way.")],
 ]
 POW5 = [
-    [('p5a', 2.2, "{k:a}{z:d5,1.4,.7}The Goliath Queen moves like a queen. But at {k:a0}feeding time, she can {k:a1}{t:VENOM BITE!|A5|170|bot|1.3}bite."),
+    [('p5a', 2.2, "{k:a}{z:d5,1.2,.7}The Goliath Queen moves like a queen. But at {k:a0}feeding time, she can {k:a1}{t:VENOM BITE!|A5|170|bot|1.3}bite."),
      ('p5b', .3, "Whatever she bites {t:JOINS MY SIDE|GOLD|130|top|2}joins my side, as a spider."),
      ('p5c', .4, "That rook is a tarantula now. It even gets {t:ITS OWN POWER|A4|100|top|1.8}its own power.")],
 ]

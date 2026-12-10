@@ -136,7 +136,7 @@ def pup(c, t, a):
             kn = (500 + sx * (190 + k * 20), 690 - up * .6 + k * 40)
             an = (500 + sx * (238 + k * 14), 780 - up * .3 + k * 40)
             ft = (500 + sx * (244 + k * 18), 888 if k == 0 else 960)
-            leg(c, [r, kn, an, ft], 30, JUMP_L, 7)
+            leg(c, [r, kn, an, ft], 30, JUMP_L, 7, 0xFF56627A)
     # abdomen behind the head
     ab = shag([(500, 548 - up), (640, 600 - up), (670, 700 - up), (600, 770 - up), (400, 770 - up), (330, 700 - up), (360, 600 - up)],
               40, 12, (0, .3), 11)
@@ -154,7 +154,7 @@ def pup(c, t, a):
         kn = (500 + sx * (205 + 15 * a), hy - 150 - 60 * a)
         an = (500 + sx * (240 + 10 * a), hy - 250 - 60 * a)
         ft = (500 + sx * (262 - 10 * a), hy - 190 - 120 * a)
-        leg(c, [r, kn, an, ft], 34, JUMP_L, 8)
+        leg(c, [r, kn, an, ft], 32, JUMP_L, 8, 0xFF56627A)
     # jaws
     chelicerae(c, 500, hy + 108, 40, 46, a, CYAN, 26)
     # eyes: two HUGE main eyes, two side eyes, two small top eyes
@@ -200,7 +200,7 @@ def prowler(c, t, a):
     # the spider bursting out, leaning right (knight-like silhouette)
     c.save()
     c.translate(500, 470)
-    c.scale(1.35, 1.35)
+    c.scale(1.6, 1.6)
     c.translate(-500, -470)
     dx, dy = 40 * a, -70 * a
     cx, cy = 530 + dx, 340 + dy + 4 * br
@@ -436,7 +436,7 @@ def silver(c, t, a):
 # ---------------------------------------------------------------- public interface
 KINDS = ('pup', 'prowler', 'howler', 'brute', 'alpha', 'silver')
 FUNCS = dict(pup=pup, prowler=prowler, howler=howler, brute=brute, alpha=alpha_, silver=silver)
-TOPS = dict(pup=490, prowler=110, howler=25, brute=435, alpha=40, silver=225)
+TOPS = dict(pup=490, prowler=10, howler=25, brute=435, alpha=40, silver=225)
 draw, sprite, EYES = P.monster_api(FUNCS, TOPS)
 
 # the thumbnail: the white tarantula bites the black queen
