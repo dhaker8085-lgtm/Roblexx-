@@ -1290,7 +1290,7 @@ def cine_section(c, t, name, a, d):
         vignette(c, .7)
         im = art(TH.HOST.get('image', 'host'))
         f = eout(clamp(a / 1.4))
-        x, y = lerp(-200, 520, f), 1000 - abs(math.sin(a * 7)) * 18 * (1 - f)
+        x, y = lerp(2150, 1330, f), 1000 - abs(math.sin(a * 7)) * 18 * (1 - f)
         if im:
             h = 520
             w = h * im.width() / im.height()
@@ -1322,7 +1322,7 @@ def cine_section(c, t, name, a, d):
             gx, gy = tp(*pts['glass_c'][:2])
             gt = tp(*pts['glass_top'][:2])[1] if 'glass_top' in pts else gy - 400
             gb = tp(*pts['glass_bot'][:2])[1] if 'glass_bot' in pts else gy + 400
-            hw = (gb - gt) * .36
+            hw = (gb - gt) * .29
             c.save(); c.clipRect(skia.Rect.MakeLTRB(gx - hw, gt, gx + hw, gb))
             cracks2(c, gx + 40, gy - 60, 520, clamp((t - tc) / .6), 9)
             c.restore()
