@@ -1,0 +1,49 @@
+THUMBNAIL PROMPTS - Chess, But My Pieces Are MUTANTS...
+(Same style as the competitor's viral thumbnails: no text, close-up of a green and cream chessboard,
+a WHITE monster BITING a cracked BLACK chess piece. Paste one prompt into ChatGPT. Size 16:9, 1280x720.)
+
+=====================================================================
+PROMPT 1 (best: the two-headed mutant hound bites the black queen)
+=====================================================================
+A 16:9 YouTube thumbnail in a bold 2D cartoon vector style with thick black outlines, flat cel shading and soft
+shadows. Extreme close-up of a giant chessboard with green and cream squares, slightly blurred at the edges.
+On the right, a huge chalk-white mutant hound monster that is also a white chess knight: TWO snarling dog heads
+on two thick necks, pointy ears, glowing toxic-green veins under its pale skin, furious glowing green eyes,
+dripping neon-green goo from its jaws, sitting on a white chess base. BOTH heads are biting a big chunk out of a
+black chess QUEEN on the left: the queen is cracked all over, two round bite marks with tooth marks torn out of
+her crown, black stone chips fly out, shake lines show she is trembling with big scared eyes. A black king is
+cut off at the left edge. Toxic green glow and radioactive sparks behind the hound. High contrast, the white
+monster pops off the board. No text, no letters, no numbers, no logo, no watermark.
+
+=====================================================================
+PROMPT 2 (the Radiation Queen mutates the black king)
+=====================================================================
+A 16:9 YouTube thumbnail in a bold 2D cartoon vector style with thick black outlines and flat cel shading.
+Close-up of a green and cream chessboard. On the right, a tall pale-lavender zombie queen monster as a white
+chess queen, wearing a spiky crown in front of a glowing yellow-and-black radiation trefoil halo, glowing green
+eyes, a creepy grin with sharp teeth, green veins on her arms. She touches a black chess KING on the left with
+one glowing finger: from that point the king is turning toxic green, cracking and bubbling, with a terrified
+face, black chips flying. A black pawn is cut off at the left edge. Purple-green glow, radioactive sparks,
+readable on a phone. No text, no letters, no numbers, no logo, no watermark.
+
+=====================================================================
+PROMPT 3 (the mutant brute smashes a black rook)
+=====================================================================
+A 16:9 YouTube thumbnail in a bold 2D cartoon vector style with thick black outlines and flat cel shading.
+Close-up of a green and cream chessboard. On the right, a massive muscular pale-white hulk monster that is a
+white chess rook: a metal castle battlement crown on its head, glowing green eyes, angry toothy mouth, glowing
+green veins on huge arms. It smashes both fists down on a black chess ROOK on the left, which shatters into
+cracked black stone chunks, scared big eyes. A black knight is cut off at the left edge. Green radioactive glow,
+dust and sparks, high contrast. No text, no letters, no numbers, no logo, no watermark.
+
+=====================================================================
+PROMPT 4 (glowing rat bites the black queen, secret-lab tube behind)
+=====================================================================
+A 16:9 YouTube thumbnail in a bold 2D cartoon vector style with thick black outlines and flat cel shading.
+Close-up of a green and cream chessboard. On the right, a chubby pale-white mutant rat monster standing on a
+white chess pawn base, huge buck teeth, glowing toxic-green eyes and veins, pink tail. It is biting a big chunk
+out of a black chess QUEEN on the left: cracked, tooth-mark bite in her crown, black chips flying, terrified
+eyes. Behind them, slightly blurred, a broken glass lab tube leaking glowing green liquid. Toxic green glow,
+high contrast, readable on a phone. No text, no letters, no numbers, no logo, no watermark.
+
+Tip: attach deliver/thumbnail_1.png as a reference image and say "same layout and style, more polished".
