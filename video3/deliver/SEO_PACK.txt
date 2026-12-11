@@ -1,0 +1,86 @@
+﻿========================================================================
+SEO PACK - Chess, But My Pieces Are MUTANTS...
+========================================================================
+
+--- TITLE (use this one) ---
+Chess, But My Pieces Are MUTANTS...
+
+--- OTHER TITLES (for A/B tests) ---
+I Opened Tube Five in a Secret Lab...
+Can MUTANTS Beat Stockfish 18?
+
+--- THUMBNAIL ---
+thumbnail_1.jpg (1280x720, upload this), thumbnail_1.png (1920x1080). AI prompts in the same style: thumbnail_prompts.txt
+
+--- DESCRIPTION ---
+Can an army of radioactive mutants beat Stockfish 18, the strongest chess engine in the world? ☢️♟️
+
+In this modded chess challenge, I got a job at a secret radiation lab, and the chess pieces in the containment tubes turned into MUTANTS. Every one of them has a superpower. I unlock one mutant per round, and in the final round the whole mutant army attacks Stockfish at once. Stockfish can't see any of their powers. It thinks it's playing a normal game of chess.
+
+Scurrying rats, double bites, toxic clouds, smashing brutes, a Radiation Queen that mutates anything she touches... is it enough to beat an engine that never makes a mistake? From stage 5 it's a TOTAL MELTDOWN, and in the final battle every one of Stockfish's pawns is made of LEAD. Watch to the end to see who wins the war. 😈
+
+☢️ THE MUTANT ARMY
+🐀 Glowing rats (pawns): SCURRY, 1 or 2 squares in any direction, over anything
+🐕 Two-headed hounds (knights): DOUBLE BITE, up to three bites in one turn
+☠️ Toxic prophets (bishops): TOXIC CLOUD, enemies on its diagonals can't move for two moves
+💪 Mutant brutes (rooks): SMASH down a line, eating everything in the way
+👑 The Radiation Queen (queen): one touch, and the piece MUTATES to my side
+🛡️ Stockfish's lead pawns: eat one with a power, and the mutant shuts down
+
+💬 Which mutant was the strongest? Tell me in the comments! And what army should fight Stockfish next?
+
+🔔 Subscribe for more weird chess armies!
+
+⏱️ CHAPTERS
+0:00 Tube five in the secret lab
+1:09 The rules: every 3rd move is a meltdown
+1:40 Stage 1: The glowing rats
+3:27 Stage 2: The two-headed hounds
+5:18 Stage 3: The toxic prophets
+7:32 Stage 4: The mutant brutes
+9:44 Stage 5: The Radiation Queen (and the total meltdown)
+12:02 FINAL BATTLE: mutants vs lead shielding
+14:41 Which mutant was best?
+
+⚙️ HOW IT WORKS
+This is a modded chess show. Every Stockfish move is a real Stockfish move (60,000 nodes per move, choosing from its normal legal moves). Stockfish doesn't know about the monsters or their powers. My moves were picked for a fun game, and the six games were chosen from 3,159 computer-played attempts.
+
+#stockfish #chess #chessvariants
+
+--- TAGS ---
+mutants, stockfish, chess, chess but, army chess, chess memes, chess but my pieces are, chess but my pieces are mutants, mutant chess, radiation, secret lab, stockfish 18, chess vs stockfish, modded chess, chess variants, funny chess, chess animation, area 51
+
+--- SETTINGS ---
+Video file        : Chess_But_My_Pieces_Are_MUTANTS.mp4
+Subtitles         : captions_en.srt (English)
+Category          : Gaming
+Video language    : English
+Made for kids     : answer this yourself when you publish (suggested: No)
+Altered / AI      : No (a cartoon that does not look real)
+Comments          : On
+
+--- END SCREEN ---
+A subscribe button and one more video, from 14:54 to the end.
+
+--- PINNED COMMENT ---
+Be honest: which mutant was the strongest? Tell me in the comments! And what army should fight Stockfish next? ☢️
+🐀 Glowing rats (pawns)
+🐕 Two-headed hounds (knights)
+☠️ Toxic prophets (bishops)
+💪 Mutant brutes (rooks)
+👑 The Radiation Queen (queen)
+
+--- THE GAMES (real Stockfish moves) ---
+Stage 1 (Rats): lost in 15 moves
+Stage 2 (Hounds): lost in 15 moves
+Stage 3 (Prophets): lost in 18 moves
+Stage 4 (Brutes): lost in 21 moves
+Stage 5 (The Queen): WON in 18 moves
+Stage 6 (final battle): WON in 23 moves
+Games tried per stage: 528, 634, 589, 559, 600, 249 (total 3,159)
+
+--- BEFORE YOU PUBLISH ---
+[ ] watched the whole video once with sound
+[ ] the voice you used allows commercial use (Edge voices / your ElevenLabs plan)
+[ ] answered the audience and AI questions
+[ ] added the end screen, pinned the comment

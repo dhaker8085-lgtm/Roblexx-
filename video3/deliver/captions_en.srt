@@ -1,0 +1,1396 @@
+1
+00:00:00,200 --> 00:00:02,760
+Alarm. Sector seven.
+
+2
+00:00:02,940 --> 00:00:04,500
+Specimen five is out.
+
+3
+00:00:04,720 --> 00:00:05,880
+Three days earlier.
+
+4
+00:00:06,280 --> 00:00:08,200
+I got a job at a secret lab.
+
+5
+00:00:08,380 --> 00:00:09,760
+There was only one rule.
+
+6
+00:00:10,000 --> 00:00:11,580
+Never open tube five.
+
+7
+00:00:12,030 --> 00:00:14,350
+Inside, there were five glass tubes.
+
+8
+00:00:14,490 --> 00:00:16,450
+And in every tube, a chess piece.
+
+9
+00:00:16,790 --> 00:00:18,346
+Then they opened their eyes.
+
+10
+00:00:18,590 --> 00:00:21,030
+And tube five? It was watching me.
+
+11
+00:00:21,190 --> 00:00:22,610
+Then the glass cracked.
+
+12
+00:00:23,110 --> 00:00:26,470
+By morning, every piece
+in that lab was a mutant.
+
+13
+00:00:26,920 --> 00:00:30,660
+Glowing rats scurry in any
+direction, right over anything.
+
+14
+00:00:31,000 --> 00:00:33,960
+The two-headed hound bites
+three times in one turn.
+
+15
+00:00:34,300 --> 00:00:37,560
+When the toxic prophet
+breathes, nobody can move.
+
+16
+00:00:38,020 --> 00:00:41,020
+The mutant brute smashes
+through everything in a line.
+
+17
+00:00:41,270 --> 00:00:43,610
+And tube five? The Radiation Queen.
+
+18
+00:00:43,770 --> 00:00:46,770
+One touch, and your piece
+mutates to my side.
+
+19
+00:00:47,298 --> 00:00:49,478
+I plugged in Stockfish to test them.
+
+20
+00:00:49,518 --> 00:00:51,098
+It asked for a new computer.
+
+21
+00:00:51,518 --> 00:00:52,678
+The mutation file?
+
+22
+00:00:52,758 --> 00:00:54,598
+Low. Medium. High.
+
+23
+00:00:54,638 --> 00:00:55,978
+Severe. Critical.
+
+24
+00:00:56,018 --> 00:00:57,074
+Containment breach.
+
+25
+00:00:57,648 --> 00:00:59,428
+So tonight, we find out.
+
+26
+00:00:59,468 --> 00:01:03,028
+Can mutants beat Stockfish eighteen,
+the strongest chess engine in the
+
+27
+00:01:03,068 --> 00:01:04,068
+world?
+
+28
+00:01:04,238 --> 00:01:07,558
+But in the final battle, Stockfish
+brings the one thing every mutant
+
+29
+00:01:07,598 --> 00:01:09,498
+fears. Lead shielding.
+
+30
+00:01:10,148 --> 00:01:11,528
+Here's how it works.
+
+31
+00:01:11,648 --> 00:01:13,568
+Stockfish can't see mutants.
+
+32
+00:01:13,748 --> 00:01:15,268
+We see a glowing rat.
+
+33
+00:01:15,448 --> 00:01:17,448
+Stockfish sees a normal pawn.
+
+34
+00:01:17,758 --> 00:01:20,798
+And the mutants only wake up
+when the radiation spikes.
+
+35
+00:01:20,838 --> 00:01:23,198
+On every third move, it's a meltdown.
+
+36
+00:01:23,438 --> 00:01:25,938
+The rest of the time,
+it's just normal chess.
+
+37
+00:01:26,198 --> 00:01:28,438
+The mutants come in five stages.
+
+38
+00:01:28,558 --> 00:01:29,978
+Glowing rats first.
+
+39
+00:01:30,078 --> 00:01:31,658
+The Radiation Queen last.
+
+40
+00:01:32,058 --> 00:01:36,478
+Each stage, I get my king, my pawns,
+and only the newest mutants.
+
+41
+00:01:36,788 --> 00:01:39,928
+And in the final battle,
+I get all of them, at once.
+
+42
+00:01:40,978 --> 00:01:42,738
+Stage one.
+
+43
+00:01:43,028 --> 00:01:44,428
+The glowing rats!
+
+44
+00:01:45,368 --> 00:01:47,928
+A rat's front teeth never stop growing.
+
+45
+00:01:47,968 --> 00:01:51,190
+It has to keep chewing on things,
+just to keep them short.
+
+46
+00:01:53,918 --> 00:01:57,758
+Normally, a glowing rat
+moves like a normal pawn.
+
+47
+00:01:57,958 --> 00:01:59,998
+But in a meltdown, it can scurry.
+
+48
+00:02:00,278 --> 00:02:04,056
+One or two squares in any direction,
+right over anything in the way.
+
+49
+00:02:05,122 --> 00:02:07,322
+The plan? Sneak up close,
+
+50
+00:02:07,482 --> 00:02:08,482
+then scurry.
+
+51
+00:02:08,914 --> 00:02:12,114
+A4. Knight C6. C3.
+
+52
+00:02:12,234 --> 00:02:14,794
+Knight H6. Now look at this.
+
+53
+00:02:15,114 --> 00:02:19,594
+Meltdown! The rat on A4 scurries
+two squares, onto the knight!
+
+54
+00:02:19,654 --> 00:02:22,034
+But D takes C6, and it's gone.
+
+55
+00:02:22,684 --> 00:02:28,024
+C4. F6. B4. The queen comes out to D6.
+
+56
+00:02:28,104 --> 00:02:29,564
+Two squares from a rat.
+
+57
+00:02:29,834 --> 00:02:32,954
+Meltdown! It scurries
+right onto the queen!
+
+58
+00:02:33,074 --> 00:02:34,734
+C takes D6.
+
+59
+00:02:35,384 --> 00:02:40,324
+F4. A5. C5. A4.
+
+60
+00:02:40,544 --> 00:02:42,404
+That pawn is running for my side.
+
+61
+00:02:42,744 --> 00:02:46,184
+Meltdown! The rat on F4
+eats the other knight.
+
+62
+00:02:46,364 --> 00:02:47,864
+G takes H6.
+
+63
+00:02:48,514 --> 00:02:51,154
+King D1. D takes C5.
+
+64
+00:02:51,194 --> 00:02:55,854
+H4. A3. I only have pawns, and Stockfish
+is still about thirteen points
+
+65
+00:02:55,894 --> 00:02:56,854
+ahead.
+
+66
+00:02:56,894 --> 00:02:57,954
+One more meltdown.
+
+67
+00:02:58,074 --> 00:02:59,934
+The rat on H4 eats F6.
+
+68
+00:02:59,974 --> 00:03:02,634
+E takes F6. D3.
+
+69
+00:03:02,674 --> 00:03:06,514
+A2. King D2. And A1 becomes a new queen.
+
+70
+00:03:06,594 --> 00:03:08,974
+Meltdown, but no rat can reach anything.
+
+71
+00:03:09,054 --> 00:03:11,794
+E3. Rook A2. Checkmate.
+
+72
+00:03:13,727 --> 00:03:15,507
+Stage one. Failed.
+
+73
+00:03:15,817 --> 00:03:18,657
+The glowing rats ate the queen,
+two knights and a pawn.
+
+74
+00:03:18,697 --> 00:03:21,419
+But every rat that attacked
+got eaten right back.
+
+75
+00:03:21,647 --> 00:03:24,747
+The problem? A rat only
+gets one bite per scurry.
+
+76
+00:03:25,027 --> 00:03:27,360
+I need something with
+more than one mouth.
+
+77
+00:03:28,137 --> 00:03:30,537
+Stage two. Count the heads.
+
+78
+00:03:30,867 --> 00:03:32,267
+The two-headed hounds!
+
+79
+00:03:33,237 --> 00:03:34,997
+Two-headed animals are real.
+
+80
+00:03:35,197 --> 00:03:38,797
+Two-headed snakes have been found in
+the wild, and each head can have its
+
+81
+00:03:38,837 --> 00:03:39,837
+own mind.
+
+82
+00:03:42,469 --> 00:03:45,269
+The two-headed hound
+moves like a knight.
+
+83
+00:03:45,539 --> 00:03:48,059
+But in a meltdown, it can double bite:
+
+84
+00:03:48,259 --> 00:03:50,119
+bite, bite, bite.
+
+85
+00:03:50,259 --> 00:03:54,039
+Up to three knight jumps in
+one turn, eating on every one.
+
+86
+00:03:55,058 --> 00:03:56,958
+The plan? Get close,
+
+87
+00:03:56,998 --> 00:03:59,098
+and bite with both heads.
+
+88
+00:03:59,748 --> 00:04:02,668
+Knight H3. Knight H6.
+
+89
+00:04:02,708 --> 00:04:04,568
+The hound runs to G5.
+
+90
+00:04:04,608 --> 00:04:06,988
+D6. And now, look.
+
+91
+00:04:07,408 --> 00:04:11,788
+Meltdown! It bites F7,
+the queen, and B7!
+
+92
+00:04:11,828 --> 00:04:13,288
+But the bishop takes it.
+
+93
+00:04:13,623 --> 00:04:17,983
+D3. Knight A6. King D1.
+
+94
+00:04:18,043 --> 00:04:22,443
+Rook B8. Meltdown, but my
+other hound is still at home.
+
+95
+00:04:22,503 --> 00:04:25,183
+H3. Bishop takes G2.
+
+96
+00:04:25,543 --> 00:04:29,043
+King D2. E6. King E1.
+
+97
+00:04:29,083 --> 00:04:32,823
+Knight F5. Meltdown, nothing in range.
+
+98
+00:04:32,863 --> 00:04:35,443
+E3. Rook takes B2.
+
+99
+00:04:35,543 --> 00:04:37,903
+My last hound jumps out to C3.
+
+100
+00:04:37,943 --> 00:04:39,503
+Rook takes C2.
+
+101
+00:04:39,960 --> 00:04:41,900
+The hound runs to B5.
+
+102
+00:04:41,940 --> 00:04:43,580
+Knight B4. And look.
+
+103
+00:04:43,950 --> 00:04:46,650
+Meltdown! C7, E6!
+
+104
+00:04:46,790 --> 00:04:48,830
+But the knight takes D3, check.
+
+105
+00:04:48,910 --> 00:04:51,090
+King D1. Rook takes A2.
+
+106
+00:04:51,250 --> 00:04:52,990
+The hound jumps to G5.
+
+107
+00:04:53,090 --> 00:04:54,410
+Rook takes F2.
+
+108
+00:04:54,640 --> 00:04:55,820
+One last meltdown.
+
+109
+00:04:55,860 --> 00:04:57,620
+H7, and the bishop!
+
+110
+00:04:57,720 --> 00:04:59,240
+But knight takes E3.
+
+111
+00:04:59,320 --> 00:05:00,320
+Checkmate.
+
+112
+00:05:02,050 --> 00:05:04,230
+Stage two. Failed.
+
+113
+00:05:04,580 --> 00:05:07,800
+The hounds ate the queen,
+a bishop and five pawns.
+
+114
+00:05:07,840 --> 00:05:11,860
+But one hound got eaten,
+and Stockfish ate seven of my pawns.
+
+115
+00:05:12,010 --> 00:05:15,390
+The problem? They bite a lot,
+but they can't stop anyone.
+
+116
+00:05:15,710 --> 00:05:18,430
+So next, a mutant that
+freezes the enemy.
+
+117
+00:05:19,352 --> 00:05:21,732
+Stage three. Hold your breath.
+
+118
+00:05:22,102 --> 00:05:23,842
+The toxic prophets!
+
+119
+00:05:24,862 --> 00:05:28,542
+Tiny animals called tardigrades can
+survive doses of radiation that would
+
+120
+00:05:28,582 --> 00:05:30,622
+kill a human many times over.
+
+121
+00:05:33,270 --> 00:05:35,890
+The toxic prophet moves like a bishop.
+
+122
+00:05:36,100 --> 00:05:39,060
+But in a meltdown,
+it breathes out a toxic cloud.
+
+123
+00:05:39,480 --> 00:05:42,720
+The first enemy it sees on
+every diagonal can't move,
+
+124
+00:05:42,760 --> 00:05:43,900
+for two moves.
+
+125
+00:05:44,240 --> 00:05:46,129
+Stockfish wants to move its queen.
+
+126
+00:05:46,320 --> 00:05:48,020
+It can't. It's poisoned.
+
+127
+00:05:49,170 --> 00:05:51,410
+The plan? Find the big pieces,
+
+128
+00:05:51,450 --> 00:05:52,990
+and gas them.
+
+129
+00:05:53,640 --> 00:05:57,680
+E3. Knight C6. G3.
+
+130
+00:05:57,940 --> 00:06:02,140
+Knight F6. Meltdown, but my
+prophets are still at home.
+
+131
+00:06:02,280 --> 00:06:04,600
+King D1. A6.
+
+132
+00:06:04,990 --> 00:06:06,910
+A prophet comes out to D3.
+
+133
+00:06:06,950 --> 00:06:10,570
+D6. F4. Bishop H3.
+
+134
+00:06:11,098 --> 00:06:14,038
+Meltdown! The prophet breathes out.
+
+135
+00:06:14,078 --> 00:06:15,998
+But it only freezes two pawns.
+
+136
+00:06:16,038 --> 00:06:18,418
+Queen B8. King E1.
+
+137
+00:06:18,498 --> 00:06:21,878
+Queen C8. A3. Bishop F5.
+
+138
+00:06:22,258 --> 00:06:25,198
+Meltdown! This time the
+cloud freezes the bishop,
+
+139
+00:06:25,238 --> 00:06:27,458
+and a pawn. Knight E4.
+
+140
+00:06:27,498 --> 00:06:29,438
+The prophet takes it, a knight!
+
+141
+00:06:29,498 --> 00:06:33,038
+Knight D4. E takes D4, another knight!
+
+142
+00:06:33,648 --> 00:06:36,528
+But the bishop wakes up,
+and eats my prophet.
+
+143
+00:06:36,568 --> 00:06:39,608
+Meltdown, and my last
+prophet never left home.
+
+144
+00:06:39,688 --> 00:06:42,548
+C3. Queen E6. D5.
+
+145
+00:06:42,588 --> 00:06:44,588
+Bishop takes D5, check.
+
+146
+00:06:44,908 --> 00:06:47,028
+King F2. Queen H6.
+
+147
+00:06:47,068 --> 00:06:48,768
+Meltdown, still nothing.
+
+148
+00:06:48,868 --> 00:06:51,728
+King E2. Queen takes H2, check.
+
+149
+00:06:51,768 --> 00:06:53,768
+King D1. Bishop E4.
+
+150
+00:06:53,808 --> 00:06:57,048
+A4. Bishop D3. One last meltdown.
+
+151
+00:06:57,088 --> 00:06:59,708
+F5. Queen G1. Checkmate.
+
+152
+00:07:01,337 --> 00:07:03,597
+Stage three. Failed.
+
+153
+00:07:03,957 --> 00:07:06,737
+A prophet ate a knight,
+and a pawn ate the other one.
+
+154
+00:07:06,777 --> 00:07:09,944
+But one prophet got eaten,
+and the other one never moved.
+
+155
+00:07:10,077 --> 00:07:13,557
+The problem? The cloud only works
+if the big pieces are close.
+
+156
+00:07:13,717 --> 00:07:15,537
+Mostly, it froze pawns.
+
+157
+00:07:15,817 --> 00:07:18,206
+I need something that
+smashes a whole line.
+
+158
+00:07:19,116 --> 00:07:22,656
+Quick break! Two mutants
+are still in their tubes,
+
+159
+00:07:22,736 --> 00:07:24,716
+and one of them is the Radiation Queen.
+
+160
+00:07:24,756 --> 00:07:27,700
+After that, it's all of them,
+against lead shielding.
+
+161
+00:07:28,076 --> 00:07:29,916
+If you want to see that, hit subscribe.
+
+162
+00:07:29,956 --> 00:07:32,345
+It's free, and it doesn't
+glow in the dark.
+
+163
+00:07:33,204 --> 00:07:36,284
+Stage four. Don't stand in a line.
+
+164
+00:07:36,654 --> 00:07:37,834
+The mutant brutes!
+
+165
+00:07:38,764 --> 00:07:42,097
+Almost nobody lives in the
+Chernobyl exclusion zone anymore.
+
+166
+00:07:42,144 --> 00:07:44,244
+But wolves do. Lots of them.
+
+167
+00:07:46,896 --> 00:07:49,296
+The mutant brute moves like a rook.
+
+168
+00:07:49,496 --> 00:07:51,776
+But in a meltdown, it can smash:
+
+169
+00:07:52,056 --> 00:07:56,196
+it charges in a straight line,
+and it flattens every enemy in the way.
+
+170
+00:07:57,346 --> 00:08:00,106
+The plan? Find an open line,
+
+171
+00:08:00,216 --> 00:08:01,216
+then smash.
+
+172
+00:08:01,706 --> 00:08:03,686
+A brute steps to C1.
+
+173
+00:08:03,726 --> 00:08:07,446
+Knight H6. G4. Knight C6.
+
+174
+00:08:07,486 --> 00:08:10,006
+Meltdown, but no open line yet.
+
+175
+00:08:10,046 --> 00:08:12,146
+E3. Rook G8.
+
+176
+00:08:12,486 --> 00:08:14,786
+B3. Knight takes G4.
+
+177
+00:08:14,826 --> 00:08:18,666
+E4. D6. Meltdown, still no line.
+
+178
+00:08:18,706 --> 00:08:20,386
+A3. E5.
+
+179
+00:08:20,793 --> 00:08:25,113
+H3. Knight F6. The brute moves to D1.
+
+180
+00:08:25,173 --> 00:08:26,673
+Knight takes E4.
+
+181
+00:08:26,813 --> 00:08:28,493
+Meltdown, no line.
+
+182
+00:08:28,533 --> 00:08:31,113
+King F1. Knight takes F2.
+
+183
+00:08:31,333 --> 00:08:32,893
+My king takes the knight.
+
+184
+00:08:32,933 --> 00:08:34,293
+Queen H4, check.
+
+185
+00:08:34,613 --> 00:08:37,593
+King F1. Bishop takes H3, check.
+
+186
+00:08:37,633 --> 00:08:39,433
+And now, look up that line.
+
+187
+00:08:39,593 --> 00:08:42,373
+Meltdown! The brute on H1 smashes.
+
+188
+00:08:42,673 --> 00:08:44,933
+The bishop, the queen, and H7!
+
+189
+00:08:44,973 --> 00:08:46,273
+Three in one run!
+
+190
+00:08:46,725 --> 00:08:50,145
+King E7. The other brute goes to E1.
+
+191
+00:08:50,225 --> 00:08:52,585
+King E6. King F2.
+
+192
+00:08:52,625 --> 00:08:54,985
+Rook B8. And look at that row.
+
+193
+00:08:55,365 --> 00:09:01,225
+Meltdown! G7, F7, C7, B7, A7!
+
+194
+00:09:01,265 --> 00:09:02,625
+But the knight takes it.
+
+195
+00:09:02,865 --> 00:09:05,505
+My last brute takes E5, check.
+
+196
+00:09:05,605 --> 00:09:09,865
+D takes E5. And Stockfish is
+still about eight points ahead.
+
+197
+00:09:10,501 --> 00:09:15,161
+B4. Bishop H6. Meltdown,
+with no brutes left.
+
+198
+00:09:15,241 --> 00:09:18,201
+C3. E4. King E1.
+
+199
+00:09:18,241 --> 00:09:19,701
+Rook G1, check.
+
+200
+00:09:19,921 --> 00:09:21,101
+King E2.
+
+201
+00:09:21,211 --> 00:09:24,811
+Rook G8. One last meltdown,
+but it's too late.
+
+202
+00:09:24,971 --> 00:09:27,171
+King F2. Rook G2.
+
+203
+00:09:27,211 --> 00:09:28,211
+Checkmate.
+
+204
+00:09:29,881 --> 00:09:31,441
+Stage four. Failed.
+
+205
+00:09:31,651 --> 00:09:34,031
+The brutes ate nine pieces,
+including the queen.
+
+206
+00:09:34,071 --> 00:09:35,627
+But both of them got caught.
+
+207
+00:09:36,001 --> 00:09:39,821
+The problem? Every time they smash,
+Stockfish eats them right back.
+
+208
+00:09:40,061 --> 00:09:43,801
+I need pieces that can't be eaten
+back, because they join my side.
+
+209
+00:09:44,726 --> 00:09:46,886
+Stage five. The boss.
+
+210
+00:09:47,276 --> 00:09:48,716
+The Radiation Queen!
+
+211
+00:09:48,816 --> 00:09:50,016
+Specimen five.
+
+212
+00:09:50,936 --> 00:09:54,176
+Marie Curie studied radiation
+more than a hundred years ago.
+
+213
+00:09:54,216 --> 00:09:57,938
+Her notebooks are still radioactive,
+so they're kept in lead boxes.
+
+214
+00:09:58,336 --> 00:10:00,156
+And from now on, it gets worse.
+
+215
+00:10:00,256 --> 00:10:02,316
+A meltdown comes every other move.
+
+216
+00:10:05,053 --> 00:10:07,533
+The Radiation Queen moves like a queen.
+
+217
+00:10:07,573 --> 00:10:09,833
+But in a meltdown, she can mutate.
+
+218
+00:10:10,083 --> 00:10:13,023
+Whatever she touches joins
+my side, as a mutant.
+
+219
+00:10:13,493 --> 00:10:15,513
+That rook is a mutant brute now.
+
+220
+00:10:15,553 --> 00:10:17,133
+It even gets its own power.
+
+221
+00:10:18,260 --> 00:10:20,540
+The plan? Bite everything,
+
+222
+00:10:20,580 --> 00:10:22,600
+and build my own army.
+
+223
+00:10:23,250 --> 00:10:27,950
+B3. D6. Meltdown,
+but nothing to bite yet.
+
+224
+00:10:28,010 --> 00:10:30,970
+A4. Knight F6. G4.
+
+225
+00:10:31,070 --> 00:10:33,070
+H5. Meltdown again.
+
+226
+00:10:33,130 --> 00:10:35,550
+D3. Bishop takes G4.
+
+227
+00:10:35,820 --> 00:10:38,000
+The Radiation Queen comes out to B1.
+
+228
+00:10:38,040 --> 00:10:40,000
+Knight D7. Meltdown.
+
+229
+00:10:40,040 --> 00:10:42,400
+Queen C1. Rook H6.
+
+230
+00:10:42,440 --> 00:10:44,700
+Queen G5. Rook G6.
+
+231
+00:10:44,740 --> 00:10:45,860
+Right next to her.
+
+232
+00:10:46,116 --> 00:10:48,776
+Meltdown! The queen bites the rook.
+
+233
+00:10:48,896 --> 00:10:50,036
+Now it's my brute!
+
+234
+00:10:50,116 --> 00:10:52,456
+E6. It eats G7.
+
+235
+00:10:52,536 --> 00:10:55,156
+Queen E7. And look at that row.
+
+236
+00:10:55,516 --> 00:10:59,876
+Meltdown! Stockfish's own
+rook smashes F7, the queen,
+
+237
+00:10:59,916 --> 00:11:03,336
+the knight, C7, B7, A7!
+
+238
+00:11:03,456 --> 00:11:04,736
+Six in one run!
+
+239
+00:11:04,776 --> 00:11:06,256
+The other rook takes it.
+
+240
+00:11:06,824 --> 00:11:09,464
+And now, for the first
+time, we're ahead.
+
+241
+00:11:09,544 --> 00:11:11,744
+My queen eats the knight on F6.
+
+242
+00:11:11,844 --> 00:11:13,964
+Bishop G7. Meltdown!
+
+243
+00:11:14,004 --> 00:11:15,484
+That bishop is mine now.
+
+244
+00:11:15,544 --> 00:11:17,864
+Rook F7. Queen G6.
+
+245
+00:11:17,944 --> 00:11:19,184
+Bishop F5.
+
+246
+00:11:19,534 --> 00:11:22,054
+Meltdown! The other bishop mutates too.
+
+247
+00:11:22,094 --> 00:11:24,834
+E takes F5. They eat their own bishop.
+
+248
+00:11:24,974 --> 00:11:26,754
+Queen E6, check.
+
+249
+00:11:26,814 --> 00:11:27,934
+Rook E7.
+
+250
+00:11:28,254 --> 00:11:30,474
+Meltdown! The last rook is mine.
+
+251
+00:11:30,534 --> 00:11:33,574
+King D8. My new bishop goes to H6.
+
+252
+00:11:33,634 --> 00:11:36,394
+D5. Meltdown, but she
+doesn't even need it.
+
+253
+00:11:36,434 --> 00:11:38,934
+The Radiation Queen lands on D7.
+
+254
+00:11:38,974 --> 00:11:39,974
+Checkmate!
+
+255
+00:11:41,581 --> 00:11:43,881
+Stage five. We won!
+
+256
+00:11:44,001 --> 00:11:45,741
+We actually beat Stockfish.
+
+257
+00:11:46,111 --> 00:11:49,611
+Stockfish lost its queen,
+two rooks, two bishops,
+
+258
+00:11:49,771 --> 00:11:51,571
+two knights and five pawns.
+
+259
+00:11:51,611 --> 00:11:53,471
+Four of them were mutated to my side.
+
+260
+00:11:53,511 --> 00:11:55,789
+And the Radiation Queen
+was never caught.
+
+261
+00:11:56,221 --> 00:11:59,101
+The trick? Stockfish's
+own pieces beat it.
+
+262
+00:11:59,351 --> 00:12:01,471
+Now imagine all the mutants at once.
+
+263
+00:12:02,587 --> 00:12:04,207
+Everybody is here.
+
+264
+00:12:04,267 --> 00:12:08,687
+Eight glowing rats, two hounds,
+two prophets, two brutes,
+
+265
+00:12:08,727 --> 00:12:10,187
+and the Radiation Queen.
+
+266
+00:12:10,907 --> 00:12:12,347
+In a total meltdown.
+
+267
+00:12:12,607 --> 00:12:14,007
+This is the final battle.
+
+268
+00:12:15,207 --> 00:12:16,987
+But Stockfish came prepared.
+
+269
+00:12:17,147 --> 00:12:19,369
+All eight of its pawns are made of lead.
+
+270
+00:12:22,037 --> 00:12:23,997
+Here's how lead shielding works.
+
+271
+00:12:24,137 --> 00:12:26,748
+Every one of Stockfish's
+pawns is made of lead.
+
+272
+00:12:26,817 --> 00:12:30,297
+If a mutant uses its power on
+one, the lead shuts it down.
+
+273
+00:12:30,777 --> 00:12:34,377
+But a normal capture, with
+no power, is always safe.
+
+274
+00:12:35,727 --> 00:12:38,047
+The plan? Stay away from lead,
+
+275
+00:12:38,087 --> 00:12:39,727
+and eat everything else.
+
+276
+00:12:40,377 --> 00:12:42,377
+A hound jumps to C3.
+
+277
+00:12:42,417 --> 00:12:44,077
+D5. And look.
+
+278
+00:12:44,447 --> 00:12:45,487
+Meltdown already!
+
+279
+00:12:45,587 --> 00:12:48,127
+D5, C7, the rook!
+
+280
+00:12:48,307 --> 00:12:49,927
+But two of those bites were lead.
+
+281
+00:12:49,967 --> 00:12:53,087
+The lead kicks in,
+and on A8 it shuts down.
+
+282
+00:12:53,700 --> 00:12:55,480
+Still worth it.
+
+283
+00:12:55,560 --> 00:12:57,480
+Now we're about three points ahead.
+
+284
+00:12:57,520 --> 00:13:00,640
+E5. D3. Knight C6.
+
+285
+00:13:00,820 --> 00:13:04,080
+Meltdown. C3. Knight F6.
+
+286
+00:13:04,260 --> 00:13:06,200
+My other hound jumps to F3.
+
+287
+00:13:06,340 --> 00:13:08,360
+Bishop C5. And look.
+
+288
+00:13:08,710 --> 00:13:12,110
+Meltdown! E5, the knight, the queen!
+
+289
+00:13:12,270 --> 00:13:13,310
+But E5 was lead.
+
+290
+00:13:13,350 --> 00:13:14,970
+Shut down.
+
+291
+00:13:15,270 --> 00:13:16,930
+Stockfish castles.
+
+292
+00:13:16,970 --> 00:13:20,630
+F3. Bishop F5. And look at C5.
+
+293
+00:13:20,930 --> 00:13:23,950
+Meltdown! The rat on C3 eats the bishop.
+
+294
+00:13:24,090 --> 00:13:26,290
+Knight D7. Queen D2.
+
+295
+00:13:26,330 --> 00:13:27,670
+Knight takes C5.
+
+296
+00:13:27,970 --> 00:13:31,170
+Meltdown! The rat on D3
+eats the other bishop.
+
+297
+00:13:31,230 --> 00:13:34,490
+Rook E8. The Radiation Queen goes to D5.
+
+298
+00:13:34,530 --> 00:13:35,570
+B6.
+
+299
+00:13:35,880 --> 00:13:38,100
+Meltdown! The knight is mine.
+
+300
+00:13:38,160 --> 00:13:41,360
+B takes C5. Now we're
+about eleven points ahead.
+
+301
+00:13:42,020 --> 00:13:45,340
+A3. A5. Meltdown, nothing to bite.
+
+302
+00:13:45,380 --> 00:13:47,100
+A brute steps to A2.
+
+303
+00:13:47,420 --> 00:13:49,640
+H5. The queen takes C5.
+
+304
+00:13:49,680 --> 00:13:52,660
+A4. Meltdown. Queen A5.
+
+305
+00:13:52,700 --> 00:13:53,760
+Rook C8.
+
+306
+00:13:54,020 --> 00:13:55,880
+A prophet comes out to F4.
+
+307
+00:13:55,920 --> 00:14:01,440
+G5. Meltdown. It just takes G5,
+a normal move, so the lead can't hurt it.
+
+308
+00:14:01,540 --> 00:14:03,900
+H4. The queen takes A4.
+
+309
+00:14:03,940 --> 00:14:04,940
+F6.
+
+310
+00:14:05,188 --> 00:14:08,228
+Meltdown! The prophet freezes two pawns.
+
+311
+00:14:08,268 --> 00:14:11,128
+Rook F8. The queen slides to D7.
+
+312
+00:14:11,168 --> 00:14:12,428
+King H8.
+
+313
+00:14:12,618 --> 00:14:15,138
+Meltdown! My rat eats H4.
+
+314
+00:14:15,198 --> 00:14:16,998
+A lead pawn. Shut down.
+
+315
+00:14:17,038 --> 00:14:18,718
+But look. King G8.
+
+316
+00:14:18,758 --> 00:14:20,538
+The H file is wide open.
+
+317
+00:14:20,798 --> 00:14:23,058
+The Radiation Queen flies to H7.
+
+318
+00:14:23,098 --> 00:14:24,098
+Checkmate!
+
+319
+00:14:27,054 --> 00:14:30,314
+We did it. We beat Stockfish eighteen.
+
+320
+00:14:30,354 --> 00:14:32,174
+With mutants from a secret lab.
+
+321
+00:14:32,464 --> 00:14:35,353
+Stockfish lost thirteen pieces,
+including the queen.
+
+322
+00:14:35,424 --> 00:14:36,484
+We lost four.
+
+323
+00:14:36,864 --> 00:14:39,684
+And the lead? It shut
+down three of my mutants.
+
+324
+00:14:39,864 --> 00:14:41,031
+But it wasn't enough.
+
+325
+00:14:41,974 --> 00:14:44,274
+So, which mutant was the best?
+
+326
+00:14:44,354 --> 00:14:47,974
+The glowing rats, the two-headed
+hounds, the toxic prophets,
+
+327
+00:14:48,174 --> 00:14:50,634
+the mutant brutes,
+or the Radiation Queen?
+
+328
+00:14:50,754 --> 00:14:52,087
+Tell me in the comments.
+
+329
+00:14:52,234 --> 00:14:54,674
+And subscribe, so you
+don't miss the next one.
+
+330
+00:14:54,714 --> 00:14:56,934
+Wait. Why is tube six glowing?
