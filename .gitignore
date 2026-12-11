@@ -11,3 +11,4 @@ video*/game/best*.json
 *.mp4
 *.wav
 video*/qa/final_check.log
+tools/blender/
