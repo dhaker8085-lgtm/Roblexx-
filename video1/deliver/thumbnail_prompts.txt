@@ -1,51 +1,14 @@
 THUMBNAIL PROMPTS - Chess, But My Pieces Are SPIDERS...
-(Same style as the competitor's viral thumbnails: no text, close-up of a green and cream chessboard,
-a WHITE monster BITING a cracked BLACK chess piece. Paste one prompt into ChatGPT. Size 16:9, 1280x720.)
+Use one of these in an image AI. Generate 3-4, then check every result at phone size (about 246x138 pixels):
+the monster must read as what it is, the bite must be obvious, the queen must be clearly black. No text on the picture.
 
-=====================================================================
-PROMPT 1 (best: the tarantula bites the black queen)
-=====================================================================
-A 16:9 YouTube thumbnail in a bold 2D cartoon vector style with thick black outlines, flat cel shading and soft
-shadows. Extreme close-up of a giant chessboard with green and cream squares, slightly blurred at the edges.
-On the right, a huge chalk-white hairy tarantula monster that is also a white chess piece: a big round fuzzy
-body, eight thick bent hairy legs with dark grey tips, a cluster of eight glowing red eyes (two huge angry ones
-in front), and two curved white fangs around a wide open dark red mouth full of sharp teeth. It is biting a
-big chunk out of a black chess QUEEN on the left: the queen is cracked all over, a bite mark is torn out of
-her crown, small black stone chips fly out, and little shake lines show she is trembling. Two black pieces
-(a king and a pawn) are cut off at the left edge of the frame. A few torn white cobwebs in the top corners and
-tiny green glowing dust in the air. High contrast, the white monster pops off the board. No text, no letters,
-no numbers, no logo, no watermark.
+1) ChatGPT (image generation)
+YouTube thumbnail, 16:9, flat 2D cartoon style with thick black outlines and bold cel shading, no text, no letters, no logos. A front view of a chessboard with HUGE green (#618D46) and cream (#E2DEBB) squares filling the lower part of the frame, low camera close to the board, strong dark vignette around the edges. On the left, a chunky glossy BLACK chess queen with a terrified face is being bitten: a big round bite with tooth marks is missing from her upper right side (about a third of the piece), with cracks, flying black chips and white motion lines. The black king is cut off by the left edge behind her. On the right, a chalk-white hairy tarantula-like spider monster with a big round fuzzy body, eight thick bent hairy legs with dark tips, a cluster of eight glowing red eyes (two huge ones in front), and huge curved white fangs (chelicerae) around a wide open dark red mouth, standing on a white chess pawn base, lunging at the queen with the bitten chunk of the queen in its mouth. The monster is much lighter than the black pieces. Only one accent colour: a red glow behind the monster and in its eyes. a few torn cobwebs hanging in the top corners Make it look like a polished, high-contrast YouTube gaming thumbnail.
 
-=====================================================================
-PROMPT 2 (black widow webs the black king)
-=====================================================================
-A 16:9 YouTube thumbnail in a bold 2D cartoon vector style with thick black outlines and flat cel shading.
-Close-up of a green and cream chessboard. On the right, a pearl-white black-widow spider monster as a white
-chess piece: a shiny teardrop abdomen with a bright red hourglass mark, long thin glossy legs, a row of red
-eyes and sharp fangs, mouth wide open in an evil grin. With two front legs it is wrapping a black chess KING in
-thick white silk: the king is half covered in web, cracked, with a frightened tilt, black chips falling off.
-Silk strands stretch from the spider to the king across the squares. A black pawn is cut off at the left edge.
-Dramatic contrast, clean shapes, readable on a phone. No text, no letters, no numbers, no logo, no watermark.
+2) Gemini (Nano Banana)
+Create an image: YouTube thumbnail, 16:9, flat 2D cartoon style with thick black outlines and bold cel shading, no text, no letters, no logos. A front view of a chessboard with HUGE green (#618D46) and cream (#E2DEBB) squares filling the lower part of the frame, low camera close to the board, strong dark vignette around the edges. On the left, a chunky glossy BLACK chess queen with a terrified face is being bitten: a big round bite with tooth marks is missing from her upper right side (about a third of the piece), with cracks, flying black chips and white motion lines. The black king is cut off by the left edge behind her. On the right, a chalk-white hairy tarantula-like spider monster with a big round fuzzy body, eight thick bent hairy legs with dark tips, a cluster of eight glowing red eyes (two huge ones in front), and huge curved white fangs (chelicerae) around a wide open dark red mouth, standing on a white chess pawn base, lunging at the queen with the bitten chunk of the queen in its mouth. The monster is much lighter than the black pieces. Only one accent colour: a red glow behind the monster and in its eyes. a few torn cobwebs hanging in the top corners Aspect ratio 16:9, 1920x1080, crisp clean lines, saturated colours.
 
-=====================================================================
-PROMPT 3 (the Goliath Queen with a crown)
-=====================================================================
-A 16:9 YouTube thumbnail in a bold 2D cartoon vector style with thick black outlines and flat cel shading.
-Close-up of a green and cream chessboard. On the right, a gigantic lavender-white Goliath spider queen as a
-white chess queen: a fuzzy round body, eight huge hairy legs spread over the squares, eight glowing red eyes,
-long white fangs and a small golden crown on her head. She is crunching a black chess ROOK in her fangs: the
-rook is cracked in half, black stone chunks fly through the air. On the left, a small black pawn holds a tiny
-bug-spray can and is shaking with fear (sweat drops, shake lines). Torn cobwebs in the top corners. High
-contrast, monster pops off the board. No text, no letters, no numbers, no logo, no watermark.
+3) Any image AI (Midjourney / Flux / Ideogram ...)
+YouTube thumbnail, 16:9, flat 2D cartoon style with thick black outlines and bold cel shading, no text, no letters, no logos. A front view of a chessboard with HUGE green (#618D46) and cream (#E2DEBB) squares filling the lower part of the frame, low camera close to the board, strong dark vignette around the edges. On the left, a chunky glossy BLACK chess queen with a terrified face is being bitten: a big round bite with tooth marks is missing from her upper right side (about a third of the piece), with cracks, flying black chips and white motion lines. The black king is cut off by the left edge behind her. On the right, a chalk-white hairy tarantula-like spider monster with a big round fuzzy body, eight thick bent hairy legs with dark tips, a cluster of eight glowing red eyes (two huge ones in front), and huge curved white fangs (chelicerae) around a wide open dark red mouth, standing on a white chess pawn base, lunging at the queen with the bitten chunk of the queen in its mouth. The monster is much lighter than the black pieces. Only one accent colour: a red glow behind the monster and in its eyes. a few torn cobwebs hanging in the top corners --ar 16:9
 
-=====================================================================
-PROMPT 4 (spider army swarming)
-=====================================================================
-A 16:9 YouTube thumbnail in a bold 2D cartoon vector style with thick black outlines and flat cel shading.
-Close-up of a green and cream chessboard. A big white tarantula monster in the front right roars with its mouth
-wide open and fangs out; behind it, small white jumping spiders with big cute-but-scary eyes leap across the
-squares. On the left, a black chess king is cracking apart as two jumping spiders bite into it, black chips
-flying. A few cobwebs hang from the top. Bright, clean, high contrast, readable on a phone. No text, no letters,
-no numbers, no logo, no watermark.
-
-TIP: If ChatGPT adds any text, ask it: "Same image, remove all text."
+Tip: attach deliver/thumbnail_1.png as a reference image and say "same layout and style, more polished".
