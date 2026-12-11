@@ -1115,9 +1115,9 @@ THREAT_COLS = (0xFF5FE08A, 0xFFC8E85A, 0xFFFFC83C, 0xFFFF8A3C, 0xFFFF3B4A)
 
 def threat_file(c, t):
     """the advanced hook beat: a classified file that rates every monster from LOW to EXTREME"""
-    head, levels, stamp_word = INTRO.get('file', (ARMY + ' THREAT FILE', ('LOW', 'MEDIUM', 'HIGH', 'SEVERE', 'EXTREME'), 'CLASSIFIED'))
+    head, levels, stamp_word = INTRO.get('file', ('THREAT FILE', ('LOW', 'MEDIUM', 'HIGH', 'SEVERE', 'EXTREME'), 'CLASSIFIED'))
     tx = file_row_t(4)
-    panel(c, 230, 250, 1460, 790, border=mix(PANEL, WHITE, .25), r=26, fill=0xF00A1118)
+    panel(c, 230, 250, 1460, 790, border=mix(TH.PANEL, WHITE, .25), r=26, fill=0xF00A1118)
     for yy in range(270, 1030, 6): c.drawLine(240, yy, 1680, yy, paint(alpha(WHITE, .025), 1))      # scan lines
     for j in range(5):
         tj = file_row_t(j)
@@ -1129,24 +1129,24 @@ def threat_file(c, t):
         c.translate(lerp(-120, 0, f), 0)
         c.saveLayerAlpha(None, int(255 * clamp((t - tj) / .15)))
         c.drawRRect(rrect(260, y, 1400, 132, 16), paint(alpha(col, .10 if j < 4 else .16 + .1 * math.sin(t * 9))))
-        draw_bug(c, MKIND[j + 1], 370, y + 124, 118, t, j, act=.3 if j < 4 else .6 + .4 * math.sin(t * 6))
+        draw_bug(c, MKIND[j + 1], 365, y + 128, 140, t, j, act=.3 if j < 4 else .6 + .4 * math.sin(t * 6))
         nm = NAMES[j + 1]
-        label(c, nm, 480, y + 66, min(54, 54 * 520 / text_w(nm, 54, 'black')), WHITE, 'black')
+        label(c, nm, 480, y + 66, min(54, 54 * 510 / text_w(nm, 54, 'black')), WHITE, 'black')
         label(c, POWER[j + 1], 480, y + 112, 32, mix(ACC[j + 1], WHITE, .3), 'black')
         segs = 2 * (j + 1)
         for q in range(10):
             on = q < segs and t > tj + .08 + .05 * q
             sc = mix(THREAT_COLS[0], THREAT_COLS[4], q / 9.)
-            c.drawRRect(rrect(1040 + q * 40, y + 40, 32, 52, 6), paint(sc if on else 0xFF1C2630))
+            c.drawRRect(rrect(1035 + q * 35, y + 40, 27, 52, 6), paint(sc if on else 0xFF1C2630))
         lv = levels[j]
-        label(c, lv, 1640, y + 84, min(46, 46 * 210 / text_w(lv, 46, 'title')) if j < 4 else 52, col, 'title', 'r')
+        label(c, lv, 1645, y + 84, min(46 if j < 4 else 56, (46 if j < 4 else 56) * 250 / text_w(lv, 46 if j < 4 else 56, 'title')), col, 'title', 'r')
         c.restore()
         c.restore()
     if t > tx:                                                       # the last one is off the scale
         g = .5 + .5 * math.sin(t * 9)
         c.drawRRect(rrect(256, 286 + 600, 1408, 140, 18), paint(alpha(THREAT_COLS[4], .5 + .4 * g), 6))
         if t - tx < .25: c.drawRect(skia.Rect.MakeWH(W, H), paint(alpha(THREAT_COLS[4], .35 * (1 - (t - tx) / .25))))
-    stamp(c, stamp_word, 1420, 230, 70, THREAT_COLS[4], t - file_stamp_t(), rot=-9)
+    stamp(c, stamp_word, 1650, 165, 70, THREAT_COLS[4], t - file_stamp_t(), rot=-9)
 
 
 def scene_intro(c, t):
@@ -1349,7 +1349,7 @@ def scene_intro(c, t):
         if t < te: pop_text(c, INTRO['sf'], 450, 900, 90, 0xFF8FE3D0, t - k('sf'), te - t, glow=False, rot=-2)
         glitch(c, t, t - te)
     if name == 'file':
-        hd = INTRO.get('file', (ARMY + ' THREAT FILE',))[0]
+        hd = INTRO.get('file', ('THREAT FILE',))[0]
         pop_text(c, hd, 960, 165, min(100, 100 * 1500 / text_w(hd, 100)), WHITE, t - k('file'), 9, glow=False, rot=-1.5)
     if name == 'so':
         q1, q2 = INTRO['question']
