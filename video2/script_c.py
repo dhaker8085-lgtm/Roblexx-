@@ -1,50 +1,49 @@
-"""Script part C (moon video): stages 5 and 6 and the outro. Game lines are written from the verified logs (game/game5-6.json)."""
+"""Script part C (shark video): stages 5 and 6 and the outro. Game lines are written from the verified logs (game/game5-6.json)."""
 
 GAME5 = [
-    [('g5a', .7, "{plan}The plan? {pl:SWALLOW EVERYTHING|A5}Swallow everything,"),
+    [('g5a', .7, "{plan}The plan? {pl:BITE EVERYTHING|A5}Bite everything,"),
      ('g5b', .2, "{pl:BUILD MY OWN ARMY|GRN}and build my own army.{planend}")],
-    [('g5c', .6, "{z:full}{s0}C3. {s1}E6. {s2!}{pt}Lights out, but there's nothing to swallow yet. B4. {s3!}{sf:free pawn.}Their bishop takes it. {s4}And I take the bishop back."),
-     ('g5d', .3, "{z:full}{s5}Queen H4. {s6}G3. {s7}Queen E7. {s8}My Eclipse floats to B3. {s9}E5. {s10}H3. {s11}Knight C6. {s12}E3. {s13!}{sf:free pawn.}And the knight takes B4. Right next to the Eclipse.")],
-    [('g5e', .3, "{z:b4,1.5}{s14!}{pt}Lights out! The Eclipse opens its mouth, and {bite}{t:SWALLOWED!|A5|180|bot|1.2}{sf:!my knight?!}swallows the knight! Now it's my knight. And on my side, a knight is a moon worm."),
-     ('g5f', .5, "{z:full}{s15}C6. {s16}The Eclipse moves to A3. {s17!}{sf:nothing to see.}H5. And now, {hi:c6 e7 g8|A2|1.6}look at this."),
-     ('g5g', .3, "{z:e7,1.4}{s18!}{pt}Darkness! My new worm goes underground. {hunt}C6, {hunt}{t:THE QUEEN!!|GOLD|180|botl|1.6}{sf:!WHAT?!}the queen, {hunt}and the knight! Stockfish's own knight just ate its own queen!")],
-    [('g5h', .6, "{z:full}{s19!}{sf:got it.}The rook takes my worm. {score}But now Stockfish is only {t:4 POINTS AHEAD|GOLD|110|top|1.6}four points ahead. {s20}The Eclipse goes to D6. {s21}F6."),
-     ('g5i', .3, "{z:e5,1.5}{s22!}{pt}Lights out. {bite}{t:SWALLOWED!|A5|170|bot|1.2}Pawn E5. Mine. {s23}Rook F8. {s24}D4. {s25}A5. {s26!}{pt}Darkness again. {bite}Pawn D7. Mine too."),
-     ('g5j', .3, "{z:full}{s27}The bishop takes it. {s28}My new pawn steps to E6. {s29!}{sf:free pawn.}And the bishop takes that one too. {s30!}{pt}Lights out. {bite}{t:SWALLOWED!|A5|170|bot|1.2}{sf:!not my bishop!}And now the bishop is mine.")],
-    [('g5k', .6, "{z:full}{calm}{score}And for the first time in this video, {t:WE'RE WINNING|GRN|130|top|1.8}the score is on our side. {s31}Rook F7. {s32}King E2. {s33!}{sf:attack.}Rook E7."),
-     ('g5l', .3, "{z:e7,1.5}{s34!}{pt}Lights out. {bite}{t:SWALLOWED!|A5|180|bot|1.2}{sf:!...}The rook is mine too. {s35}King F8. {s36}My new bishop goes to D5. {s37!}{sf:last rook.}Rook E8."),
-     ('g5m', .3, "{z:e7,1.6}{s38!}{pt}My new rook steps away, and {t:CHECK!|RED|150|top|1.2}the Eclipse gives check! {s39}Their last rook blocks. {s40!}{sf:!...}And the Eclipse eats it. {t:CHECKMATE!|GOLD|190|botl|2.4}Checkmate!")],
+    [('g5c', .6, "{z:full}{s0}E4. {s1}Knight C6. {s2!}{pt}Feeding frenzy, but nothing to bite yet. The Megalodon swims to B1. {s3}Knight F6. {s4}E5. {s5!}{sf:free pawn.}Knight takes E5."),
+     ('g5d', .3, "{z:full}{s6!}{pt}Frenzy again. Still nothing close. F4. {s7}Knight C6. {s8}G4. {s9!}{sf:another one.}Knight takes G4. {s10!}{pt}Frenzy. C4. {s11}D6. {s12}F5. {s13}Bishop D7.")],
+    [('g5e', .6, "{z:full}{s14!}{pt}Frenzy. The Megalodon moves to C2. {s15}Queen C8. {s16}Then to E4. {s17!}{sf:free pawn.}And the bishop takes F5. Right in front of it."),
+     ('g5f', .3, "{z:f5,1.5}{s18!}{pt}Shark attack! The Megalodon {bite}{t:MEGA BITE!|A5|150|top|1.3}{sf:!my bishop?!}bites the bishop. Now it's my great white! {s19}But their queen takes it."),
+     ('g5g', .3, "{z:f5,1.5}{s20!}{t:THE QUEEN!!|GOLD|190|botl|1.8}{sf:!WAIT!}So the Megalodon just eats their queen. A normal move!")],
+    [('g5h', .6, "{z:full}{s21}Knight E5. {s22!}{pt}Frenzy! {bite}That knight is mine now. {s23!}{sf:remove it.}And D takes E5. They eat their own knight. {s24}H3. {s25}G6."),
+     ('g5i', .3, "{z:g6,1.5}{s26!}{pt}Frenzy! {bite}The pawn on G6 becomes a spinner shark. {s27}H takes G6. {s28}The Megalodon swims back to E4. {s29}A5."),
+     ('g5j', .3, "{z:e5,1.5}{s30!}{pt}Frenzy! {bite}Now the pawn on E5 is mine. {s31}E6. {s32}F4. {s33!}{sf:defend the king.}Bishop G7. Two squares from my new shark.")],
+    [('g5k', .3, "{z:g7,1.5}{s34!}{pt}Shark attack! Stockfish's own pawn {lunge}{t:LEAP!|A1|160|top|1.2}{sf:!WHAT?!}leaps onto its own bishop! {s35}Rook G8. {s36}The Megalodon takes C7."),
+     ('g5l', .6, "{z:full}{s37}Knight D8. {s38!}{pt}Frenzy! {bite}That knight is mine. {s39}Rook takes it. {calm}{score}And now, for the first time, {t:WE'RE AHEAD!|GRN|120|top|1.6}we're ahead. {s40}C5. {s41}Rook takes G7. And look {hi:d8 e8|A5|1.6}where the king is."),
+     ('g5m', .3, "{z:d8,1.6}{s42!}{pt}Shark attack! {bite}{sf:!...}The Megalodon bites the rook on D8. Now it's my rook, right next to the king. {t:CHECKMATE!|GOLD|190|botl|2.4}Checkmate!")],
 ]
 REP5 = [
     [('e5a', .9, "Stage five. {stamp:WE WON!}We won! {got}We actually beat Stockfish."),
-     ('e5b', .25, "Stockfish lost its queen, both rooks, both bishops, both knights and three pawns. Five of them got swallowed to my side. And the Eclipse {lost}was never caught."),
+     ('e5b', .25, "Stockfish lost its queen, a rook, two bishops, two knights and three pawns. Six of them were bitten to my side. And the Megalodon {lost}was never caught."),
      ('e5c', .35, "The trick? {note:STOCKFISH'S OWN PIECES BEAT IT|GOLD}Stockfish's own pieces beat it."),
-     ('e5d', .3, "Now imagine {note:NEXT: ALL THE MONSTERS|GRN}all the monsters at once.")],
+     ('e5d', .3, "Now imagine {note:NEXT: ALL THE SHARKS|GRN}all the sharks at once.")],
 ]
 
 GAME6 = [
-    [('g6a', .7, "{plan}The plan? {pl:DON'T TOUCH THE SUN PAWNS|SIL}Don't touch the sun pawns,"),
+    [('g6a', .7, "{plan}The plan? {pl:STAY OFF DRY LAND|SIL}Stay off dry land,"),
      ('g6b', .2, "{pl:EAT EVERYTHING ELSE|GRN}and eat everything else.{planend}")],
-    [('g6c', .6, "{z:full}{s0}Knight C3. {s1!}{sf:normal opening.}D5. And it's already dark."),
-     ('g6d', .3, "{z:c7,1.3}{s2!}{pt}My worm can't help it. {hunt}D5, {hunt}C7, {hunt}{t:THE ROOK!|A2|150|bot|1.2}the rook! But two of those were {burn}{sf:!heh.}sun pawns. It burns."),
-     ('g6e', .3, "{z:full}My plan lasted {t:ONE MOVE|RED|120|top|1.5}one move. {s3}Knight C6. {s4}D4. {s5!}{sf:free pawn.}And their queen takes D4.")],
-    [('g6f', .3, "{z:d4,1.5}{s6!}{pt}Total darkness! The crawler on F2 {lunge}{t:THE QUEEN!!|GOLD|180|botl|1.6}{sf:!no!}jumps onto the queen!"),
-     ('g6g', .5, "{z:full}{s7}Bishop G4. {s8}D5. {s9}Knight B4. {s10!}{pt}Darkness. Another crawler {lunge}{t:MOON JUMP!|A1|160|bot|1.2}{sf:!again?!}jumps on the bishop.")],
-    [('g6h', .5, "{z:full}{s11}E5. {s12}A3. {s13}Knight A6. {s14!}{pt}Lights out. The crawler on D5 {lunge}jumps on E5. But that was a {burn}{sf:!heh.}sun pawn. Burned."),
-     ('g6i', .3, "{z:full}{s15}Knight C7. My shadow walker {s16}goes to C4. {s17}Bishop C5. {s18!}{pt}Darkness. {lunge}{t:MOON JUMP!|A1|160|bot|1.2}Another crawler eats the bishop.")],
-    [('g6j', .5, "{z:full}{score}{s19}Knight F6. My golem {s20}takes A7. {s21!}{sf:king safety.}And Stockfish castles. Now look at {hi:b7 c7 f7 g7|A4|1.6}this row."),
-     ('g6k', .3, "{z:c7,1.3}{s22!}{pt}Total darkness! The golem rolls. {rampage}B7, {rampage}the knight, {rampage}F7, {rampage}{t:ROLL!|A4|180|bot|1.4}{sf:!stop it!}G7! But those were sun pawns. {burn}It burns too.")],
-    [('g6l', .5, "{z:full}{s23}Rook F7. {s24}My other shadow walker goes to H6. {s25!}{sf:!this is lost.}Knight E8. And Stockfish sees it. {t:MATE IS COMING|GRN|130|top|1.8}Checkmate is coming."),
-     ('g6m', .3, "{z:f7,1.4}{s26!}{pt}Lights out. The shadow walker {howl}{t:SHADOW GRIP!|A3|160|bot|1.2}grabs the rook's shadow. {s27}Knight D6. {s28}The Eclipse eats it. {s29}King H8. {s30!}{pt}And one more {howl}shadow grip, just to be sure."),
-     ('g6n', .3, "{s31!}{sf:!...}King G8. {s32!}And the Eclipse flies to B8. {t:CHECKMATE!|GOLD|190|botl|2.4}Checkmate!")],
+    [('g6c', .6, "{z:full}{s0}Hammerhead to F3. {s1!}{sf:normal opening.}Knight F6. {s2!}{pt}Feeding frenzy already. My other hammerhead goes to A3. {s3}C5. {s4}Knight G5. {s5}D5. And now, {hi:f7 d8 b7|A2|1.6}look."),
+     ('g6d', .3, "{z:d8,1.4}{s6!}{pt}Shark attack! {hunt}F7, {hunt}{t:THE QUEEN!!|GOLD|180|botl|1.6}{sf:!NO!}the queen, {hunt}B7! But B7 was a {burn}{sf:!heh.}sand pawn. My hammerhead is beached.")],
+    [('g6e', .6, "{z:full}{score}Still worth it. Now we're {t:5 POINTS AHEAD|GRN|110|top|1.6}about five points ahead. {s7}E5. {s8}D3. {s9}C4. {s10!}{pt}Frenzy. F3. {s11}Bishop C5. {s12}G3. {s13}Stockfish castles."),
+     ('g6f', .3, "{z:c4,1.5}{s14!}{pt}Shark attack, and my spinner on A2 can't resist. It {lunge}leaps onto C4. A {burn}{sf:!heh.}sand pawn. Beached.")],
+    [('g6g', .6, "{z:full}{s15}Knight C6. {s16}My last hammerhead swims to B5. {s17}Rook B8. And now, {hi:a7 c6 b8|A2|1.6}look."),
+     ('g6h', .3, "{z:c6,1.4}{s18!}{pt}Shark attack! {hunt}A7, {hunt}the knight, {hunt}{t:THE ROOK!|GOLD|160|botl|1.4}{sf:!stop!}and the rook! But A7 was sand too. {burn}Beached.")],
+    [('g6i', .6, "{z:full}{s19}King H8. {s20}F4. {s21}E takes F4. {s22!}{pt}My great white takes it back. A normal capture, so it's safe. {s23}Knight G4. {s24}B3. {s25!}{sf:check!}Bishop F2, check."),
+     ('g6j', .3, "{z:f2,1.5}{s26!}{pt}Shark attack! The spinner on H2 {lunge}{t:LEAP!|A1|160|top|1.2}eats the bishop. {s27}Knight takes F2. {s28}E3. {s29!}{sf:free rook.}And the knight grabs my tiger shark in the corner.")],
+    [('g6k', .6, "{z:full}{s30!}{pt}Frenzy. B4. {s31}D4. {s32}The Megalodon rises to F3. {s33!}{sf:escape.}And the knight jumps back to F2. Right next to it."),
+     ('g6l', .3, "{z:f2,1.5}{s34!}{pt}Shark attack! {bite}{t:MEGA BITE!|A5|150|top|1.3}That knight is mine now. {s35}Bishop D7. {s36}My last tiger shark goes to A8. {s37!}{sf:block.}Bishop E8. And {hi:a8 e8 f8|A4|1.6}look at that row.")],
+    [('g6m', .3, "{z:e8,1.3}{s38!}{pt}Shark attack! The tiger shark torpedoes. {rampage}The bishop, {rampage}{t:THE ROOK!|GOLD|160|bot|1.4}{sf:!...}the rook, and it stops right next to the king. {t:CHECKMATE!|GOLD|190|botl|2.4}Checkmate!")],
 ]
 REP6 = [
-    [('e6a', .9, "{stamp:WE WON!}We did it. {got}We beat Stockfish nineteen. With monsters from the dark side of the Moon."),
-     ('e6b', .25, "Stockfish lost thirteen pieces, including the queen. We lost {lost}a worm, two crawlers and a golem."),
-     ('e6c', .35, "And the sunlight? {note:THE SUN BURNED 3 MONSTERS|SIL}It burned three of my monsters. But it wasn't enough.")],
+    [('e6a', .9, "{stamp:WE WON!}We did it. {got}We beat Stockfish eighteen. With sharks from the bottom of the ocean."),
+     ('e6b', .25, "Stockfish lost twelve pieces, including the queen. We lost {lost}six."),
+     ('e6c', .35, "And dry land? {note:DRY LAND GOT 3 SHARKS|SIL}It beached three of my sharks. But it wasn't enough.")],
 ]
 
 OUTRO = [
-    [('o1', .5, "{k:which}So, which moon monster was the best? The {k:n1}crater crawlers, the {k:n2}moon worms, the {k:n3}shadow walkers, the {k:n4}rock golems, or {k:n5}the Eclipse? Tell me in the comments."),
-     ('o2', .3, "And {k:sub}subscribe, so you don't miss the next one. {k:growl}Wait. Why did the lights just go out?")],
+    [('o1', .5, "{k:which}So, which shark was the best? The {k:n1}spinner sharks, the {k:n2}hammerheads, the {k:n3}great whites, the {k:n4}tiger sharks, or {k:n5}the Megalodon? Tell me in the comments."),
+     ('o2', .3, "And {k:sub}subscribe, so you don't miss the next one. {k:growl}Wait. What's that fin in the water?")],
 ]
