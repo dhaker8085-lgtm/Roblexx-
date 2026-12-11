@@ -1207,7 +1207,7 @@ def letterbox(c, a=1.):
     c.drawRect(skia.Rect.MakeXYWH(0, H - h, W, h), paint(0xFF000000))
 
 
-def hud(c, t, lines, x=90, y=150, col=0xFF9CFF6A):
+def cine_hud(c, t, lines, x=90, y=150, col=0xFF9CFF6A):
     """typed security-camera / lab HUD text, top-left"""
     for j, (s_, t0) in enumerate(lines):
         n = int((t - t0) * 30)
@@ -1274,7 +1274,7 @@ def cine_section(c, t, name, a, d):
         vignette(c, .85)
         letterbox(c)
         rec_dot(c, t)
-        hud(c, t, [(TXT.get('hud1', 'SECTOR 7 // DAY 3'), .1), (TXT.get('hud2', 'STATUS: BREACH'), .6)], col=0xFFFF6A5A)
+        cine_hud(c, t, [(TXT.get('hud1', 'SECTOR 7 // DAY 3'), .1), (TXT.get('hud2', 'STATUS: BREACH'), .6)], col=0xFFFF6A5A)
         if t > k('cold2', 99): big_title(c, TXT.get('breach', 'CONTAINMENT BREACH'), 900, 140, RED, t - k('cold2'), d - a, rot=-2, drips=8)
         if a < .25: c.drawRect(skia.Rect.MakeWH(W, H), paint(alpha(0xFFFFFFFF, .7 * (1 - a / .25))))
         return True
@@ -1300,7 +1300,7 @@ def cine_section(c, t, name, a, d):
             c.drawOval(skia.Rect.MakeXYWH(x - w * .45, y - 20, w * .9, 40), paint(0x90000000, 0, 10))
             c.drawImageRect(im, skia.Rect.MakeXYWH(x - w / 2, y - h, w, h), skia.SamplingOptions(skia.FilterMode.kLinear))
         letterbox(c)
-        hud(c, t, [(TXT.get('hud3', 'NEW EMPLOYEE: DR. PAWN'), k('gate') + .3), (TXT.get('hud4', 'ACCESS: LEVEL 1'), k('gate') + 1.)])
+        cine_hud(c, t, [(TXT.get('hud3', 'NEW EMPLOYEE: DR. PAWN'), k('gate') + .3), (TXT.get('hud4', 'ACCESS: LEVEL 1'), k('gate') + 1.)])
         if t > k('rule', 99): big_title(c, TXT.get('rule', 'RULE #1: NEVER OPEN TUBE 5'), 900, 112, RED, t - k('rule'), d - a, rot=-2, drips=6)
         return True
     if name == 'hall':                                              # the corridor of tubes, eyes open

@@ -12,3 +12,4 @@ video*/game/best*.json
 *.wav
 video*/qa/final_check.log
 tools/blender/
+video*/qa/agent_grabs*/
