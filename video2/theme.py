@@ -29,7 +29,7 @@ FACT = {1: ('THE SPINNER', 'spinner sharks leap out of', 'the water and spin in 
         2: ('WIDE HEAD', 'a hammerhead\'s wide head', 'lets it see almost all around'),
         3: ('SIXTH SENSE', 'great whites can feel the', 'tiny electric fields of prey'),
         4: ('EATS ANYTHING', 'tiger sharks have swallowed', 'tires and license plates'),
-        5: ('MEGALODON', 'up to 18 m long, with teeth', 'bigger than your hand'),
+        5: ('MEGALODON', 'up to 18 m long, with teeth', 'as big as your hand'),
         6: ('DRY LAND', 'the one place', 'no shark can follow')}
 # words that pop up over the board when a power hits ({n} = bite number)
 POP = dict(hunt='STRIKE {n}', freeze='FROZEN!', brave='ESCAPED!', turned='NOW A SHARK!')

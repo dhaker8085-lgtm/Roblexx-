@@ -10,7 +10,7 @@ INTRO = [
      ('i6', .4, "{k:bishop}When the great white {k:howl2}circles, {k:freeze}nobody dares to move."),
      ('i7', .4, "{k:rook}The tiger shark {k:rampage}torpedoes through everything in a line."),
      ('i8', .4, "{k:queen}And the Megalodon? One {k:bite}bite, {k:turn}and your piece fights for me.")],
-    [('i9', .5, "{k:sf}Stockfish took one look at the board, {k:err}and found a piece with fins."),
+    [('i9', .5, "{k:sf}Stockfish took one look at the board, {k:err}and crashed. Error: piece has fins."),
      ('i9b', .45, "{k:file}So I made a threat file. Spinner sharks, {k:f1}low. Hammerheads, {k:f2}medium. Great whites, {k:f3}high. "
                   "Tiger sharks, {k:f4}severe. And the Megalodon? {k:f5}Extreme. {k:classified}Classified."),
      ('i10', .5, "{k:so}So tonight, we find out. Can sharks {k:beat}beat Stockfish eighteen, one of the strongest chess engines in the world?"),
@@ -34,7 +34,7 @@ CARDS = {1: ['threat level: low', 'found in: every pawn', 'small. fast. flies ou
          5: ['threat level: extreme', 'found in: the queen', 'one bite. you swim for her now.']}
 
 CARD1 = [[('c1a', .5, "{k:stage}Stage one."), ('c1b', .25, "{k:name}The spinner sharks!"),
-          ('c1c', .9, "{k:fact}Spinner sharks hunt by shooting straight up through a school of fish, spinning as they go, so fast that they fly right out of the water.")]]
+          ('c1c', .9, "{k:fact}Spinner sharks shoot straight up through a school of fish, spinning as they go. They're so fast they fly right out of the water.")]]
 CARD2 = [[('c2a', .5, "{k:stage}Stage two. Look around you."), ('c2b', .25, "{k:name}The hammerheads!"),
           ('c2c', .9, "{k:fact}A hammerhead's wide head puts its eyes far apart, so it can see almost all the way around itself. You can't sneak up on it.")]]
 CARD3 = [[('c3a', .5, "{k:stage}Stage three. Don't move."), ('c3b', .25, "{k:name}The great whites!"),
@@ -42,7 +42,7 @@ CARD3 = [[('c3a', .5, "{k:stage}Stage three. Don't move."), ('c3b', .25, "{k:nam
 CARD4 = [[('c4a', .5, "{k:stage}Stage four. Don't stand in a line."), ('c4b', .25, "{k:name}The tiger sharks!"),
           ('c4c', .9, "{k:fact}Tiger sharks eat almost anything. Scientists have found tires, license plates and cans inside their stomachs.")]]
 CARD5 = [[('c5a', .5, "{k:stage}Stage five. The boss."), ('c5b', .3, "{k:name}The Megalodon!"),
-          ('c5c', .9, "{k:fact}The Megalodon was real. It lived millions of years ago, it was up to about eighteen meters long, and its teeth were bigger than your hand."),
+          ('c5c', .9, "{k:fact}The Megalodon was real. It lived millions of years ago, it was up to about eighteen meters long, and its teeth were as big as your hand."),
           ('c5d', .5, "And from now on, it gets worse. {k:dark}{t:FEEDING FRENZY|VIOL|100|top|2.2}A shark attack comes every other move.")]]
 CARD6 = [[('c6a', .6, "Everybody is here. Eight {k:m1}spinner sharks, two {k:m2}hammerheads, two {k:m3}great whites, two {k:m4}tiger sharks, and the {k:all}Megalodon."),
           ('c6b', .6, "{k:dark}In a feeding frenzy. This is the {k:name}final battle."),

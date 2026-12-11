@@ -31,11 +31,11 @@ GAME6 = [
      ('g6f', .3, "{z:c4,1.5}{s14!}{pt}Shark attack, and my spinner on A2 can't resist. It {lunge}leaps onto C4. A {burn}{sf:!heh.}sand pawn. Beached.")],
     [('g6g', .6, "{z:full}{s15}Knight C6. {s16}My last hammerhead swims to B5. {s17}Rook B8. And now, {hi:a7 c6 b8|A2|1.6}look."),
      ('g6h', .3, "{z:c6,1.4}{s18!}{pt}Shark attack! {hunt}A7, {hunt}the knight, {hunt}{t:THE ROOK!|GOLD|160|botl|1.4}{sf:!stop!}and the rook! But A7 was sand too. {burn}Beached.")],
-    [('g6i', .6, "{z:full}{s19}King H8. {s20}F4. {s21}E takes F4. {s22!}{pt}My great white takes it back. A normal capture, so it's safe. {s23}Knight G4. {s24}B3. {s25!}{sf:check!}Bishop F2, check."),
+    [('g6i', .6, "{z:full}{s19}King H8. {s20}F4. {s21}E takes F4. {s22!}{pt}Frenzy, but my great white just takes it back. No power, so the sand can't hurt it. {s23}Knight G4. {s24}B3. {s25!}{sf:check!}Bishop F2, check."),
      ('g6j', .3, "{z:f2,1.5}{s26!}{pt}Shark attack! The spinner on H2 {lunge}{t:LEAP!|A1|160|top|1.2}eats the bishop. {s27}Knight takes F2. {s28}E3. {s29!}{sf:free rook.}And the knight grabs my tiger shark in the corner.")],
     [('g6k', .6, "{z:full}{s30!}{pt}Frenzy. B4. {s31}D4. {s32}The Megalodon rises to F3. {s33!}{sf:escape.}And the knight jumps back to F2. Right next to it."),
      ('g6l', .3, "{z:f2,1.5}{s34!}{pt}Shark attack! {bite}{t:MEGA BITE!|A5|150|top|1.3}That knight is mine now. {s35}Bishop D7. {s36}My last tiger shark goes to A8. {s37!}{sf:block.}Bishop E8. And {hi:a8 e8 f8|A4|1.6}look at that row.")],
-    [('g6m', .3, "{z:e8,1.3}{s38!}{pt}Shark attack! The tiger shark torpedoes. {rampage}The bishop, {rampage}{t:THE ROOK!|GOLD|160|bot|1.4}{sf:!...}the rook, and it stops right next to the king. {t:CHECKMATE!|GOLD|190|botl|2.4}Checkmate!")],
+    [('g6m', .3, "{z:e8,1.3}{s38!}{pt}Shark attack! The tiger shark torpedoes. {rampage}The bishop, {rampage}{t:THE ROOK!|GOLD|160|bot|1.4}{sf:!...}the rook, and it lands on F8, staring down the king. {t:CHECKMATE!|GOLD|190|botl|2.4}Checkmate!")],
 ]
 REP6 = [
     [('e6a', .9, "{stamp:WE WON!}We did it. {got}We beat Stockfish eighteen. With sharks from the bottom of the ocean."),

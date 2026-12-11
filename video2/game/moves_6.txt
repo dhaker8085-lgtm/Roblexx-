@@ -1,0 +1,41 @@
+STAGE 6: I WON in 20 moves (253 games searched, seed 954914759)
+step | who (me = my monsters, SF = Stockfish) | move | SAN | Stockfish eval in centipawns (+ = good for me, - = good for Stockfish) | what happened
+  s0  me  g1f3           Nf3        
+  s1  SF  g8f6           Nf6      30  
+  s2  me  b1a3           Na3        POWER TURN
+  s3  SF  c7c5           c5       -38  
+  s4  me  f3g5           Ng5        
+  s5  SF  d7d5           d5       -110  
+  s6  me  g5-f7-d8-b7               x pf7; x qd8; x pb7; HUNT g5-f7-d8-b7 (3 bites); BURNED by the weakness at b7; POWER TURN
+  s7  SF  e7e5           e5       567  
+  s8  me  d2d3           d3         
+  s9  SF  c5c4           c4       554  
+  s10 me  f2f3           f3         POWER TURN
+  s11 SF  f8c5           Bc5      526  
+  s12 me  g2g3           g3         
+  s13 SF  e8g8           O-O      415  
+  s14 me  a2-c4                     x pc4; LUNGE a2-c4; BURNED by the weakness at c4; POWER TURN
+  s15 SF  b8c6           Nc6      466  
+  s16 me  a3b5           Nb5        
+  s17 SF  a8b8           Rb8      377  
+  s18 me  b5-a7-c6-b8               x pa7; x nc6; x rb8; HUNT b5-a7-c6-b8 (3 bites); BURNED by the weakness at b8; POWER TURN
+  s19 SF  g8h8           Kh8      621  
+  s20 me  f3f4           f4         
+  s21 SF  e5f4           exf4     578  x Pf4
+  s22 me  c1f4           Bxf4       x pf4; POWER TURN
+  s23 SF  f6g4           Ng4      589  
+  s24 me  b2b3           b3         
+  s25 SF  c5f2           Bf2+     475  
+  s26 me  h2-f2                     x bf2; LUNGE h2-f2; POWER TURN
+  s27 SF  g4f2           Nxf2     906  x Pf2
+  s28 me  e2e3           e3         
+  s29 SF  f2h1           Nxh1     732  x Rh1
+  s30 me  b3b4           b4         POWER TURN
+  s31 SF  d5d4           d4       724  
+  s32 me  d1f3           Qf3        
+  s33 SF  h1f2           Nf2      785  
+  s34 me  f3-f2                     BITE nf2 TURNED; POWER TURN
+  s35 SF  c8d7           Bd7      895  
+  s36 me  a1a8           Ra8        
+  s37 SF  d7e8           Be8      1023  
+  s38 me  a8-f8                     x be8; x rf8; RAMPAGE a8-e8-f8; POWER TURN

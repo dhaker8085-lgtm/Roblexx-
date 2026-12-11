@@ -1,0 +1,30 @@
+STAGE 2: I LOST in 14 moves (687 games searched, seed 953802577)
+step | who (me = my monsters, SF = Stockfish) | move | SAN | Stockfish eval in centipawns (+ = good for me, - = good for Stockfish) | what happened
+  s0  me  b1c3           Nc3        
+  s1  SF  g8h6           Nh6      -1202  
+  s2  me  c3d5           Nd5        
+  s3  SF  c7c6           c6       -1223  
+  s4  me  d5-e7-c6-d8               x pe7; x pc6; x qd8; HUNT d5-e7-c6-d8 (3 bites); POWER TURN
+  s5  SF  e8d8           Kxd8     -1014  x Nd8
+  s6  me  g1h3           Nh3        
+  s7  SF  f8d6           Bd6      -1015  
+  s8  me  h3g5           Ng5        
+  s9  SF  b8c6           Nc6      -1018  
+  s10 me  g5-f7-d6-c8               x pf7; x bd6; x bc8; HUNT g5-f7-d6-c8 (3 bites); POWER TURN
+  s11 SF  a8c8           Rxc8     -895  x Nc8
+  s12 me  g2g3           g3         
+  s13 SF  h8e8           Re8      -911  
+  s14 me  b2b3           b3         
+  s15 SF  c6b4           Nb4      -948  
+  s16 me  a2a4           a4         POWER TURN
+  s17 SF  c8c2           Rxc2     -1009  x Pc2
+  s18 me  e2e3           e3         
+  s19 SF  e8e6           Re6      -1017  
+  s20 me  f2f3           f3         
+  s21 SF  e6d6           Rd6      -9995  
+  s22 me  d2d4           d4         POWER TURN
+  s23 SF  h6f5           Nf5      -9996  
+  s24 me  e1d1           Kd1        
+  s25 SF  f5e3           Nxe3+    -9998  x Pe3
+  s26 me  d1e1           Ke1        
+  s27 SF  b4d3           Nd3#     -9999  

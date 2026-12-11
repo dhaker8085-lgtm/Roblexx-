@@ -1,0 +1,45 @@
+STAGE 5: I WON in 22 moves (647 games searched, seed 954311964)
+step | who (me = my monsters, SF = Stockfish) | move | SAN | Stockfish eval in centipawns (+ = good for me, - = good for Stockfish) | what happened
+  s0  me  e2e4           e4         
+  s1  SF  b8c6           Nc6      -1151  
+  s2  me  d1b1           Qb1        POWER TURN
+  s3  SF  g8f6           Nf6      -1161  
+  s4  me  e4e5           e5         
+  s5  SF  c6e5           Nxe5     -1168  x Pe5
+  s6  me  f2f4           f4         POWER TURN
+  s7  SF  e5c6           Nc6      -1166  
+  s8  me  g2g4           g4         
+  s9  SF  f6g4           Nxg4     -1214  x Pg4
+  s10 me  c2c4           c4         POWER TURN
+  s11 SF  d7d6           d6       -1213  
+  s12 me  f4f5           f5         
+  s13 SF  c8d7           Bd7      -1223  
+  s14 me  b1c2           Qc2        POWER TURN
+  s15 SF  d8c8           Qc8      -1255  
+  s16 me  c2e4           Qe4        
+  s17 SF  d7f5           Bxf5     -1270  x Pf5
+  s18 me  e4-f5                     BITE bf5 TURNED; POWER TURN
+  s19 SF  c8f5           Qxf5     -939  x Bf5
+  s20 me  e4f5           Qxf5       x qf5
+  s21 SF  g4e5           Nge5     -947  
+  s22 me  f5-e5                     BITE ne5 TURNED; POWER TURN
+  s23 SF  d6e5           dxe5     -790  x Ne5
+  s24 me  h2h3           h3         
+  s25 SF  g7g6           g6       -822  
+  s26 me  f5-g6                     BITE pg6 TURNED; POWER TURN
+  s27 SF  h7g6           hxg6     -809  x Pg6
+  s28 me  f5e4           Qe4        
+  s29 SF  a7a5           a5       -809  
+  s30 me  e4-e5                     BITE pe5 TURNED; POWER TURN
+  s31 SF  e7e6           e6       -686  
+  s32 me  e4f4           Qf4        
+  s33 SF  f8g7           Bg7      -759  
+  s34 me  e5-g7                     x bg7; LUNGE e5-g7; POWER TURN
+  s35 SF  h8g8           Rg8      -268  
+  s36 me  f4c7           Qxc7       x pc7
+  s37 SF  c6d8           Nd8      -236  
+  s38 me  c7-d8                     BITE nd8 TURNED; POWER TURN
+  s39 SF  a8d8           Rxd8     360  x Nd8
+  s40 me  c4c5           c5         
+  s41 SF  g8g7           Rxg7     404  x Pg7
+  s42 me  c7-d8                     BITE rd8 TURNED; POWER TURN

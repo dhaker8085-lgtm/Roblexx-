@@ -1,0 +1,44 @@
+STAGE 3: I LOST in 21 moves (694 games searched, seed 954406391)
+step | who (me = my monsters, SF = Stockfish) | move | SAN | Stockfish eval in centipawns (+ = good for me, - = good for Stockfish) | what happened
+  s0  me  b2b3           b3         
+  s1  SF  b8c6           Nc6      -1185  
+  s2  me  c2c4           c4         
+  s3  SF  g8f6           Nf6      -1173  
+  s4  me  h2h4           h4         POWER TURN
+  s5  SF  d7d6           d6       -1212  
+  s6  me  f2f3           f3         
+  s7  SF  h7h5           h5       -1223  
+  s8  me  a2a3           a3         
+  s9  SF  c8d7           Bd7      -1221  
+  s10 me  b3b4           b4         POWER TURN
+  s11 SF  d8c8           Qc8      -1185  
+  s12 me  e2e3           e3         
+  s13 SF  a7a6           a6       -1209  
+  s14 me  g2g4           g4         
+  s15 SF  h5g4           hxg4     -1164  x Pg4
+  s16 me  b4b5           b5         POWER TURN
+  s17 SF  g4f3           gxf3     -1229  x Pf3
+  s18 me  b5c6           bxc6       x nc6
+  s19 SF  d7c6           Bxc6     -1229  x Pc6
+  s20 me  d2d3           d3         
+  s21 SF  h8h4           Rxh4     -1301  x Ph4
+  s22 me  e1d2           Kd2        POWER TURN
+  s23 SF  h4h2           Rh2+     -1356  
+  s24 me  d2e1           Ke1        
+  s25 SF  f3f2           f2+      -1367  
+  s26 me  e1e2           Ke2        
+  s27 SF  c6f3           Bf3+     -1330  
+  s28 me  e2d2           Kd2        POWER TURN
+  s29 SF  c7c5           c5       -1278  
+  s30 me  a3a4           a4         
+  s31 SF  f6d7           Nd7      -1241  
+  s32 me  f1e2           Be2        
+  s33 SF  f2f1q          f1=Q     -9996  promote q
+  s34 me  e2                        HOWL froze bf3,qf1; POWER TURN
+  s35 SF  h2e2           Rxe2+    -9997  x Be2
+  s36 me  d2c3           Kc3        
+  s37 SF  c8c6           Qc6      -9997  
+  s38 me  c3b3           Kb3        
+  s39 SF  c6b6           Qb6+     -9998  
+  s40 me  b3c3           Kc3        POWER TURN
+  s41 SF  f1c1           Qxc1#    -9999  x Bc1

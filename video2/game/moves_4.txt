@@ -1,0 +1,42 @@
+STAGE 4: I LOST in 20 moves (601 games searched, seed 953707497)
+step | who (me = my monsters, SF = Stockfish) | move | SAN | Stockfish eval in centipawns (+ = good for me, - = good for Stockfish) | what happened
+  s0  me  a2a4           a4         
+  s1  SF  b8c6           Nc6      -1178  
+  s2  me  e1g1           O-O        
+  s3  SF  a7a5           a5       -1209  
+  s4  me  b2b3           b3         POWER TURN
+  s5  SF  g8h6           Nh6      -1177  
+  s6  me  f1d1           Rfd1       
+  s7  SF  b7b6           b6       -1223  
+  s8  me  a1b1           Rab1       
+  s9  SF  c8b7           Bb7      -1246  
+  s10 me  f2f4           f4         POWER TURN
+  s11 SF  f7f6           f6       -1237  
+  s12 me  e2e3           e3         
+  s13 SF  d8b8           Qb8      -1266  
+  s14 me  b3b4           b4         
+  s15 SF  a5b4           axb4     -1275  x Pb4
+  s16 me  b1-b8                     x pb4; x pb6; x bb7; x qb8; RAMPAGE b1-b4-b6-b7-b8; POWER TURN
+  s17 SF  a8b8           Rxb8     -942  x Rb8
+  s18 me  f4f5           f5         
+  s19 SF  h6f5           Nxf5     -992  x Pf5
+  s20 me  c2c3           c3         
+  s21 SF  e7e6           e6       -1006  
+  s22 me  d1e1           Re1        POWER TURN
+  s23 SF  c6e5           Ne5      -990  
+  s24 me  g1h1           Kh1        
+  s25 SF  e5c4           Nc4      -1004  
+  s26 me  d2d4           d4         
+  s27 SF  f5e3           Nfxe3    -1023  x Pe3
+  s28 me  e1-e6                     x ne3; x pe6; RAMPAGE e1-e3-e6; POWER TURN
+  s29 SF  d7e6           dxe6     -983  x Re6
+  s30 me  g2g3           g3         
+  s31 SF  h8g8           Rg8      -1004  
+  s32 me  h2h3           h3         
+  s33 SF  b8b2           Rb2      -1064  
+  s34 me  h3h4           h4         POWER TURN
+  s35 SF  f8d6           Bd6      -9996  
+  s36 me  h4h5           h5         
+  s37 SF  c4e3           Ne3      -9997  
+  s38 me  g3g4           g4         
+  s39 SF  b2b1           Rb1#     -9999  
