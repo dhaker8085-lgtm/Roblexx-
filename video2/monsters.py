@@ -31,11 +31,11 @@ P.IRIS['shark'] = [0xFFFFE8EA, 0xFFFF6A78, 0xFFD0182E, 0xFF5A0610]
 SPIN  = [0xFFFFFFFF, 0xFFE4ECF4, 0xFF94A6BA]     # spinner: white with a blue-grey back
 HAMM  = [0xFFFBF6EC, 0xFFE2D6C0, 0xFF9C8C70]     # hammerhead: warm ivory
 GW    = [0xFFFFFFFF, 0xFFE8EDF2, 0xFF98A2AE]     # great white
-GW_B  = [0xFFC8D0DA, 0xFF96A0AE, 0xFF5E6878]     # its grey back
+GW_B  = [0xFF9AA4B4, 0xFF6E7888, 0xFF3E4656]     # its grey back
 TIG   = [0xFFFFF8EA, 0xFFE8DCC2, 0xFFA08C68]     # tiger shark: cream
 STRIPE = 0xB04A3A28
 MEG   = [0xFFFAF6FF, 0xFFDCD2F0, 0xFF8A7CA8]     # megalodon: lavender white
-MEG_B = [0xFFC8BCE0, 0xFF9A8CBC, 0xFF5E5080]
+MEG_B = [0xFFC0A8EC, 0xFF8E70C8, 0xFF54388C]
 TIP   = 0xFF2A2E38                                # black fin tips
 WATER = [0xFFE8FBFF, 0xFF7FD6F0, 0xFF1E86B0]
 SAND  = [0xFFFFF0C8, 0xFFF2C46A, 0xFFB08436]
@@ -45,6 +45,7 @@ MOUTH_IN = [0xFF5A0610, 0xFFB01428, 0xFFE8505E]
 # thumbnail-only switches (the video art never changes them)
 EYE_K = 1.
 TEETH_K = 1.
+HOWL_ANG = -82
 
 
 def eye(c, x, y, r, look=(0, 0), lid=0., tilt=1, glow=1., blink=0., style=None, brow=None):
@@ -96,7 +97,15 @@ def shark(c, L, H, cols, back=None, t=0., a=0., head='point', tip=None, stripes=
     sw = math.sin(t * 3.1 + seed) * .04                     # small tail swing
     def fin(pts, col=None):
         p = smooth(pts, True, .55)
-        solid(c, p, back or cols, LW, (-10, -6), True, (lambda: c.drawPath(smooth(pts[1:3] + [pts[1]], True, .4), paint(tip))) if tip and col else None)
+        def tipdeco():
+            q = skia.Path()
+            a_, b_, c_ = pts[1], pts[0], pts[2]
+            q.moveTo(a_[0] + (a_[0] - b_[0]) * .2, a_[1] + (a_[1] - b_[1]) * .2)
+            q.lineTo(lerp(a_[0], b_[0], .42), lerp(a_[1], b_[1], .42))
+            q.lineTo(lerp(a_[0], c_[0], .42), lerp(a_[1], c_[1], .42))
+            q.close()
+            c.drawPath(q, paint(tip))
+        solid(c, p, back or cols, LW, (-10, -6), True, tipdeco if tip and col else None)
     # tail fin (behind)
     tail = [(.05 * L, -.08 * H), (-.20 * L, (-.95 + sw) * H), (-.10 * L, -.05 * H), (-.16 * L, (.62 + sw) * H), (.04 * L, .1 * H)]
     fin(tail, tip)
@@ -109,9 +118,6 @@ def shark(c, L, H, cols, back=None, t=0., a=0., head='point', tip=None, stripes=
         jx = .86
     else:
         jx = .80 if head == 'point' else .88
-    jaw = smooth([(.60 * L, .20 * H), (jx * L, (.14 + op) * H), ((jx + .1) * L, (.10 + op * 1.15) * H),
-                  ((jx + .06) * L, (.30 + op) * H), (.64 * L, .42 * H)], True, .6)
-    solid(c, jaw, cols, LW, (-10, -6), True)
     # body
     snout = {'point': [(.86 * L, -.20 * H), (1.0 * L, -.02 * H), (.97 * L, .10 * H)],
              'blunt': [(.90 * L, -.30 * H), (1.0 * L, -.12 * H), (1.0 * L, .10 * H)],
@@ -138,13 +144,16 @@ def shark(c, L, H, cols, back=None, t=0., a=0., head='point', tip=None, stripes=
                 x = (.66 + .035 * k) * L
                 c.drawPath(smooth([(x, -.16 * H), (x - .02 * L, .02 * H), (x, .2 * H)], False), paint(0x803A3A4A, 6))
     solid(c, bd, cols, LW, (-18, -8), True, deco)
+    jaw = smooth([(.60 * L, .20 * H), (jx * L, (.14 + op) * H), ((jx + .1) * L, (.10 + op * 1.15) * H),
+                  ((jx + .06) * L, (.30 + op) * H), (.64 * L, .42 * H)], True, .6)
+    solid(c, jaw, cols, LW, (-10, -6), True)
     # the hammer
     ey = None
     if head == 'hammer':
-        hm = smooth([(.80 * L, -.30 * H), (.86 * L, -.95 * H), (.95 * L, -1.02 * H), (1.03 * L, -.90 * H), (1.02 * L, -.20 * H),
-                     (1.03 * L, .40 * H), (.95 * L, .55 * H), (.86 * L, .46 * H), (.80 * L, .10 * H)], True, .7)
+        hm = smooth([(.80 * L, -.30 * H), (.84 * L, -1.15 * H), (.90 * L, -1.40 * H), (.98 * L, -1.42 * H), (1.03 * L, -1.20 * H),
+                     (1.01 * L, -.20 * H), (1.03 * L, .70 * H), (.98 * L, .92 * H), (.90 * L, .90 * H), (.84 * L, .66 * H), (.80 * L, .10 * H)], True, .7)
         solid(c, hm, cols, LW, (-12, -6), True)
-        ey = [(.955 * L, -.88 * H), (.955 * L, .40 * H)]
+        ey = [(.95 * L, -1.22 * H), (.95 * L, .72 * H)]
     # the open mouth with rows of teeth
     tipx = {'point': .97, 'blunt': 1.0, 'hammer': .99}[head] * L
     m = [(tipx - .03 * L, .10 * H), (.64 * L, .24 * H), ((jx + .08) * L, (.13 + op * 1.1) * H)]
@@ -167,10 +176,10 @@ def shark(c, L, H, cols, back=None, t=0., a=0., head='point', tip=None, stripes=
     # the eye(s)
     r = eye_r or .055 * L
     if ey:
-        for (ex, eyy) in ey: eye(c, ex, eyy, r, (.6, 0), .55 + .3 * a, 1, 1., blink_at(t, seed), None, [cols[0], cols[2]])
+        for (ex, eyy) in ey: eye(c, ex, eyy, r, (.6, 0), .55 + .3 * a, 1, 1., 0. if a > .5 else blink_at(t, seed), None, [cols[0], cols[2]])
         return ey[0]
     ex, eyy = (.80 if head == 'point' else .84) * L, -.12 * H
-    eye(c, ex, eyy, r, (.6, .1), .6 + .3 * a, 1, 1., blink_at(t, seed), None, [(back or cols)[0], (back or cols)[2]])
+    eye(c, ex, eyy, r, (.6, .1), .6 + .3 * a, 1, 1., 0. if a > .5 else blink_at(t, seed), None, [(back or cols)[0], (back or cols)[2]])
     return ex, eyy
 
 
@@ -188,12 +197,12 @@ def pup(c, t, a):
     """pawn: a small slim spinner shark leaping straight up out of the water, spin lines; act = higher, jaws wide"""
     base(c, 250, 750, (285, 888, 715), SPIN)
     up = 60 * a
-    for k in range(3):                                      # spin lines around it
-        y = 760 - up - 90 * k
-        p = smooth([(330, y), (500, y + 26), (670, y)], False)
-        c.drawPath(p, paint(alpha(0xFF9FE8FF, .7 - .18 * k), 10))
-    place(c, 470, 960 - up, -76)
-    shark(c, 520, 190, SPIN, None, t, a, 'point', TIP, seed=1, eye_r=30)
+    for k in range(3):                                      # spin arcs around it
+        r_ = 150 + 55 * k
+        c.drawArc(skia.Rect.MakeXYWH(500 - r_, 640 - up - r_ * .55, 2 * r_, r_ * 1.1), 200 + 40 * k + 90 * math.sin(t * 2 + k), 120, False,
+                  paint(alpha(0xFF9FE8FF, .9 - .2 * k), 14))
+    place(c, 360, 900 - up, -40)
+    shark(c, 400, 160, SPIN, None, t, a, 'point', TIP, seed=1, eye_r=28)
     c.restore(); c.restore()
     splash(c, t, 250, 750, 905, 1, .8)
 
@@ -214,7 +223,7 @@ def howler(c, t, a):
     """bishop: a tall great white breaching straight up, pointed snout high, grey back; act = jaws wide, eyes blazing"""
     base(c, 240, 760, (280, 888, 720), GW)
     halo(c, 520, 330, 260, .25 + .3 * a)
-    place(c, 530, 1000, -82)
+    place(c, 530, 1000, HOWL_ANG)
     shark(c, 960, 330, GW, GW_B, t, a, 'point', seed=3, eye_r=44)
     c.restore(); c.restore()
     splash(c, t, 240, 760, 905, 3, 1.)
@@ -225,7 +234,7 @@ def brute(c, t, a):
     """rook: a wide heavy tiger shark lying across the base, stripes, blunt snout; act = rams forward, jaws open"""
     base(c, 200, 800, (250, 888, 750), TIG)
     dx = 30 * a
-    place(c, 250 + dx, 800, -10)
+    place(c, 290 + dx, 800, -10, .9)
     shark(c, 500, 240, TIG, None, t, a, 'blunt', stripes=5, seed=4, eye_r=34, fin_k=.75)
     c.restore(); c.restore()
     splash(c, t, 200, 800, 905, 4, 1.)
@@ -236,12 +245,13 @@ def alpha_(c, t, a):
     """queen: the gigantic Megalodon rearing up, gaping jaw, scars and a gold crown; act = jaws even wider"""
     base(c, 210, 790, (255, 888, 745), MEG)
     halo(c, 520, 300, 330, .35 + .3 * a, 0xFFC77DFF)
-    place(c, 450, 1020, -72)
-    ex, ey = shark(c, 1000, 420, MEG, MEG_B, t, .25 + .75 * a, 'point', scars=3, seed=5, eye_r=48, jaw_k=1.25)
+    place(c, 470, 1020, -72)
+    ex, ey = shark(c, 900, 470, MEG, MEG_B, t, .25 + .75 * a, 'point', scars=3, seed=5, eye_r=48, jaw_k=1.1)
     # the crown on its head, kept upright
     c.save()
-    c.translate(.70 * 1000, -.44 * 420)
+    c.translate(.62 * 900, -.50 * 470)
     c.rotate(72)
+    c.scale(1.4, 1.4)
     cr = skia.Path()
     pts = [(-90, 10), (-100, -90), (-50, -38), (0, -120), (50, -38), (100, -90), (90, 10)]
     cr.addPoly([skia.Point(*p) for p in pts], True)
@@ -293,13 +303,13 @@ TOPS = dict(pup=400, prowler=140, howler=30, brute=420, alpha=20, silver=260)
 draw, sprite, EYES = P.monster_api(FUNCS, TOPS)
 
 # the thumbnail: the white great white bites the black queen
-THUMB = dict(kind='howler', h=820, act=.8, flip=True, mouth=(.0, -.62), whiten=0., accent=0xFFFF3B4A)
+THUMB = dict(kind='howler', h=820, act=.8, flip=True, mouth=(.47, -.64), whiten=0., accent=0xFFFF3B4A)
 
 
 def thumb_setup():
     """thumbnail-only look: bigger eyes and teeth"""
-    global EYE_K, TEETH_K
-    EYE_K, TEETH_K = 1.2, 1.25
+    global EYE_K, TEETH_K, HOWL_ANG
+    EYE_K, TEETH_K, HOWL_ANG = 1.2, 1.25, -62
 
 
 if __name__ == '__main__':
