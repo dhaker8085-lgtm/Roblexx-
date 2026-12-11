@@ -1,0 +1,86 @@
+﻿========================================================================
+SEO PACK - Chess, But My Pieces Are SHARKS...
+========================================================================
+
+--- TITLE (use this one) ---
+Chess, But My Pieces Are SHARKS...
+
+--- OTHER TITLES (for A/B tests) ---
+I Found a Chessboard at the Bottom of the Ocean...
+Can SHARKS Beat Stockfish 18?
+
+--- THUMBNAIL ---
+thumbnail_1.jpg (1280x720, upload this), thumbnail_1.png (1920x1080). AI prompts in the same style: thumbnail_prompts.txt
+
+--- DESCRIPTION ---
+Can an army of sharks beat Stockfish 18, the strongest chess engine in the world? 🦈♟️
+
+In this modded chess challenge, a fishing net pulled an old chessboard up from the bottom of the ocean, and my pieces turned into SHARKS. Every one of them has a superpower. I unlock one shark per round, and in the final round the whole shark army attacks Stockfish at once. Stockfish can't see any of their powers. It thinks it's playing a normal game of chess.
+
+Leaps, chain strikes, terror, torpedoes, a Megalodon bite... is it enough to beat an engine that never makes a mistake? From stage 5 it's a FEEDING FRENZY, and in the final battle every one of Stockfish's pawns is standing on DRY LAND. Watch to the end to see who wins the war, and play the shark gambit with me. 😈
+
+🦈 THE SHARK ARMY
+🌀 Spinner sharks (pawns): LEAP, 1 or 2 squares in any direction, over anything
+🔨 Hammerheads (knights): CHAIN STRIKE, up to three bites in one turn
+👀 Great whites (bishops): TERROR, enemies on its diagonals can't move for two moves
+🐯 Tiger sharks (rooks): TORPEDO down a line, eating everything in the way
+👑 The Megalodon (queen): one MEGA BITE, and the piece fights for me
+🏖️ Stockfish's sand pawns: eat one with a power, and the shark is beached
+
+💬 Which shark was the strongest? Tell me in the comments! And what army should fight Stockfish next?
+
+🔔 Subscribe for more weird chess armies!
+
+⏱️ CHAPTERS
+0:00 A chessboard from the bottom of the ocean
+1:04 The rules: every 3rd move is a shark attack
+1:34 Stage 1: The spinner sharks
+3:15 Stage 2: The hammerheads
+5:00 Stage 3: The great whites
+7:28 Stage 4: The tiger sharks
+9:32 Stage 5: The Megalodon (and the feeding frenzy)
+12:13 FINAL BATTLE: sharks vs dry land
+14:54 Which shark was best?
+
+⚙️ HOW IT WORKS
+This is a modded chess show. Every Stockfish move is a real Stockfish move (60,000 nodes per move, choosing from its normal legal moves). Stockfish doesn't know about the monsters or their powers. My moves were picked for a fun game, and the six games were chosen from 3,511 computer-played attempts.
+
+#stockfish #chess #chessvariants
+
+--- TAGS ---
+sharks, stockfish, chess, shark gambit, chess but, army chess, chess memes, chess but my pieces are, chess but my pieces are sharks, shark chess, megalodon, stockfish 18, chess vs stockfish, modded chess, chess variants, great white shark, hammerhead, funny chess, chess animation
+
+--- SETTINGS ---
+Video file        : Chess_But_My_Pieces_Are_SHARKS.mp4
+Subtitles         : captions_en.srt (English)
+Category          : Gaming
+Video language    : English
+Made for kids     : answer this yourself when you publish (suggested: No)
+Altered / AI      : No (a cartoon that does not look real)
+Comments          : On
+
+--- END SCREEN ---
+A subscribe button and one more video, from 15:06 to the end.
+
+--- PINNED COMMENT ---
+Be honest: which shark was the strongest? Tell me in the comments! And what army should fight Stockfish next? 🦈
+🌀 Spinner sharks (pawns)
+🔨 Hammerheads (knights)
+👀 Great whites (bishops)
+🐯 Tiger sharks (rooks)
+👑 The Megalodon (queen)
+
+--- THE GAMES (real Stockfish moves) ---
+Stage 1 (Spinners): lost in 13 moves
+Stage 2 (Hammerheads): lost in 14 moves
+Stage 3 (Great Whites): lost in 21 moves
+Stage 4 (Tigers): lost in 20 moves
+Stage 5 (Megalodon): WON in 22 moves
+Stage 6 (final battle): WON in 20 moves
+Games tried per stage: 629, 687, 694, 601, 647, 253 (total 3,511)
+
+--- BEFORE YOU PUBLISH ---
+[ ] watched the whole video once with sound
+[ ] the voice you used allows commercial use (Edge voices / your ElevenLabs plan)
+[ ] answered the audience and AI questions
+[ ] added the end screen, pinned the comment

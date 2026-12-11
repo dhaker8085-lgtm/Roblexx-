@@ -1,14 +1,50 @@
 THUMBNAIL PROMPTS - Chess, But My Pieces Are SHARKS...
-Use one of these in an image AI. Generate 3-4, then check every result at phone size (about 246x138 pixels):
-the monster must read as what it is, the bite must be obvious, the queen must be clearly black. No text on the picture.
+(Same style as the competitor's viral thumbnails: no text, close-up of a green and cream chessboard,
+a WHITE monster BITING a cracked BLACK chess piece. Paste one prompt into ChatGPT. Size 16:9, 1280x720.)
 
-1) ChatGPT (image generation)
-YouTube thumbnail, 16:9, flat 2D cartoon style with thick black outlines and bold cel shading, no text, no letters, no logos. A front view of a chessboard with HUGE green (#618D46) and cream (#E2DEBB) squares filling the lower part of the frame, low camera close to the board, strong dark vignette around the edges. On the left, a chunky glossy BLACK chess queen with a terrified face is being bitten: a big round bite with tooth marks is missing from her upper right side (about a third of the piece), with cracks, flying black chips and white motion lines. The black king is cut off by the left edge behind her. On the right, a chalk-white great white shark monster bursting forward with a pointed snout, a scarred white body, a tall jagged dorsal fin, small furious glowing red eyes and a huge wide-open jaw with rows of jagged white triangle teeth and a dark red mouth, standing on a white chess pawn base, lunging at the queen with the bitten chunk of the queen in its mouth. The monster is much lighter than the black pieces. Only one accent colour: a red glow behind the monster and in its eyes. a few splashes of sea water and small bubbles flying around Make it look like a polished, high-contrast YouTube gaming thumbnail.
+=====================================================================
+PROMPT 1 (best: the great white bites the black queen)
+=====================================================================
+A 16:9 YouTube thumbnail in a bold 2D cartoon vector style with thick black outlines, flat cel shading and soft
+shadows. Extreme close-up of a giant chessboard with green and cream squares, slightly blurred at the edges.
+On the right, a huge chalk-white great white shark monster that is also a white chess piece: it bursts up out of
+a small splash of blue sea water on top of a white chess base, pointed snout, scars on its white body, a tall
+jagged dorsal fin, small furious glowing red eyes and a gigantic wide-open jaw with rows of jagged white
+triangle teeth and a dark red mouth. It is biting a big chunk out of a black chess QUEEN on the left: the queen
+is cracked all over, a round bite mark with tooth marks is torn out of her crown, black stone chips fly out,
+and shake lines show she is trembling with big scared eyes. A black king is cut off at the left edge. Water
+drops and small bubbles fly around the shark, a red glow behind it. High contrast, the white shark pops off the
+board. No text, no letters, no numbers, no logo, no watermark.
 
-2) Gemini (Nano Banana)
-Create an image: YouTube thumbnail, 16:9, flat 2D cartoon style with thick black outlines and bold cel shading, no text, no letters, no logos. A front view of a chessboard with HUGE green (#618D46) and cream (#E2DEBB) squares filling the lower part of the frame, low camera close to the board, strong dark vignette around the edges. On the left, a chunky glossy BLACK chess queen with a terrified face is being bitten: a big round bite with tooth marks is missing from her upper right side (about a third of the piece), with cracks, flying black chips and white motion lines. The black king is cut off by the left edge behind her. On the right, a chalk-white great white shark monster bursting forward with a pointed snout, a scarred white body, a tall jagged dorsal fin, small furious glowing red eyes and a huge wide-open jaw with rows of jagged white triangle teeth and a dark red mouth, standing on a white chess pawn base, lunging at the queen with the bitten chunk of the queen in its mouth. The monster is much lighter than the black pieces. Only one accent colour: a red glow behind the monster and in its eyes. a few splashes of sea water and small bubbles flying around Aspect ratio 16:9, 1920x1080, crisp clean lines, saturated colours.
+=====================================================================
+PROMPT 2 (the Megalodon with a crown swallows the black king)
+=====================================================================
+A 16:9 YouTube thumbnail in a bold 2D cartoon vector style with thick black outlines and flat cel shading.
+Close-up of a green and cream chessboard. On the right, a gigantic pale-lavender Megalodon shark monster as a
+white chess queen, wearing a small golden crown, rising out of a big splash of sea water that floods the
+squares, glowing red eyes, a jaw so huge it is bigger than the black chess KING on the left, rows of jagged
+teeth. The king is half inside its mouth, cracked, with a terrified face, black chips flying. A black pawn is
+cut off at the left edge. Dramatic red-purple glow, water spray, readable on a phone. No text, no letters,
+no numbers, no logo, no watermark.
 
-3) Any image AI (Midjourney / Flux / Ideogram ...)
-YouTube thumbnail, 16:9, flat 2D cartoon style with thick black outlines and bold cel shading, no text, no letters, no logos. A front view of a chessboard with HUGE green (#618D46) and cream (#E2DEBB) squares filling the lower part of the frame, low camera close to the board, strong dark vignette around the edges. On the left, a chunky glossy BLACK chess queen with a terrified face is being bitten: a big round bite with tooth marks is missing from her upper right side (about a third of the piece), with cracks, flying black chips and white motion lines. The black king is cut off by the left edge behind her. On the right, a chalk-white great white shark monster bursting forward with a pointed snout, a scarred white body, a tall jagged dorsal fin, small furious glowing red eyes and a huge wide-open jaw with rows of jagged white triangle teeth and a dark red mouth, standing on a white chess pawn base, lunging at the queen with the bitten chunk of the queen in its mouth. The monster is much lighter than the black pieces. Only one accent colour: a red glow behind the monster and in its eyes. a few splashes of sea water and small bubbles flying around --ar 16:9
+=====================================================================
+PROMPT 3 (hammerhead chain strike)
+=====================================================================
+A 16:9 YouTube thumbnail in a bold 2D cartoon vector style with thick black outlines and flat cel shading.
+Close-up of a green and cream chessboard. A cream-white hammerhead shark monster as a white chess knight leaps
+in a big arc over the board, its wide T-shaped hammer head with an angry red eye on each end, mouth open with
+sharp teeth. Below it, three black chess pieces (a rook, a bishop and a pawn) are shattering one after another
+along its flight path, black chips and water splashes in the air, a glowing orange trail behind the shark.
+High contrast, clean shapes. No text, no letters, no numbers, no logo, no watermark.
 
-Tip: attach deliver/thumbnail_1.png as a reference image and say "same layout and style, more polished".
+=====================================================================
+PROMPT 4 (shark army vs black pieces on a sand island)
+=====================================================================
+A 16:9 YouTube thumbnail in a bold 2D cartoon vector style with thick black outlines and flat cel shading.
+Close-up of a green and cream chessboard turned into shallow sea water. In the front right a big white great
+white shark monster roars with its jaw wide open; behind it, small white spinner sharks jump out of the water
+with spinning motion lines. On the left, a scared black chess king and two black pawns stand on a tiny sand
+island with a palm tree, the king is cracking as a shark bites it, black chips flying. Bright, high contrast,
+readable on a phone. No text, no letters, no numbers, no logo, no watermark.
+
+TIP: If ChatGPT adds any text, ask it: "Same image, remove all text."

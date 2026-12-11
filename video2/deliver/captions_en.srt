@@ -1,0 +1,1433 @@
+1
+00:00:00,300 --> 00:00:04,420
+Last week, a fishing boat pulled
+something strange out of the ocean.
+
+2
+00:00:04,460 --> 00:00:05,680
+From the very bottom.
+
+3
+00:00:06,150 --> 00:00:07,430
+An old chessboard.
+
+4
+00:00:07,650 --> 00:00:09,630
+Then a fin came up out of the water.
+
+5
+00:00:09,670 --> 00:00:11,470
+And then a really big one.
+
+6
+00:00:11,889 --> 00:00:16,049
+So I kept every shark on that board,
+and turned them into my chess pieces.
+
+7
+00:00:16,499 --> 00:00:20,459
+The spinner sharks leap in any
+direction, right over anything.
+
+8
+00:00:20,929 --> 00:00:23,549
+The hammerhead strikes
+three times in one turn.
+
+9
+00:00:23,889 --> 00:00:26,722
+When the great white circles,
+nobody dares to move.
+
+10
+00:00:27,069 --> 00:00:30,125
+The tiger shark torpedoes
+through everything in a line.
+
+11
+00:00:30,329 --> 00:00:31,429
+And the Megalodon?
+
+12
+00:00:31,509 --> 00:00:33,829
+One bite, and your piece fights for me.
+
+13
+00:00:34,341 --> 00:00:37,841
+Stockfish took one look at
+the board, and crashed.
+
+14
+00:00:38,001 --> 00:00:39,821
+Error: piece has fins.
+
+15
+00:00:40,351 --> 00:00:41,871
+So I made a threat file.
+
+16
+00:00:42,011 --> 00:00:43,411
+Spinner sharks, low.
+
+17
+00:00:43,551 --> 00:00:44,771
+Hammerheads, medium.
+
+18
+00:00:44,951 --> 00:00:46,131
+Great whites, high.
+
+19
+00:00:46,351 --> 00:00:47,651
+Tiger sharks, severe.
+
+20
+00:00:47,891 --> 00:00:49,031
+And the Megalodon?
+
+21
+00:00:49,211 --> 00:00:51,151
+Extreme. Classified.
+
+22
+00:00:51,681 --> 00:00:53,461
+So tonight, we find out.
+
+23
+00:00:53,501 --> 00:00:57,561
+Can sharks beat Stockfish eighteen,
+one of the strongest chess engines in
+
+24
+00:00:57,601 --> 00:00:58,601
+the world?
+
+25
+00:00:58,911 --> 00:01:03,022
+But in the final battle, Stockfish
+brings the one thing every shark fears.
+
+26
+00:01:03,231 --> 00:01:04,231
+Dry land.
+
+27
+00:01:04,512 --> 00:01:06,132
+Here's how it works.
+
+28
+00:01:06,272 --> 00:01:08,112
+Stockfish can't see sharks.
+
+29
+00:01:08,352 --> 00:01:09,832
+We see a spinner shark.
+
+30
+00:01:09,902 --> 00:01:11,742
+Stockfish sees a normal pawn.
+
+31
+00:01:12,152 --> 00:01:14,872
+And the sharks only attack when
+there's blood in the water.
+
+32
+00:01:14,912 --> 00:01:17,472
+On every third move,
+it's a shark attack.
+
+33
+00:01:17,512 --> 00:01:20,012
+The rest of the time,
+it's just normal chess.
+
+34
+00:01:20,312 --> 00:01:22,772
+The sharks come in five stages.
+
+35
+00:01:22,852 --> 00:01:24,252
+Spinner sharks first.
+
+36
+00:01:24,352 --> 00:01:25,832
+The Megalodon last.
+
+37
+00:01:26,222 --> 00:01:30,682
+Each stage, I get my king, my pawns,
+and only the newest sharks.
+
+38
+00:01:30,942 --> 00:01:33,962
+And in the final battle,
+I get all of them, at once.
+
+39
+00:01:35,012 --> 00:01:36,652
+Stage one.
+
+40
+00:01:36,872 --> 00:01:38,172
+The spinner sharks!
+
+41
+00:01:39,152 --> 00:01:42,272
+Spinner sharks shoot straight
+up through a school of fish,
+
+42
+00:01:42,312 --> 00:01:43,852
+spinning as they go.
+
+43
+00:01:43,972 --> 00:01:46,639
+They're so fast they fly
+right out of the water.
+
+44
+00:01:49,378 --> 00:01:52,718
+Normally, a spinner shark
+moves like a normal pawn.
+
+45
+00:01:52,928 --> 00:01:55,228
+But in a shark attack, it can leap.
+
+46
+00:01:55,508 --> 00:01:59,708
+One or two squares in any direction,
+right over anything in the way.
+
+47
+00:02:00,858 --> 00:02:03,598
+The plan? Wait for blood in the water,
+
+48
+00:02:03,778 --> 00:02:04,778
+then leap.
+
+49
+00:02:05,088 --> 00:02:10,108
+H3. D6. B4. Knight F6.
+
+50
+00:02:10,228 --> 00:02:11,388
+Now look at this.
+
+51
+00:02:11,728 --> 00:02:17,068
+Shark attack! The shark on B4
+leaps two squares, onto D6!
+
+52
+00:02:17,148 --> 00:02:19,728
+But C takes D6, and it's gone.
+
+53
+00:02:20,271 --> 00:02:23,171
+C3. The queen comes out to A5.
+
+54
+00:02:23,211 --> 00:02:24,731
+My king steps to F1.
+
+55
+00:02:24,771 --> 00:02:27,651
+H5. The queen is two
+squares from a shark.
+
+56
+00:02:27,931 --> 00:02:30,611
+Shark attack! It leaps
+right onto the queen!
+
+57
+00:02:31,261 --> 00:02:35,481
+Knight A6. F4. Bishop D7.
+
+58
+00:02:35,661 --> 00:02:38,261
+D3. Rook C8.
+
+59
+00:02:38,461 --> 00:02:39,701
+Shark attack again.
+
+60
+00:02:39,761 --> 00:02:41,661
+The queen eater eats the knight.
+
+61
+00:02:41,801 --> 00:02:43,581
+But B takes A6.
+
+62
+00:02:44,301 --> 00:02:45,301
+G4. H takes G4.
+
+63
+00:02:45,341 --> 00:02:48,341
+H takes G4. Knight takes G4.
+
+64
+00:02:48,381 --> 00:02:52,159
+I only have pawns, and Stockfish is
+still about twelve points ahead.
+
+65
+00:02:52,321 --> 00:02:53,721
+One last shark attack.
+
+66
+00:02:53,761 --> 00:02:55,981
+The shark on E2 leaps onto the knight.
+
+67
+00:02:56,021 --> 00:02:57,121
+But look at my king.
+
+68
+00:02:57,161 --> 00:02:59,941
+Rook H2. A3. Rook C1.
+
+69
+00:02:59,981 --> 00:03:00,981
+Checkmate.
+
+70
+00:03:02,500 --> 00:03:04,700
+Stage one. Failed.
+
+71
+00:03:04,960 --> 00:03:08,000
+The spinner sharks ate the queen,
+two knights and two pawns.
+
+72
+00:03:08,040 --> 00:03:09,780
+But I lost four pawns.
+
+73
+00:03:09,990 --> 00:03:13,390
+The problem? A spinner shark
+only gets one bite per leap.
+
+74
+00:03:13,690 --> 00:03:15,523
+I need something that bites more.
+
+75
+00:03:16,320 --> 00:03:18,840
+Stage two. Look around you.
+
+76
+00:03:19,150 --> 00:03:20,210
+The hammerheads!
+
+77
+00:03:21,170 --> 00:03:23,890
+A hammerhead's wide head
+puts its eyes far apart,
+
+78
+00:03:23,930 --> 00:03:26,810
+so it can see almost all
+the way around itself.
+
+79
+00:03:26,850 --> 00:03:28,290
+You can't sneak up on it.
+
+80
+00:03:30,989 --> 00:03:33,149
+The hammerhead moves like a knight.
+
+81
+00:03:33,369 --> 00:03:35,758
+But in a shark attack,
+it can chain strike:
+
+82
+00:03:36,009 --> 00:03:37,989
+bite, bite, bite.
+
+83
+00:03:38,149 --> 00:03:41,649
+Up to three knight jumps in
+one turn, eating on every one.
+
+84
+00:03:42,799 --> 00:03:45,119
+The plan? Swim in close,
+
+85
+00:03:45,439 --> 00:03:46,499
+and chain strike.
+
+86
+00:03:47,149 --> 00:03:49,909
+Knight C3. Knight H6.
+
+87
+00:03:49,969 --> 00:03:51,949
+The hammerhead swims to D5.
+
+88
+00:03:51,989 --> 00:03:54,549
+C6. And now, look at this.
+
+89
+00:03:54,789 --> 00:03:58,769
+Shark attack! It bites E7,
+C6, and the queen!
+
+90
+00:03:58,989 --> 00:04:00,209
+The king takes it.
+
+91
+00:04:00,859 --> 00:04:03,419
+My other hammerhead waits on H3.
+
+92
+00:04:03,539 --> 00:04:06,659
+Bishop D6. It swims to G5.
+
+93
+00:04:06,819 --> 00:04:09,019
+Knight C6. And look.
+
+94
+00:04:09,359 --> 00:04:13,299
+Shark attack! F7, the bishop,
+and the other bishop!
+
+95
+00:04:13,439 --> 00:04:14,819
+But the rook takes it.
+
+96
+00:04:15,354 --> 00:04:19,174
+Six pieces eaten, and Stockfish
+is still about nine points ahead.
+
+97
+00:04:19,294 --> 00:04:21,694
+G3. Rook E8. B3.
+
+98
+00:04:21,734 --> 00:04:25,354
+Knight B4. Shark attack,
+but I have no sharks left.
+
+99
+00:04:25,434 --> 00:04:27,654
+A4. Rook takes C2.
+
+100
+00:04:27,974 --> 00:04:30,474
+E3. Rook E6. F3.
+
+101
+00:04:30,514 --> 00:04:34,434
+Rook D6. Another shark attack,
+with nobody to attack.
+
+102
+00:04:34,474 --> 00:04:37,334
+D4. Knight F5. King D1.
+
+103
+00:04:37,374 --> 00:04:39,129
+Knight takes E3, check.
+
+104
+00:04:39,169 --> 00:04:41,354
+King E1. Knight D3.
+
+105
+00:04:41,394 --> 00:04:42,394
+Checkmate.
+
+106
+00:04:43,494 --> 00:04:45,574
+Stage two. Failed.
+
+107
+00:04:45,934 --> 00:04:50,214
+Six pieces! The queen,
+both bishops and three pawns.
+
+108
+00:04:50,254 --> 00:04:53,365
+But both hammerheads got eaten,
+right after they struck.
+
+109
+00:04:53,644 --> 00:04:56,964
+The problem? They bite a lot,
+but they can't stop anyone.
+
+110
+00:04:57,324 --> 00:05:00,324
+So next, a shark that
+scares the enemy stiff.
+
+111
+00:05:01,374 --> 00:05:03,934
+Stage three. Don't move.
+
+112
+00:05:04,304 --> 00:05:05,304
+The great whites!
+
+113
+00:05:06,264 --> 00:05:09,824
+Great whites can feel the tiny electric
+signals that every living animal
+
+114
+00:05:09,864 --> 00:05:13,884
+gives off. You can hide from
+its eyes, but not from that.
+
+115
+00:05:16,634 --> 00:05:19,574
+The great white moves like a bishop.
+
+116
+00:05:19,844 --> 00:05:22,744
+But in a shark attack,
+it starts to circle.
+
+117
+00:05:23,124 --> 00:05:27,284
+The first enemy it sees on every
+diagonal is too scared to move,
+
+118
+00:05:27,324 --> 00:05:28,484
+for two moves.
+
+119
+00:05:28,754 --> 00:05:30,614
+Stockfish wants to move its queen.
+
+120
+00:05:30,654 --> 00:05:32,934
+It can't. It's frozen in fear.
+
+121
+00:05:34,058 --> 00:05:36,438
+The plan? Find the big pieces,
+
+122
+00:05:36,478 --> 00:05:37,938
+and circle them.
+
+123
+00:05:38,556 --> 00:05:41,676
+B3. Knight C6. C4.
+
+124
+00:05:41,716 --> 00:05:45,556
+Knight F6. Shark attack, but my
+great whites are still at home.
+
+125
+00:05:45,596 --> 00:05:47,456
+H4. D6.
+
+126
+00:05:47,736 --> 00:05:51,656
+F3. H5. A3. Bishop D7.
+
+127
+00:05:51,796 --> 00:05:54,256
+Another shark attack,
+and still nothing in range.
+
+128
+00:05:54,296 --> 00:05:56,316
+B4. Queen C8.
+
+129
+00:05:56,912 --> 00:06:01,532
+E3. A6. G4. H takes G4.
+
+130
+00:06:01,572 --> 00:06:03,272
+Shark attack, still nothing.
+
+131
+00:06:03,312 --> 00:06:05,592
+B5. G takes F3.
+
+132
+00:06:05,632 --> 00:06:07,832
+B takes C6, a knight!
+
+133
+00:06:07,872 --> 00:06:09,892
+Bishop takes C6.
+
+134
+00:06:09,932 --> 00:06:12,212
+D3. Rook takes H4.
+
+135
+00:06:12,252 --> 00:06:14,172
+Shark attack, but I have to run.
+
+136
+00:06:14,212 --> 00:06:17,052
+King D2. Rook H2, check.
+
+137
+00:06:17,092 --> 00:06:19,812
+King E1. F2, check.
+
+138
+00:06:19,852 --> 00:06:22,708
+King E2. Bishop F3, check.
+
+139
+00:06:23,008 --> 00:06:25,108
+Another shark attack, still running.
+
+140
+00:06:25,148 --> 00:06:27,568
+King D2. C5. A4.
+
+141
+00:06:27,608 --> 00:06:31,188
+Knight D7. Finally, a great
+white comes out, to E2.
+
+142
+00:06:31,228 --> 00:06:33,528
+And the pawn on F2 becomes a new queen.
+
+143
+00:06:33,808 --> 00:06:36,128
+Shark attack! The great white circles.
+
+144
+00:06:36,188 --> 00:06:38,410
+The bishop and the new queen are frozen!
+
+145
+00:06:38,698 --> 00:06:40,538
+But the rook was not in its line.
+
+146
+00:06:40,578 --> 00:06:42,378
+Rook takes E2, check.
+
+147
+00:06:42,418 --> 00:06:44,638
+King C3. Queen C6.
+
+148
+00:06:44,678 --> 00:06:47,418
+King B3. Queen B6, check.
+
+149
+00:06:47,458 --> 00:06:49,538
+Shark attack, nothing in range.
+
+150
+00:06:49,578 --> 00:06:52,378
+King C3. And the frozen queen wakes up.
+
+151
+00:06:52,418 --> 00:06:53,598
+Queen takes C1.
+
+152
+00:06:53,638 --> 00:06:54,658
+Checkmate.
+
+153
+00:06:56,475 --> 00:06:58,775
+Stage three. Failed.
+
+154
+00:06:59,055 --> 00:07:00,835
+The great whites ate nothing.
+
+155
+00:07:00,875 --> 00:07:02,275
+A pawn ate a knight.
+
+156
+00:07:02,375 --> 00:07:04,255
+And I lost both great whites.
+
+157
+00:07:04,685 --> 00:07:08,625
+The problem? Fear only works if
+the big pieces are in its line.
+
+158
+00:07:08,665 --> 00:07:10,425
+And it came out way too late.
+
+159
+00:07:10,805 --> 00:07:13,027
+I need something that eats a whole line.
+
+160
+00:07:14,099 --> 00:07:17,059
+Quick break! Two sharks are
+still hiding in the deep,
+
+161
+00:07:17,099 --> 00:07:19,099
+and one of them is the Megalodon.
+
+162
+00:07:19,339 --> 00:07:22,239
+After that, it's all of
+them, against dry land.
+
+163
+00:07:22,589 --> 00:07:24,609
+If you want to see that, hit subscribe.
+
+164
+00:07:24,649 --> 00:07:27,482
+It's free, and it only bites
+during a shark attack.
+
+165
+00:07:28,499 --> 00:07:31,519
+Stage four. Don't stand in a line.
+
+166
+00:07:31,869 --> 00:07:33,109
+The tiger sharks!
+
+167
+00:07:34,049 --> 00:07:36,049
+Tiger sharks eat almost anything.
+
+168
+00:07:36,169 --> 00:07:39,789
+Scientists have found tires,
+license plates and cans inside their
+
+169
+00:07:39,829 --> 00:07:40,829
+stomachs.
+
+170
+00:07:43,411 --> 00:07:45,831
+The tiger shark moves like a rook.
+
+171
+00:07:46,061 --> 00:07:48,561
+But in a shark attack, it can torpedo:
+
+172
+00:07:48,781 --> 00:07:52,561
+full speed in a straight line,
+and it eats every enemy in the way.
+
+173
+00:07:53,664 --> 00:07:56,164
+The plan? Find an open line,
+
+174
+00:07:56,284 --> 00:07:57,284
+then torpedo.
+
+175
+00:07:57,754 --> 00:08:00,994
+A4. Knight C6. I castle.
+
+176
+00:08:01,134 --> 00:08:04,274
+A5. Shark attack, but no open line yet.
+
+177
+00:08:04,314 --> 00:08:06,414
+B3. Knight H6.
+
+178
+00:08:06,754 --> 00:08:08,834
+A tiger shark slides to D1.
+
+179
+00:08:08,874 --> 00:08:11,314
+B6. The other one to B1.
+
+180
+00:08:11,354 --> 00:08:14,374
+Bishop B7. Shark attack, still no line.
+
+181
+00:08:14,414 --> 00:08:16,514
+F4. F6.
+
+182
+00:08:16,842 --> 00:08:19,962
+E3. The queen hides on B8.
+
+183
+00:08:20,002 --> 00:08:22,602
+B4. A takes B4.
+
+184
+00:08:22,682 --> 00:08:24,642
+And now, look up that line.
+
+185
+00:08:24,962 --> 00:08:28,062
+Shark attack! The tiger shark torpedoes.
+
+186
+00:08:28,102 --> 00:08:31,542
+B4, B6, the bishop, and the queen!
+
+187
+00:08:31,762 --> 00:08:33,282
+Four in one run!
+
+188
+00:08:33,462 --> 00:08:34,842
+But the rook takes it.
+
+189
+00:08:35,492 --> 00:08:38,312
+F5. Knight takes F5.
+
+190
+00:08:38,352 --> 00:08:43,832
+C3. E6. Shark attack, no line yet,
+so my last tiger shark lines up
+
+191
+00:08:43,872 --> 00:08:46,232
+on E1. Knight E5.
+
+192
+00:08:46,272 --> 00:08:48,672
+King H1. Knight C4.
+
+193
+00:08:48,752 --> 00:08:51,052
+D4. Knight takes E3.
+
+194
+00:08:51,092 --> 00:08:52,092
+And look.
+
+195
+00:08:52,192 --> 00:08:55,052
+Shark attack! The knight, E6!
+
+196
+00:08:55,192 --> 00:08:56,872
+But D takes E6.
+
+197
+00:08:56,972 --> 00:08:59,528
+And Stockfish is still
+about ten points ahead.
+
+198
+00:09:00,118 --> 00:09:02,958
+G3. Rook G8. H3.
+
+199
+00:09:02,998 --> 00:09:05,938
+Rook B2. Shark attack, with no sharks.
+
+200
+00:09:05,978 --> 00:09:08,618
+H4. Bishop D6.
+
+201
+00:09:08,658 --> 00:09:11,858
+H5. Knight E3. G4.
+
+202
+00:09:11,898 --> 00:09:13,978
+Rook B1. Checkmate.
+
+203
+00:09:15,928 --> 00:09:18,248
+Stage four. Failed.
+
+204
+00:09:18,618 --> 00:09:21,738
+The tiger sharks ate six pieces,
+including the queen.
+
+205
+00:09:21,818 --> 00:09:23,518
+But both of them got caught.
+
+206
+00:09:23,988 --> 00:09:27,948
+The problem? Every time they eat,
+Stockfish eats them right back.
+
+207
+00:09:28,308 --> 00:09:32,141
+I need pieces that can't be eaten back,
+because they work for me now.
+
+208
+00:09:33,098 --> 00:09:35,658
+Stage five. The boss.
+
+209
+00:09:36,028 --> 00:09:37,088
+The Megalodon!
+
+210
+00:09:37,988 --> 00:09:39,588
+The Megalodon was real.
+
+211
+00:09:39,708 --> 00:09:43,508
+It lived millions of years ago,
+it was up to about eighteen meters long,
+
+212
+00:09:43,548 --> 00:09:46,008
+and its teeth were as big as your hand.
+
+213
+00:09:46,538 --> 00:09:48,658
+And from now on, it gets worse.
+
+214
+00:09:48,858 --> 00:09:51,138
+A shark attack comes every other move.
+
+215
+00:09:53,849 --> 00:09:56,409
+The Megalodon moves like a queen.
+
+216
+00:09:56,449 --> 00:09:58,829
+But in a shark attack, it can bite.
+
+217
+00:09:59,249 --> 00:10:02,249
+Whatever it bites joins
+my side, as a shark.
+
+218
+00:10:02,659 --> 00:10:04,719
+That rook is a tiger shark now.
+
+219
+00:10:04,759 --> 00:10:06,459
+It even gets its own power.
+
+220
+00:10:07,549 --> 00:10:09,509
+The plan? Bite everything,
+
+221
+00:10:09,549 --> 00:10:11,249
+and build my own army.
+
+222
+00:10:11,899 --> 00:10:17,219
+E4. Knight C6. Feeding frenzy,
+but nothing to bite yet.
+
+223
+00:10:17,359 --> 00:10:19,259
+The Megalodon swims to B1.
+
+224
+00:10:19,339 --> 00:10:23,199
+Knight F6. E5. Knight takes E5.
+
+225
+00:10:23,429 --> 00:10:25,769
+Frenzy again. Still nothing close.
+
+226
+00:10:25,889 --> 00:10:28,929
+F4. Knight C6. G4.
+
+227
+00:10:29,029 --> 00:10:30,349
+Knight takes G4.
+
+228
+00:10:30,489 --> 00:10:33,089
+Frenzy. C4. D6.
+
+229
+00:10:33,229 --> 00:10:35,409
+F5. Bishop D7.
+
+230
+00:10:36,023 --> 00:10:39,163
+Frenzy. The Megalodon moves to C2.
+
+231
+00:10:39,203 --> 00:10:41,903
+Queen C8. Then to E4.
+
+232
+00:10:41,983 --> 00:10:43,663
+And the bishop takes F5.
+
+233
+00:10:43,703 --> 00:10:44,943
+Right in front of it.
+
+234
+00:10:45,173 --> 00:10:46,293
+Feeding frenzy!
+
+235
+00:10:46,393 --> 00:10:48,273
+The Megalodon bites the bishop.
+
+236
+00:10:48,373 --> 00:10:49,773
+Now it's my great white!
+
+237
+00:10:49,813 --> 00:10:51,353
+But their queen takes it.
+
+238
+00:10:51,543 --> 00:10:53,763
+So the Megalodon just eats their queen.
+
+239
+00:10:53,803 --> 00:10:55,003
+A normal move!
+
+240
+00:10:55,618 --> 00:10:57,978
+Knight E5. Frenzy!
+
+241
+00:10:58,138 --> 00:10:59,518
+That knight is mine now.
+
+242
+00:10:59,558 --> 00:11:01,058
+And D takes E5.
+
+243
+00:11:01,318 --> 00:11:02,762
+They eat their own knight.
+
+244
+00:11:02,838 --> 00:11:04,918
+H3. G6.
+
+245
+00:11:05,178 --> 00:11:08,398
+Frenzy! The pawn on G6
+becomes a spinner shark.
+
+246
+00:11:08,598 --> 00:11:12,598
+H takes G6. The Megalodon
+swims back to E4.
+
+247
+00:11:12,878 --> 00:11:13,878
+A5.
+
+248
+00:11:14,238 --> 00:11:16,958
+Frenzy! Now the pawn on E5 is mine.
+
+249
+00:11:17,138 --> 00:11:20,558
+E6. F4. Bishop G7.
+
+250
+00:11:20,778 --> 00:11:22,498
+Two squares from my new shark.
+
+251
+00:11:22,848 --> 00:11:24,208
+Feeding frenzy!
+
+252
+00:11:24,568 --> 00:11:27,528
+Stockfish's own pawn leaps
+onto its own bishop!
+
+253
+00:11:27,668 --> 00:11:30,768
+Rook G8. The Megalodon takes C7.
+
+254
+00:11:31,468 --> 00:11:33,428
+Knight D8. Frenzy!
+
+255
+00:11:33,648 --> 00:11:34,808
+That knight is mine.
+
+256
+00:11:34,928 --> 00:11:38,668
+Rook takes it. And now,
+for the first time, we're ahead.
+
+257
+00:11:38,888 --> 00:11:41,328
+C5. Rook takes G7.
+
+258
+00:11:41,428 --> 00:11:42,928
+And look where the king is.
+
+259
+00:11:43,288 --> 00:11:44,428
+Feeding frenzy!
+
+260
+00:11:44,528 --> 00:11:46,828
+The Megalodon bites the rook on D8.
+
+261
+00:11:46,868 --> 00:11:49,228
+Now it's my rook,
+right next to the king.
+
+262
+00:11:49,468 --> 00:11:50,468
+Checkmate!
+
+263
+00:11:52,187 --> 00:11:54,467
+Stage five. We won!
+
+264
+00:11:54,747 --> 00:11:56,687
+We actually beat Stockfish.
+
+265
+00:11:57,037 --> 00:12:01,937
+Stockfish lost its queen, a rook,
+two bishops, two knights and three
+
+266
+00:12:01,977 --> 00:12:05,137
+pawns. Six of them were
+bitten to my side.
+
+267
+00:12:05,277 --> 00:12:07,297
+And the Megalodon was never caught.
+
+268
+00:12:07,677 --> 00:12:10,877
+The trick? Stockfish's
+own pieces beat it.
+
+269
+00:12:11,057 --> 00:12:13,337
+Now imagine all the sharks at once.
+
+270
+00:12:14,487 --> 00:12:15,827
+Everybody is here.
+
+271
+00:12:15,867 --> 00:12:19,587
+Eight spinner sharks,
+two hammerheads, two great whites,
+
+272
+00:12:19,727 --> 00:12:22,127
+two tiger sharks, and the Megalodon.
+
+273
+00:12:22,727 --> 00:12:24,107
+In a feeding frenzy.
+
+274
+00:12:24,267 --> 00:12:25,707
+This is the final battle.
+
+275
+00:12:26,967 --> 00:12:28,707
+But Stockfish came prepared.
+
+276
+00:12:28,787 --> 00:12:31,507
+All eight of its pawns
+are standing on dry land.
+
+277
+00:12:34,257 --> 00:12:36,177
+Here's how dry land works.
+
+278
+00:12:36,317 --> 00:12:39,317
+Every one of Stockfish's
+pawns is standing on sand.
+
+279
+00:12:39,407 --> 00:12:42,527
+If a shark uses its power
+on one, it gets beached.
+
+280
+00:12:42,947 --> 00:12:45,867
+But outside a shark attack,
+my pieces are just pieces,
+
+281
+00:12:45,907 --> 00:12:47,687
+so a normal capture is safe.
+
+282
+00:12:48,931 --> 00:12:51,371
+The plan? Stay off dry land,
+
+283
+00:12:51,411 --> 00:12:53,031
+and eat everything else.
+
+284
+00:12:53,681 --> 00:12:55,301
+Hammerhead to F3.
+
+285
+00:12:55,341 --> 00:12:58,161
+Knight F6. Feeding frenzy already.
+
+286
+00:12:58,201 --> 00:13:00,121
+My other hammerhead goes to A3.
+
+287
+00:13:00,161 --> 00:13:03,061
+C5. Knight G5. D5.
+
+288
+00:13:03,101 --> 00:13:04,381
+And now, look.
+
+289
+00:13:04,701 --> 00:13:05,701
+Feeding frenzy!
+
+290
+00:13:05,781 --> 00:13:07,921
+F7, the queen, B7!
+
+291
+00:13:07,961 --> 00:13:09,861
+But B7 was a sand pawn.
+
+292
+00:13:09,901 --> 00:13:11,361
+My hammerhead is beached.
+
+293
+00:13:11,984 --> 00:13:13,624
+Still worth it.
+
+294
+00:13:13,664 --> 00:13:15,544
+Now we're about five points ahead.
+
+295
+00:13:15,584 --> 00:13:19,024
+E5. D3. C4. Frenzy.
+
+296
+00:13:19,164 --> 00:13:22,384
+F3. Bishop C5. G3.
+
+297
+00:13:22,504 --> 00:13:23,724
+Stockfish castles.
+
+298
+00:13:24,124 --> 00:13:27,184
+Shark attack, and my
+spinner on A2 can't resist.
+
+299
+00:13:27,244 --> 00:13:28,724
+It leaps onto C4.
+
+300
+00:13:28,764 --> 00:13:30,544
+A sand pawn. Beached.
+
+301
+00:13:31,194 --> 00:13:35,654
+Knight C6. My last
+hammerhead swims to B5.
+
+302
+00:13:35,694 --> 00:13:38,154
+Rook B8. And now, look.
+
+303
+00:13:38,574 --> 00:13:39,574
+Feeding frenzy!
+
+304
+00:13:39,774 --> 00:13:42,274
+A7, the knight, and the rook!
+
+305
+00:13:42,434 --> 00:13:44,614
+But A7 was sand too.
+
+306
+00:13:44,654 --> 00:13:45,654
+Beached.
+
+307
+00:13:46,044 --> 00:13:49,524
+King H8. F4. E takes F4.
+
+308
+00:13:49,564 --> 00:13:52,024
+Frenzy, but my great
+white just takes it back.
+
+309
+00:13:52,064 --> 00:13:54,204
+No power, so the sand can't hurt it.
+
+310
+00:13:54,244 --> 00:13:57,864
+Knight G4. B3. Bishop F2, check.
+
+311
+00:13:58,184 --> 00:13:59,264
+Feeding frenzy!
+
+312
+00:13:59,384 --> 00:14:01,604
+The spinner on H2 eats the bishop.
+
+313
+00:14:01,764 --> 00:14:03,024
+Knight takes F2.
+
+314
+00:14:03,084 --> 00:14:06,544
+E3. And the knight grabs my
+tiger shark in the corner.
+
+315
+00:14:07,123 --> 00:14:10,203
+Frenzy. B4. D4.
+
+316
+00:14:10,243 --> 00:14:12,463
+The Megalodon rises to F3.
+
+317
+00:14:12,623 --> 00:14:14,723
+And the knight jumps back to F2.
+
+318
+00:14:14,763 --> 00:14:15,983
+Right next to it.
+
+319
+00:14:16,233 --> 00:14:17,373
+Feeding frenzy!
+
+320
+00:14:17,533 --> 00:14:19,293
+That knight is mine now.
+
+321
+00:14:19,433 --> 00:14:23,273
+Bishop D7. My last
+tiger shark goes to A8.
+
+322
+00:14:23,373 --> 00:14:26,013
+Bishop E8. And look at that row.
+
+323
+00:14:26,363 --> 00:14:27,943
+Feeding frenzy!
+
+324
+00:14:28,183 --> 00:14:29,943
+The tiger shark torpedoes.
+
+325
+00:14:30,023 --> 00:14:34,903
+The bishop, the rook, and it lands
+on F8, staring down the king.
+
+326
+00:14:35,103 --> 00:14:36,103
+Checkmate!
+
+327
+00:14:39,193 --> 00:14:42,353
+We did it. We beat Stockfish eighteen.
+
+328
+00:14:42,393 --> 00:14:44,643
+With sharks from the
+bottom of the ocean.
+
+329
+00:14:44,683 --> 00:14:47,583
+Stockfish lost twelve pieces,
+including the queen.
+
+330
+00:14:47,723 --> 00:14:48,743
+We lost six.
+
+331
+00:14:49,193 --> 00:14:52,293
+And dry land? It beached
+three of my sharks.
+
+332
+00:14:52,433 --> 00:14:53,633
+But it wasn't enough.
+
+333
+00:14:54,683 --> 00:14:57,023
+So, which shark was the best?
+
+334
+00:14:57,143 --> 00:15:00,443
+The spinner sharks,
+the hammerheads, the great whites,
+
+335
+00:15:00,623 --> 00:15:02,963
+the tiger sharks, or the Megalodon?
+
+336
+00:15:03,083 --> 00:15:04,416
+Tell me in the comments.
+
+337
+00:15:04,653 --> 00:15:07,213
+And subscribe, so you
+don't miss the next one.
+
+338
+00:15:07,253 --> 00:15:09,393
+Wait. What's that fin in the water?
