@@ -13,3 +13,4 @@ video*/game/best*.json
 video*/qa/final_check.log
 tools/blender/
 video*/qa/agent_grabs*/
+video*/deliver/ref/
