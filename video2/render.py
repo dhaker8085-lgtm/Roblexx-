@@ -1117,13 +1117,13 @@ def threat_file(c, t):
     """the advanced hook beat: a classified file that rates every monster from LOW to EXTREME"""
     head, levels, stamp_word = INTRO.get('file', ('THREAT FILE', ('LOW', 'MEDIUM', 'HIGH', 'SEVERE', 'EXTREME'), 'CLASSIFIED'))
     tx = file_row_t(4)
-    panel(c, 230, 250, 1460, 790, border=mix(TH.PANEL, WHITE, .25), r=26, fill=0xF00A1118)
-    for yy in range(270, 1030, 6): c.drawLine(240, yy, 1680, yy, paint(alpha(WHITE, .025), 1))      # scan lines
+    panel(c, 230, 225, 1460, 790, border=mix(TH.PANEL, WHITE, .25), r=26, fill=0xF00A1118)
+    for yy in range(245, 1005, 6): c.drawLine(240, yy, 1680, yy, paint(alpha(WHITE, .025), 1))      # scan lines
     for j in range(5):
         tj = file_row_t(j)
         if t < tj: continue
         f = eout((t - tj) / .3)
-        y = 290 + 150 * j
+        y = 265 + 150 * j
         col = THREAT_COLS[j]
         c.save()
         c.translate(lerp(-120, 0, f), 0)
@@ -1144,7 +1144,7 @@ def threat_file(c, t):
         c.restore()
     if t > tx:                                                       # the last one is off the scale
         g = .5 + .5 * math.sin(t * 9)
-        c.drawRRect(rrect(256, 286 + 600, 1408, 140, 18), paint(alpha(THREAT_COLS[4], .5 + .4 * g), 6))
+        c.drawRRect(rrect(256, 261 + 600, 1408, 140, 18), paint(alpha(THREAT_COLS[4], .5 + .4 * g), 6))
         if t - tx < .25: c.drawRect(skia.Rect.MakeWH(W, H), paint(alpha(THREAT_COLS[4], .35 * (1 - (t - tx) / .25))))
     stamp(c, stamp_word, 1650, 165, 70, THREAT_COLS[4], t - file_stamp_t(), rot=-9)
 
@@ -1548,6 +1548,7 @@ def scene_card(c, t, stage):
         if n > 0: label(c, '> ' + s_[:n], 120, 176 + i * 46, 36, 0xFF62F0A0, 'mono')
     up = 60 * eio((t - K(sid, 'fact')) / .3)
     pop_text(c, f'STAGE {stage}', 120, 430 - up, 122, GOLD, t - ts, 9, align='l', rot=-2, glow=False)
+    if nm.startswith('THE '): nm = nm[4:]
     pop_text(c, 'THE', 130, 566 - up, 76, WHITE, a + .12, 9, align='l', rot=-2, glow=False)
     pop_text(c, nm, 120, 728 - up, min(210, 210 * 830 / text_w(nm, 210)), acc, a, 9, align='l', rot=-2, drips=9)
     fact_box(c, t, stage, K(sid, 'fact'))

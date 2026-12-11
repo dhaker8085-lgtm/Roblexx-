@@ -67,7 +67,7 @@ PARTICLES = 'bubbles'
 
 # the sky of the intro, stage cards and outro (2D, drawn by render.night_sky)
 SKY = dict(
-    stars=70,
+    stars=0,
     orb='none', orb_col=0xFFFFF3D0, orb_glow=0xFFFFE9A8, orb_rim=0xFFFFF7DC,
     land='none', land_col=0xFF0C0E10, land_rim=0xFF5A5A70,
     dark=0xFF03182A,
@@ -81,7 +81,7 @@ INTRO = dict(
     hook0='A FISHING NET',
     hook='FROM THE OCEAN FLOOR',
     normal='A CHESSBOARD?!',
-    eyes='A FIN CAME UP',
+    eyes='THEN... EYES',
     big='A BIG ONE',
     transform='I KEPT THEM ALL',
     army='SHARKS!',

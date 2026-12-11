@@ -1,0 +1,16967 @@
+{
+"total": 923.44,
+"rows": [
+{
+"id": "i1",
+"scene": "intro",
+"t": 0.3,
+"end": 5.68
+},
+{
+"id": "i2",
+"scene": "intro",
+"t": 6.03,
+"end": 11.439
+},
+{
+"id": "i3",
+"scene": "intro",
+"t": 11.889,
+"end": 16.099
+},
+{
+"id": "i4",
+"scene": "intro",
+"t": 16.499,
+"end": 20.409
+},
+{
+"id": "i5",
+"scene": "intro",
+"t": 20.809,
+"end": 23.429
+},
+{
+"id": "i6",
+"scene": "intro",
+"t": 23.829,
+"end": 26.559
+},
+{
+"id": "i7",
+"scene": "intro",
+"t": 26.959,
+"end": 29.869
+},
+{
+"id": "i8",
+"scene": "intro",
+"t": 30.269,
+"end": 33.841
+},
+{
+"id": "i9",
+"scene": "intro",
+"t": 34.341,
+"end": 39.821
+},
+{
+"id": "i9b",
+"scene": "intro",
+"t": 40.271,
+"end": 51.061
+},
+{
+"id": "i10",
+"scene": "intro",
+"t": 51.561,
+"end": 58.361
+},
+{
+"id": "i11",
+"scene": "intro",
+"t": 58.811,
+"end": 63.912
+},
+{
+"id": "r1",
+"scene": "rules",
+"t": 64.512,
+"end": 68.112
+},
+{
+"id": "r2",
+"scene": "rules",
+"t": 68.232,
+"end": 69.662
+},
+{
+"id": "r3",
+"scene": "rules",
+"t": 69.782,
+"end": 71.682
+},
+{
+"id": "r4",
+"scene": "rules",
+"t": 72.032,
+"end": 79.962
+},
+{
+"id": "r5",
+"scene": "rules",
+"t": 80.312,
+"end": 85.832
+},
+{
+"id": "r6",
+"scene": "rules",
+"t": 86.132,
+"end": 90.662
+},
+{
+"id": "r7",
+"scene": "rules",
+"t": 90.862,
+"end": 94.012
+},
+{
+"id": "c1a",
+"scene": "card1",
+"t": 95.012,
+"end": 96.502
+},
+{
+"id": "c1b",
+"scene": "card1",
+"t": 96.752,
+"end": 98.142
+},
+{
+"id": "c1c",
+"scene": "card1",
+"t": 99.042,
+"end": 106.608
+},
+{
+"id": "p1a",
+"scene": "pow1",
+"t": 109.308,
+"end": 112.688
+},
+{
+"id": "p1b",
+"scene": "pow1",
+"t": 112.838,
+"end": 115.198
+},
+{
+"id": "p1c",
+"scene": "pow1",
+"t": 115.398,
+"end": 119.758
+},
+{
+"id": "g1a",
+"scene": "game1",
+"t": 120.858,
+"end": 123.458
+},
+{
+"id": "g1b",
+"scene": "game1",
+"t": 123.658,
+"end": 124.488
+},
+{
+"id": "g1c",
+"scene": "game1",
+"t": 125.088,
+"end": 131.308
+},
+{
+"id": "g1d",
+"scene": "game1",
+"t": 131.608,
+"end": 139.671
+},
+{
+"id": "g1e",
+"scene": "game1",
+"t": 140.271,
+"end": 147.511
+},
+{
+"id": "g1f",
+"scene": "game1",
+"t": 147.811,
+"end": 150.661
+},
+{
+"id": "g1g",
+"scene": "game1",
+"t": 151.261,
+"end": 158.041
+},
+{
+"id": "g1h",
+"scene": "game1",
+"t": 158.341,
+"end": 163.631
+},
+{
+"id": "g1i",
+"scene": "game1",
+"t": 164.231,
+"end": 171.901
+},
+{
+"id": "g1j",
+"scene": "game1",
+"t": 172.201,
+"end": 180.6
+},
+{
+"id": "e1a",
+"scene": "rep1",
+"t": 182.5,
+"end": 184.59
+},
+{
+"id": "e1b",
+"scene": "rep1",
+"t": 184.84,
+"end": 189.53
+},
+{
+"id": "e1c",
+"scene": "rep1",
+"t": 189.88,
+"end": 193.29
+},
+{
+"id": "e1d",
+"scene": "rep1",
+"t": 193.59,
+"end": 195.32
+},
+{
+"id": "c2a",
+"scene": "card2",
+"t": 196.32,
+"end": 198.78
+},
+{
+"id": "c2b",
+"scene": "card2",
+"t": 199.03,
+"end": 200.15
+},
+{
+"id": "c2c",
+"scene": "card2",
+"t": 201.05,
+"end": 208.289
+},
+{
+"id": "p2a",
+"scene": "pow2",
+"t": 210.989,
+"end": 213.149
+},
+{
+"id": "p2b",
+"scene": "pow2",
+"t": 213.299,
+"end": 215.739
+},
+{
+"id": "p2c",
+"scene": "pow2",
+"t": 215.939,
+"end": 221.699
+},
+{
+"id": "g2a",
+"scene": "game2",
+"t": 222.799,
+"end": 225.119
+},
+{
+"id": "g2b",
+"scene": "game2",
+"t": 225.319,
+"end": 226.549
+},
+{
+"id": "g2c",
+"scene": "game2",
+"t": 227.149,
+"end": 234.369
+},
+{
+"id": "g2d",
+"scene": "game2",
+"t": 234.669,
+"end": 240.259
+},
+{
+"id": "g2e",
+"scene": "game2",
+"t": 240.859,
+"end": 248.939
+},
+{
+"id": "g2f",
+"scene": "game2",
+"t": 249.239,
+"end": 254.754
+},
+{
+"id": "g2g",
+"scene": "game2",
+"t": 255.354,
+"end": 267.554
+},
+{
+"id": "g2h",
+"scene": "game2",
+"t": 267.854,
+"end": 281.594
+},
+{
+"id": "e2a",
+"scene": "rep2",
+"t": 283.494,
+"end": 285.564
+},
+{
+"id": "e2b",
+"scene": "rep2",
+"t": 285.814,
+"end": 293.194
+},
+{
+"id": "e2c",
+"scene": "rep2",
+"t": 293.544,
+"end": 296.904
+},
+{
+"id": "e2d",
+"scene": "rep2",
+"t": 297.204,
+"end": 300.374
+},
+{
+"id": "c3a",
+"scene": "card3",
+"t": 301.374,
+"end": 303.934
+},
+{
+"id": "c3b",
+"scene": "card3",
+"t": 304.184,
+"end": 305.244
+},
+{
+"id": "c3c",
+"scene": "card3",
+"t": 306.144,
+"end": 313.934
+},
+{
+"id": "p3a",
+"scene": "pow3",
+"t": 316.634,
+"end": 319.574
+},
+{
+"id": "p3b",
+"scene": "pow3",
+"t": 319.724,
+"end": 322.714
+},
+{
+"id": "p3c",
+"scene": "pow3",
+"t": 323.014,
+"end": 328.334
+},
+{
+"id": "p3d",
+"scene": "pow3",
+"t": 328.634,
+"end": 332.958
+},
+{
+"id": "g3a",
+"scene": "game3",
+"t": 334.058,
+"end": 336.238
+},
+{
+"id": "g3b",
+"scene": "game3",
+"t": 336.438,
+"end": 337.956
+},
+{
+"id": "g3c",
+"scene": "game3",
+"t": 338.556,
+"end": 347.316
+},
+{
+"id": "g3d",
+"scene": "game3",
+"t": 347.616,
+"end": 356.312
+},
+{
+"id": "g3e",
+"scene": "game3",
+"t": 356.912,
+"end": 369.652
+},
+{
+"id": "g3f",
+"scene": "game3",
+"t": 369.952,
+"end": 382.408
+},
+{
+"id": "g3g",
+"scene": "game3",
+"t": 383.008,
+"end": 393.388
+},
+{
+"id": "g3h",
+"scene": "game3",
+"t": 393.688,
+"end": 398.208
+},
+{
+"id": "g3i",
+"scene": "game3",
+"t": 398.708,
+"end": 414.575
+},
+{
+"id": "e3a",
+"scene": "rep3",
+"t": 416.475,
+"end": 418.685
+},
+{
+"id": "e3b",
+"scene": "rep3",
+"t": 418.935,
+"end": 424.215
+},
+{
+"id": "e3c",
+"scene": "rep3",
+"t": 424.565,
+"end": 430.385
+},
+{
+"id": "e3d",
+"scene": "rep3",
+"t": 430.685,
+"end": 432.999
+},
+{
+"id": "s1",
+"scene": "cta",
+"t": 434.099,
+"end": 442.239
+},
+{
+"id": "s2",
+"scene": "cta",
+"t": 442.539,
+"end": 447.499
+},
+{
+"id": "c4a",
+"scene": "card4",
+"t": 448.499,
+"end": 451.499
+},
+{
+"id": "c4b",
+"scene": "card4",
+"t": 451.749,
+"end": 453.029
+},
+{
+"id": "c4c",
+"scene": "card4",
+"t": 453.929,
+"end": 460.711
+},
+{
+"id": "p4a",
+"scene": "pow4",
+"t": 463.411,
+"end": 465.831
+},
+{
+"id": "p4b",
+"scene": "pow4",
+"t": 465.981,
+"end": 468.511
+},
+{
+"id": "p4c",
+"scene": "pow4",
+"t": 468.711,
+"end": 472.564
+},
+{
+"id": "g4a",
+"scene": "game4",
+"t": 473.664,
+"end": 475.964
+},
+{
+"id": "g4b",
+"scene": "game4",
+"t": 476.164,
+"end": 477.154
+},
+{
+"id": "g4c",
+"scene": "game4",
+"t": 477.754,
+"end": 486.334
+},
+{
+"id": "g4d",
+"scene": "game4",
+"t": 486.634,
+"end": 496.242
+},
+{
+"id": "g4e",
+"scene": "game4",
+"t": 496.842,
+"end": 504.542
+},
+{
+"id": "g4f",
+"scene": "game4",
+"t": 504.842,
+"end": 514.892
+},
+{
+"id": "g4g",
+"scene": "game4",
+"t": 515.492,
+"end": 531.772
+},
+{
+"id": "g4h",
+"scene": "game4",
+"t": 532.072,
+"end": 539.518
+},
+{
+"id": "g4i",
+"scene": "game4",
+"t": 540.118,
+"end": 548.378
+},
+{
+"id": "g4j",
+"scene": "game4",
+"t": 548.678,
+"end": 554.028
+},
+{
+"id": "e4a",
+"scene": "rep4",
+"t": 555.928,
+"end": 558.248
+},
+{
+"id": "e4b",
+"scene": "rep4",
+"t": 558.498,
+"end": 563.518
+},
+{
+"id": "e4c",
+"scene": "rep4",
+"t": 563.868,
+"end": 567.918
+},
+{
+"id": "e4d",
+"scene": "rep4",
+"t": 568.218,
+"end": 572.098
+},
+{
+"id": "c5a",
+"scene": "card5",
+"t": 573.098,
+"end": 575.608
+},
+{
+"id": "c5b",
+"scene": "card5",
+"t": 575.908,
+"end": 576.998
+},
+{
+"id": "c5c",
+"scene": "card5",
+"t": 577.898,
+"end": 585.918
+},
+{
+"id": "c5d",
+"scene": "card5",
+"t": 586.418,
+"end": 591.149
+},
+{
+"id": "p5a",
+"scene": "pow5",
+"t": 593.849,
+"end": 598.829
+},
+{
+"id": "p5b",
+"scene": "pow5",
+"t": 599.129,
+"end": 602.139
+},
+{
+"id": "p5c",
+"scene": "pow5",
+"t": 602.539,
+"end": 606.449
+},
+{
+"id": "g5a",
+"scene": "game5",
+"t": 607.549,
+"end": 609.369
+},
+{
+"id": "g5b",
+"scene": "game5",
+"t": 609.569,
+"end": 611.299
+},
+{
+"id": "g5c",
+"scene": "game5",
+"t": 611.899,
+"end": 623.009
+},
+{
+"id": "g5d",
+"scene": "game5",
+"t": 623.309,
+"end": 635.423
+},
+{
+"id": "g5e",
+"scene": "game5",
+"t": 636.023,
+"end": 644.753
+},
+{
+"id": "g5f",
+"scene": "game5",
+"t": 645.053,
+"end": 651.123
+},
+{
+"id": "g5g",
+"scene": "game5",
+"t": 651.423,
+"end": 655.018
+},
+{
+"id": "g5h",
+"scene": "game5",
+"t": 655.618,
+"end": 664.758
+},
+{
+"id": "g5i",
+"scene": "game5",
+"t": 665.058,
+"end": 673.818
+},
+{
+"id": "g5j",
+"scene": "game5",
+"t": 674.118,
+"end": 682.548
+},
+{
+"id": "g5k",
+"scene": "game5",
+"t": 682.848,
+"end": 690.748
+},
+{
+"id": "g5l",
+"scene": "game5",
+"t": 691.348,
+"end": 702.868
+},
+{
+"id": "g5m",
+"scene": "game5",
+"t": 703.168,
+"end": 710.287
+},
+{
+"id": "e5a",
+"scene": "rep5",
+"t": 712.187,
+"end": 716.667
+},
+{
+"id": "e5b",
+"scene": "rep5",
+"t": 716.917,
+"end": 727.207
+},
+{
+"id": "e5c",
+"scene": "rep5",
+"t": 727.557,
+"end": 730.637
+},
+{
+"id": "e5d",
+"scene": "rep5",
+"t": 730.937,
+"end": 733.387
+},
+{
+"id": "c6a",
+"scene": "card6",
+"t": 734.487,
+"end": 742.077
+},
+{
+"id": "c6b",
+"scene": "card6",
+"t": 742.677,
+"end": 745.677
+},
+{
+"id": "c6c",
+"scene": "card6",
+"t": 746.877,
+"end": 751.557
+},
+{
+"id": "p6a",
+"scene": "pow6",
+"t": 754.257,
+"end": 759.137
+},
+{
+"id": "p6b",
+"scene": "pow6",
+"t": 759.287,
+"end": 762.327
+},
+{
+"id": "p6c",
+"scene": "pow6",
+"t": 762.827,
+"end": 767.631
+},
+{
+"id": "g6a",
+"scene": "game6",
+"t": 768.931,
+"end": 771.231
+},
+{
+"id": "g6b",
+"scene": "game6",
+"t": 771.431,
+"end": 773.081
+},
+{
+"id": "g6c",
+"scene": "game6",
+"t": 773.681,
+"end": 784.281
+},
+{
+"id": "g6d",
+"scene": "game6",
+"t": 784.581,
+"end": 791.384
+},
+{
+"id": "g6e",
+"scene": "game6",
+"t": 791.984,
+"end": 803.704
+},
+{
+"id": "g6f",
+"scene": "game6",
+"t": 804.004,
+"end": 810.594
+},
+{
+"id": "g6g",
+"scene": "game6",
+"t": 811.194,
+"end": 818.154
+},
+{
+"id": "g6h",
+"scene": "game6",
+"t": 818.454,
+"end": 825.444
+},
+{
+"id": "g6i",
+"scene": "game6",
+"t": 826.044,
+"end": 837.764
+},
+{
+"id": "g6j",
+"scene": "game6",
+"t": 838.064,
+"end": 846.523
+},
+{
+"id": "g6k",
+"scene": "game6",
+"t": 847.123,
+"end": 855.813
+},
+{
+"id": "g6l",
+"scene": "game6",
+"t": 856.113,
+"end": 866.063
+},
+{
+"id": "g6m",
+"scene": "game6",
+"t": 866.363,
+"end": 875.893
+},
+{
+"id": "e6a",
+"scene": "rep6",
+"t": 879.193,
+"end": 884.313
+},
+{
+"id": "e6b",
+"scene": "rep6",
+"t": 884.563,
+"end": 888.743
+},
+{
+"id": "e6c",
+"scene": "rep6",
+"t": 889.093,
+"end": 893.683
+},
+{
+"id": "o1",
+"scene": "outro",
+"t": 894.683,
+"end": 904.233
+},
+{
+"id": "o2",
+"scene": "outro",
+"t": 904.533,
+"end": 909.443
+}
+],
+"marks": [
+{
+"t": 3.38,
+"m": "k:hook0",
+"line": "i1",
+"scene": "intro"
+},
+{
+"t": 4.46,
+"m": "k:hook",
+"line": "i1",
+"scene": "intro"
+},
+{
+"t": 6.15,
+"m": "k:normal",
+"line": "i2",
+"scene": "intro"
+},
+{
+"t": 7.65,
+"m": "k:eyes",
+"line": "i2",
+"scene": "intro"
+},
+{
+"t": 9.67,
+"m": "k:big",
+"line": "i2",
+"scene": "intro"
+},
+{
+"t": 11.889,
+"m": "k:transform",
+"line": "i3",
+"scene": "intro"
+},
+{
+"t": 13.929,
+"m": "k:change",
+"line": "i3",
+"scene": "intro"
+},
+{
+"t": 16.499,
+"m": "k:pawns",
+"line": "i4",
+"scene": "intro"
+},
+{
+"t": 17.759,
+"m": "k:lunge",
+"line": "i4",
+"scene": "intro"
+},
+{
+"t": 20.929,
+"m": "k:knight",
+"line": "i5",
+"scene": "intro"
+},
+{
+"t": 21.429,
+"m": "k:hunt",
+"line": "i5",
+"scene": "intro"
+},
+{
+"t": 23.889,
+"m": "k:bishop",
+"line": "i6",
+"scene": "intro"
+},
+{
+"t": 24.589,
+"m": "k:howl2",
+"line": "i6",
+"scene": "intro"
+},
+{
+"t": 25.229,
+"m": "k:freeze",
+"line": "i6",
+"scene": "intro"
+},
+{
+"t": 27.069,
+"m": "k:rook",
+"line": "i7",
+"scene": "intro"
+},
+{
+"t": 27.769,
+"m": "k:rampage",
+"line": "i7",
+"scene": "intro"
+},
+{
+"t": 30.329,
+"m": "k:queen",
+"line": "i8",
+"scene": "intro"
+},
+{
+"t": 31.669,
+"m": "k:bite",
+"line": "i8",
+"scene": "intro"
+},
+{
+"t": 32.289,
+"m": "k:turn",
+"line": "i8",
+"scene": "intro"
+},
+{
+"t": 34.341,
+"m": "k:sf",
+"line": "i9",
+"scene": "intro"
+},
+{
+"t": 36.481,
+"m": "k:err",
+"line": "i9",
+"scene": "intro"
+},
+{
+"t": 40.351,
+"m": "k:file",
+"line": "i9b",
+"scene": "intro"
+},
+{
+"t": 42.651,
+"m": "k:f1",
+"line": "i9b",
+"scene": "intro"
+},
+{
+"t": 43.991,
+"m": "k:f2",
+"line": "i9b",
+"scene": "intro"
+},
+{
+"t": 45.391,
+"m": "k:f3",
+"line": "i9b",
+"scene": "intro"
+},
+{
+"t": 46.891,
+"m": "k:f4",
+"line": "i9b",
+"scene": "intro"
+},
+{
+"t": 49.211,
+"m": "k:f5",
+"line": "i9b",
+"scene": "intro"
+},
+{
+"t": 50.251,
+"m": "k:classified",
+"line": "i9b",
+"scene": "intro"
+},
+{
+"t": 51.681,
+"m": "k:so",
+"line": "i10",
+"scene": "intro"
+},
+{
+"t": 54.081,
+"m": "k:beat",
+"line": "i10",
+"scene": "intro"
+},
+{
+"t": 58.911,
+"m": "k:but",
+"line": "i11",
+"scene": "intro"
+},
+{
+"t": 63.231,
+"m": "k:silver",
+"line": "i11",
+"scene": "intro"
+},
+{
+"t": 66.272,
+"m": "k:sf",
+"line": "r1",
+"scene": "rules"
+},
+{
+"t": 68.672,
+"m": "k:monster",
+"line": "r2",
+"scene": "rules"
+},
+{
+"t": 70.682,
+"m": "k:normal",
+"line": "r3",
+"scene": "rules"
+},
+{
+"t": 72.152,
+"m": "k:meter",
+"line": "r4",
+"scene": "rules"
+},
+{
+"t": 75.072,
+"m": "k:third",
+"line": "r4",
+"scene": "rules"
+},
+{
+"t": 77.512,
+"m": "k:wait",
+"line": "r4",
+"scene": "rules"
+},
+{
+"t": 81.532,
+"m": "k:five",
+"line": "r5",
+"scene": "rules"
+},
+{
+"t": 82.852,
+"m": "k:first",
+"line": "r5",
+"scene": "rules"
+},
+{
+"t": 84.352,
+"m": "k:last",
+"line": "r5",
+"scene": "rules"
+},
+{
+"t": 86.222,
+"m": "k:each",
+"line": "r6",
+"scene": "rules"
+},
+{
+"t": 87.302,
+"m": "k:king",
+"line": "r6",
+"scene": "rules"
+},
+{
+"t": 88.122,
+"m": "k:pawns",
+"line": "r6",
+"scene": "rules"
+},
+{
+"t": 89.602,
+"m": "k:newest",
+"line": "r6",
+"scene": "rules"
+},
+{
+"t": 91.262,
+"m": "k:final",
+"line": "r7",
+"scene": "rules"
+},
+{
+"t": 92.282,
+"m": "k:all",
+"line": "r7",
+"scene": "rules"
+},
+{
+"t": 95.012,
+"m": "k:stage",
+"line": "c1a",
+"scene": "card1"
+},
+{
+"t": 96.872,
+"m": "k:name",
+"line": "c1b",
+"scene": "card1"
+},
+{
+"t": 99.152,
+"m": "k:fact",
+"line": "c1c",
+"scene": "card1"
+},
+{
+"t": 109.378,
+"m": "k:a",
+"line": "p1a",
+"scene": "pow1"
+},
+{
+"t": 109.378,
+"m": "z:e4,1.62,.7",
+"line": "p1a",
+"scene": "pow1"
+},
+{
+"t": 110.918,
+"m": "t:MOVES LIKE A PAWN|WHITE|92",
+"line": "p1a",
+"scene": "pow1"
+},
+{
+"t": 113.328,
+"m": "k:a0",
+"line": "p1b",
+"scene": "pow1"
+},
+{
+"t": 114.548,
+"m": "k:a1",
+"line": "p1b",
+"scene": "pow1"
+},
+{
+"t": 114.548,
+"m": "t:LEAP!|A1|170|bot|1.3",
+"line": "p1b",
+"scene": "pow1"
+},
+{
+"t": 115.508,
+"m": "t:1 OR 2 SQUARES, ANY DIRECTION|WHITE|80|top|2.2",
+"line": "p1c",
+"scene": "pow1"
+},
+{
+"t": 117.988,
+"m": "k:a2",
+"line": "p1c",
+"scene": "pow1"
+},
+{
+"t": 120.858,
+"m": "plan",
+"line": "g1a",
+"scene": "game1"
+},
+{
+"t": 122.278,
+"m": "pl:WAIT FOR BLOOD IN THE WATER|GLOW",
+"line": "g1a",
+"scene": "game1"
+},
+{
+"t": 123.778,
+"m": "pl:THEN LEAP|A1",
+"line": "g1b",
+"scene": "game1"
+},
+{
+"t": 124.488,
+"m": "planend",
+"line": "g1b",
+"scene": "game1"
+},
+{
+"t": 125.088,
+"m": "z:full",
+"line": "g1c",
+"scene": "game1"
+},
+{
+"t": 125.088,
+"m": "s0",
+"line": "g1c",
+"scene": "game1"
+},
+{
+"t": 126.448,
+"m": "s1",
+"line": "g1c",
+"scene": "game1"
+},
+{
+"t": 127.608,
+"m": "s2",
+"line": "g1c",
+"scene": "game1"
+},
+{
+"t": 128.648,
+"m": "s3!",
+"line": "g1c",
+"scene": "game1"
+},
+{
+"t": 128.648,
+"m": "sf:just pawns? easy.",
+"line": "g1c",
+"scene": "game1"
+},
+{
+"t": 130.328,
+"m": "hi:b4 d6|A1|1.4",
+"line": "g1c",
+"scene": "game1"
+},
+{
+"t": 131.728,
+"m": "z:d6,1.5",
+"line": "g1d",
+"scene": "game1"
+},
+{
+"t": 131.728,
+"m": "s4!",
+"line": "g1d",
+"scene": "game1"
+},
+{
+"t": 131.728,
+"m": "pt",
+"line": "g1d",
+"scene": "game1"
+},
+{
+"t": 134.088,
+"m": "lunge",
+"line": "g1d",
+"scene": "game1"
+},
+{
+"t": 137.148,
+"m": "s5!",
+"line": "g1d",
+"scene": "game1"
+},
+{
+"t": 137.148,
+"m": "sf:!what was that?",
+"line": "g1d",
+"scene": "game1"
+},
+{
+"t": 140.271,
+"m": "z:full",
+"line": "g1e",
+"scene": "game1"
+},
+{
+"t": 140.271,
+"m": "s6",
+"line": "g1e",
+"scene": "game1"
+},
+{
+"t": 141.511,
+"m": "s7!",
+"line": "g1e",
+"scene": "game1"
+},
+{
+"t": 141.511,
+"m": "sf:attack!",
+"line": "g1e",
+"scene": "game1"
+},
+{
+"t": 143.211,
+"m": "s8",
+"line": "g1e",
+"scene": "game1"
+},
+{
+"t": 144.771,
+"m": "s9",
+"line": "g1e",
+"scene": "game1"
+},
+{
+"t": 147.931,
+"m": "z:c5,1.5",
+"line": "g1f",
+"scene": "game1"
+},
+{
+"t": 147.931,
+"m": "s10!",
+"line": "g1f",
+"scene": "game1"
+},
+{
+"t": 147.931,
+"m": "pt",
+"line": "g1f",
+"scene": "game1"
+},
+{
+"t": 149.051,
+"m": "lunge",
+"line": "g1f",
+"scene": "game1"
+},
+{
+"t": 149.051,
+"m": "t:THE QUEEN!!|GOLD|170|top|1.8",
+"line": "g1f",
+"scene": "game1"
+},
+{
+"t": 149.051,
+"m": "sf:!MY QUEEN?!",
+"line": "g1f",
+"scene": "game1"
+},
+{
+"t": 151.261,
+"m": "z:full",
+"line": "g1g",
+"scene": "game1"
+},
+{
+"t": 151.261,
+"m": "s11",
+"line": "g1g",
+"scene": "game1"
+},
+{
+"t": 153.001,
+"m": "s12",
+"line": "g1g",
+"scene": "game1"
+},
+{
+"t": 154.221,
+"m": "s13",
+"line": "g1g",
+"scene": "game1"
+},
+{
+"t": 155.661,
+"m": "s14",
+"line": "g1g",
+"scene": "game1"
+},
+{
+"t": 156.801,
+"m": "s15",
+"line": "g1g",
+"scene": "game1"
+},
+{
+"t": 158.461,
+"m": "z:b6,1.5",
+"line": "g1h",
+"scene": "game1"
+},
+{
+"t": 158.461,
+"m": "s16!",
+"line": "g1h",
+"scene": "game1"
+},
+{
+"t": 158.461,
+"m": "pt",
+"line": "g1h",
+"scene": "game1"
+},
+{
+"t": 160.461,
+"m": "lunge",
+"line": "g1h",
+"scene": "game1"
+},
+{
+"t": 160.461,
+"m": "t:KNIGHT GONE|GOLD|130|top|1.5",
+"line": "g1h",
+"scene": "game1"
+},
+{
+"t": 161.801,
+"m": "s17",
+"line": "g1h",
+"scene": "game1"
+},
+{
+"t": 164.301,
+"m": "z:full",
+"line": "g1i",
+"scene": "game1"
+},
+{
+"t": 164.301,
+"m": "s18",
+"line": "g1i",
+"scene": "game1"
+},
+{
+"t": 164.821,
+"m": "s19",
+"line": "g1i",
+"scene": "game1"
+},
+{
+"t": 165.341,
+"m": "s20",
+"line": "g1i",
+"scene": "game1"
+},
+{
+"t": 166.981,
+"m": "s21!",
+"line": "g1i",
+"scene": "game1"
+},
+{
+"t": 166.981,
+"m": "sf:free pawn.",
+"line": "g1i",
+"scene": "game1"
+},
+{
+"t": 168.381,
+"m": "score",
+"line": "g1i",
+"scene": "game1"
+},
+{
+"t": 170.521,
+"m": "t:12 POINTS AHEAD|RED|110|top|1.6",
+"line": "g1i",
+"scene": "game1"
+},
+{
+"t": 172.321,
+"m": "z:g4,1.5",
+"line": "g1j",
+"scene": "game1"
+},
+{
+"t": 172.321,
+"m": "s22!",
+"line": "g1j",
+"scene": "game1"
+},
+{
+"t": 172.321,
+"m": "pt",
+"line": "g1j",
+"scene": "game1"
+},
+{
+"t": 174.701,
+"m": "lunge",
+"line": "g1j",
+"scene": "game1"
+},
+{
+"t": 176.021,
+"m": "danger",
+"line": "g1j",
+"scene": "game1"
+},
+{
+"t": 177.161,
+"m": "s23!",
+"line": "g1j",
+"scene": "game1"
+},
+{
+"t": 177.161,
+"m": "sf:checkmate soon.",
+"line": "g1j",
+"scene": "game1"
+},
+{
+"t": 178.221,
+"m": "s24",
+"line": "g1j",
+"scene": "game1"
+},
+{
+"t": 178.981,
+"m": "s25!",
+"line": "g1j",
+"scene": "game1"
+},
+{
+"t": 178.981,
+"m": "sf:good game.",
+"line": "g1j",
+"scene": "game1"
+},
+{
+"t": 179.981,
+"m": "t:CHECKMATE|RED|170|top|2",
+"line": "g1j",
+"scene": "game1"
+},
+{
+"t": 183.9,
+"m": "stamp:FAILED",
+"line": "e1a",
+"scene": "rep1"
+},
+{
+"t": 185.88,
+"m": "got",
+"line": "e1b",
+"scene": "rep1"
+},
+{
+"t": 188.48,
+"m": "lost",
+"line": "e1b",
+"scene": "rep1"
+},
+{
+"t": 191.99,
+"m": "note:ONE BITE PER LEAP|GOLD",
+"line": "e1c",
+"scene": "rep1"
+},
+{
+"t": 194.39,
+"m": "note:NEXT: MORE BITES|A2",
+"line": "e1d",
+"scene": "rep1"
+},
+{
+"t": 196.32,
+"m": "k:stage",
+"line": "c2a",
+"scene": "card2"
+},
+{
+"t": 199.15,
+"m": "k:name",
+"line": "c2b",
+"scene": "card2"
+},
+{
+"t": 201.17,
+"m": "k:fact",
+"line": "c2c",
+"scene": "card2"
+},
+{
+"t": 210.989,
+"m": "k:a",
+"line": "p2a",
+"scene": "pow2"
+},
+{
+"t": 210.989,
+"m": "z:e5,1.25,.7",
+"line": "p2a",
+"scene": "pow2"
+},
+{
+"t": 211.829,
+"m": "t:MOVES LIKE A KNIGHT|WHITE|92|top",
+"line": "p2a",
+"scene": "pow2"
+},
+{
+"t": 213.729,
+"m": "k:a0",
+"line": "p2b",
+"scene": "pow2"
+},
+{
+"t": 214.789,
+"m": "t:CHAIN STRIKE!|A2|160|top|1.3",
+"line": "p2b",
+"scene": "pow2"
+},
+{
+"t": 216.009,
+"m": "k:a1",
+"line": "p2c",
+"scene": "pow2"
+},
+{
+"t": 216.709,
+"m": "k:a2",
+"line": "p2c",
+"scene": "pow2"
+},
+{
+"t": 217.389,
+"m": "k:a3",
+"line": "p2c",
+"scene": "pow2"
+},
+{
+"t": 218.149,
+"m": "t:UP TO 3 BITES IN 1 TURN|GOLD|96|bot|2",
+"line": "p2c",
+"scene": "pow2"
+},
+{
+"t": 222.799,
+"m": "plan",
+"line": "g2a",
+"scene": "game2"
+},
+{
+"t": 224.159,
+"m": "pl:SWIM IN CLOSE|GLOW",
+"line": "g2a",
+"scene": "game2"
+},
+{
+"t": 225.439,
+"m": "pl:CHAIN STRIKE|A2",
+"line": "g2b",
+"scene": "game2"
+},
+{
+"t": 226.549,
+"m": "planend",
+"line": "g2b",
+"scene": "game2"
+},
+{
+"t": 227.149,
+"m": "z:full",
+"line": "g2c",
+"scene": "game2"
+},
+{
+"t": 227.149,
+"m": "s0",
+"line": "g2c",
+"scene": "game2"
+},
+{
+"t": 228.609,
+"m": "s1",
+"line": "g2c",
+"scene": "game2"
+},
+{
+"t": 229.969,
+"m": "s2",
+"line": "g2c",
+"scene": "game2"
+},
+{
+"t": 231.989,
+"m": "s3!",
+"line": "g2c",
+"scene": "game2"
+},
+{
+"t": 231.989,
+"m": "sf:kick it out.",
+"line": "g2c",
+"scene": "game2"
+},
+{
+"t": 233.669,
+"m": "hi:e7 c6 d8|A2|1.6",
+"line": "g2c",
+"scene": "game2"
+},
+{
+"t": 234.789,
+"m": "z:c6,1.4",
+"line": "g2d",
+"scene": "game2"
+},
+{
+"t": 234.789,
+"m": "s4!",
+"line": "g2d",
+"scene": "game2"
+},
+{
+"t": 234.789,
+"m": "pt",
+"line": "g2d",
+"scene": "game2"
+},
+{
+"t": 236.449,
+"m": "hunt",
+"line": "g2d",
+"scene": "game2"
+},
+{
+"t": 237.229,
+"m": "hunt",
+"line": "g2d",
+"scene": "game2"
+},
+{
+"t": 237.929,
+"m": "hunt",
+"line": "g2d",
+"scene": "game2"
+},
+{
+"t": 237.929,
+"m": "t:THE QUEEN!!|GOLD|180|botl|1.2",
+"line": "g2d",
+"scene": "game2"
+},
+{
+"t": 237.929,
+"m": "sf:!where did it come from?!",
+"line": "g2d",
+"scene": "game2"
+},
+{
+"t": 238.989,
+"m": "s5!",
+"line": "g2d",
+"scene": "game2"
+},
+{
+"t": 238.989,
+"m": "sf:got it.",
+"line": "g2d",
+"scene": "game2"
+},
+{
+"t": 240.859,
+"m": "z:full",
+"line": "g2e",
+"scene": "game2"
+},
+{
+"t": 240.859,
+"m": "s6",
+"line": "g2e",
+"scene": "game2"
+},
+{
+"t": 243.539,
+"m": "s7",
+"line": "g2e",
+"scene": "game2"
+},
+{
+"t": 244.979,
+"m": "s8",
+"line": "g2e",
+"scene": "game2"
+},
+{
+"t": 246.819,
+"m": "s9!",
+"line": "g2e",
+"scene": "game2"
+},
+{
+"t": 246.819,
+"m": "sf:develop.",
+"line": "g2e",
+"scene": "game2"
+},
+{
+"t": 248.419,
+"m": "hi:f7 d6 c8|A2|1.6",
+"line": "g2e",
+"scene": "game2"
+},
+{
+"t": 249.359,
+"m": "z:d6,1.4",
+"line": "g2f",
+"scene": "game2"
+},
+{
+"t": 249.359,
+"m": "s10!",
+"line": "g2f",
+"scene": "game2"
+},
+{
+"t": 249.359,
+"m": "pt",
+"line": "g2f",
+"scene": "game2"
+},
+{
+"t": 250.519,
+"m": "hunt",
+"line": "g2f",
+"scene": "game2"
+},
+{
+"t": 251.319,
+"m": "hunt",
+"line": "g2f",
+"scene": "game2"
+},
+{
+"t": 251.319,
+"m": "t:BISHOP!|GOLD|140|botl|1.2",
+"line": "g2f",
+"scene": "game2"
+},
+{
+"t": 252.139,
+"m": "hunt",
+"line": "g2f",
+"scene": "game2"
+},
+{
+"t": 252.139,
+"m": "t:BISHOP!!|GOLD|160|botl|1.4",
+"line": "g2f",
+"scene": "game2"
+},
+{
+"t": 252.139,
+"m": "sf:!not again!",
+"line": "g2f",
+"scene": "game2"
+},
+{
+"t": 253.439,
+"m": "s11",
+"line": "g2f",
+"scene": "game2"
+},
+{
+"t": 255.354,
+"m": "z:full",
+"line": "g2g",
+"scene": "game2"
+},
+{
+"t": 255.354,
+"m": "score",
+"line": "g2g",
+"scene": "game2"
+},
+{
+"t": 257.734,
+"m": "t:9 POINTS AHEAD|RED|110|top|1.6",
+"line": "g2g",
+"scene": "game2"
+},
+{
+"t": 259.294,
+"m": "s12",
+"line": "g2g",
+"scene": "game2"
+},
+{
+"t": 259.854,
+"m": "s13",
+"line": "g2g",
+"scene": "game2"
+},
+{
+"t": 261.254,
+"m": "s14",
+"line": "g2g",
+"scene": "game2"
+},
+{
+"t": 261.734,
+"m": "s15",
+"line": "g2g",
+"scene": "game2"
+},
+{
+"t": 263.274,
+"m": "s16",
+"line": "g2g",
+"scene": "game2"
+},
+{
+"t": 263.274,
+"m": "pt",
+"line": "g2g",
+"scene": "game2"
+},
+{
+"t": 265.974,
+"m": "s17",
+"line": "g2g",
+"scene": "game2"
+},
+{
+"t": 267.974,
+"m": "danger",
+"line": "g2h",
+"scene": "game2"
+},
+{
+"t": 267.974,
+"m": "s18",
+"line": "g2h",
+"scene": "game2"
+},
+{
+"t": 268.554,
+"m": "s19",
+"line": "g2h",
+"scene": "game2"
+},
+{
+"t": 270.054,
+"m": "s20",
+"line": "g2h",
+"scene": "game2"
+},
+{
+"t": 270.514,
+"m": "s21!",
+"line": "g2h",
+"scene": "game2"
+},
+{
+"t": 270.514,
+"m": "sf:mate in three.",
+"line": "g2h",
+"scene": "game2"
+},
+{
+"t": 272.314,
+"m": "s22",
+"line": "g2h",
+"scene": "game2"
+},
+{
+"t": 272.314,
+"m": "pt",
+"line": "g2h",
+"scene": "game2"
+},
+{
+"t": 275.094,
+"m": "s23",
+"line": "g2h",
+"scene": "game2"
+},
+{
+"t": 276.274,
+"m": "s24",
+"line": "g2h",
+"scene": "game2"
+},
+{
+"t": 277.374,
+"m": "s25",
+"line": "g2h",
+"scene": "game2"
+},
+{
+"t": 279.169,
+"m": "s26",
+"line": "g2h",
+"scene": "game2"
+},
+{
+"t": 280.254,
+"m": "s27!",
+"line": "g2h",
+"scene": "game2"
+},
+{
+"t": 280.254,
+"m": "sf:good game.",
+"line": "g2h",
+"scene": "game2"
+},
+{
+"t": 281.394,
+"m": "t:CHECKMATE|RED|170|top|2",
+"line": "g2h",
+"scene": "game2"
+},
+{
+"t": 284.854,
+"m": "stamp:FAILED",
+"line": "e2a",
+"scene": "rep2"
+},
+{
+"t": 287.054,
+"m": "got",
+"line": "e2b",
+"scene": "rep2"
+},
+{
+"t": 291.134,
+"m": "lost",
+"line": "e2b",
+"scene": "rep2"
+},
+{
+"t": 295.464,
+"m": "note:BUT THEY CAN'T STOP ANYONE|GOLD",
+"line": "e2c",
+"scene": "rep2"
+},
+{
+"t": 298.804,
+"m": "note:NEXT: FREEZE THE ENEMY|A3",
+"line": "e2d",
+"scene": "rep2"
+},
+{
+"t": 301.374,
+"m": "k:stage",
+"line": "c3a",
+"scene": "card3"
+},
+{
+"t": 304.304,
+"m": "k:name",
+"line": "c3b",
+"scene": "card3"
+},
+{
+"t": 306.264,
+"m": "k:fact",
+"line": "c3c",
+"scene": "card3"
+},
+{
+"t": 316.634,
+"m": "k:a",
+"line": "p3a",
+"scene": "pow3"
+},
+{
+"t": 316.634,
+"m": "z:d4,1.35,.7",
+"line": "p3a",
+"scene": "pow3"
+},
+{
+"t": 317.834,
+"m": "t:MOVES LIKE A BISHOP|WHITE|92|top",
+"line": "p3a",
+"scene": "pow3"
+},
+{
+"t": 320.404,
+"m": "k:a0",
+"line": "p3b",
+"scene": "pow3"
+},
+{
+"t": 321.504,
+"m": "k:a1",
+"line": "p3b",
+"scene": "pow3"
+},
+{
+"t": 321.504,
+"m": "t:TERROR!|A3|170|bot|1.3",
+"line": "p3b",
+"scene": "pow3"
+},
+{
+"t": 325.504,
+"m": "t:FROZEN FOR 2 MOVES|ICE|100|bot|2",
+"line": "p3c",
+"scene": "pow3"
+},
+{
+"t": 329.574,
+"m": "hi:f6|RED|1.6",
+"line": "p3d",
+"scene": "pow3"
+},
+{
+"t": 330.654,
+"m": "k:b",
+"line": "p3d",
+"scene": "pow3"
+},
+{
+"t": 331.534,
+"m": "k:b1",
+"line": "p3d",
+"scene": "pow3"
+},
+{
+"t": 331.534,
+"m": "t:THE KING MOVES INSTEAD|WHITE|80|bot|1.6",
+"line": "p3d",
+"scene": "pow3"
+},
+{
+"t": 334.058,
+"m": "plan",
+"line": "g3a",
+"scene": "game3"
+},
+{
+"t": 335.358,
+"m": "pl:FIND THE BIG PIECES|GLOW",
+"line": "g3a",
+"scene": "game3"
+},
+{
+"t": 336.478,
+"m": "pl:CIRCLE THEM|A3",
+"line": "g3b",
+"scene": "game3"
+},
+{
+"t": 337.956,
+"m": "planend",
+"line": "g3b",
+"scene": "game3"
+},
+{
+"t": 338.556,
+"m": "z:full",
+"line": "g3c",
+"scene": "game3"
+},
+{
+"t": 338.556,
+"m": "s0",
+"line": "g3c",
+"scene": "game3"
+},
+{
+"t": 339.636,
+"m": "s1",
+"line": "g3c",
+"scene": "game3"
+},
+{
+"t": 340.835,
+"m": "s2",
+"line": "g3c",
+"scene": "game3"
+},
+{
+"t": 341.716,
+"m": "s3",
+"line": "g3c",
+"scene": "game3"
+},
+{
+"t": 342.956,
+"m": "s4!",
+"line": "g3c",
+"scene": "game3"
+},
+{
+"t": 342.956,
+"m": "pt",
+"line": "g3c",
+"scene": "game3"
+},
+{
+"t": 346.436,
+"m": "s5",
+"line": "g3c",
+"scene": "game3"
+},
+{
+"t": 347.736,
+"m": "z:full",
+"line": "g3d",
+"scene": "game3"
+},
+{
+"t": 347.736,
+"m": "s6",
+"line": "g3d",
+"scene": "game3"
+},
+{
+"t": 348.616,
+"m": "s7",
+"line": "g3d",
+"scene": "game3"
+},
+{
+"t": 349.576,
+"m": "s8",
+"line": "g3d",
+"scene": "game3"
+},
+{
+"t": 350.416,
+"m": "s9",
+"line": "g3d",
+"scene": "game3"
+},
+{
+"t": 351.796,
+"m": "s10",
+"line": "g3d",
+"scene": "game3"
+},
+{
+"t": 351.796,
+"m": "pt",
+"line": "g3d",
+"scene": "game3"
+},
+{
+"t": 355.236,
+"m": "s11!",
+"line": "g3d",
+"scene": "game3"
+},
+{
+"t": 355.236,
+"m": "sf:patience.",
+"line": "g3d",
+"scene": "game3"
+},
+{
+"t": 356.912,
+"m": "z:full",
+"line": "g3e",
+"scene": "game3"
+},
+{
+"t": 356.912,
+"m": "s12",
+"line": "g3e",
+"scene": "game3"
+},
+{
+"t": 357.912,
+"m": "s13",
+"line": "g3e",
+"scene": "game3"
+},
+{
+"t": 358.852,
+"m": "s14",
+"line": "g3e",
+"scene": "game3"
+},
+{
+"t": 359.952,
+"m": "s15",
+"line": "g3e",
+"scene": "game3"
+},
+{
+"t": 361.572,
+"m": "s16",
+"line": "g3e",
+"scene": "game3"
+},
+{
+"t": 361.572,
+"m": "pt",
+"line": "g3e",
+"scene": "game3"
+},
+{
+"t": 364.312,
+"m": "s17",
+"line": "g3e",
+"scene": "game3"
+},
+{
+"t": 365.632,
+"m": "s18",
+"line": "g3e",
+"scene": "game3"
+},
+{
+"t": 367.152,
+"m": "t:A KNIGHT!|GOLD|130|top|1.4",
+"line": "g3e",
+"scene": "game3"
+},
+{
+"t": 367.872,
+"m": "s19",
+"line": "g3e",
+"scene": "game3"
+},
+{
+"t": 369.932,
+"m": "z:full",
+"line": "g3f",
+"scene": "game3"
+},
+{
+"t": 369.932,
+"m": "s20",
+"line": "g3f",
+"scene": "game3"
+},
+{
+"t": 370.772,
+"m": "s21!",
+"line": "g3f",
+"scene": "game3"
+},
+{
+"t": 370.772,
+"m": "sf:open the file.",
+"line": "g3f",
+"scene": "game3"
+},
+{
+"t": 372.252,
+"m": "s22",
+"line": "g3f",
+"scene": "game3"
+},
+{
+"t": 372.252,
+"m": "pt",
+"line": "g3f",
+"scene": "game3"
+},
+{
+"t": 375.492,
+"m": "danger",
+"line": "g3f",
+"scene": "game3"
+},
+{
+"t": 375.492,
+"m": "s23",
+"line": "g3f",
+"scene": "game3"
+},
+{
+"t": 377.092,
+"m": "s24",
+"line": "g3f",
+"scene": "game3"
+},
+{
+"t": 378.352,
+"m": "s25",
+"line": "g3f",
+"scene": "game3"
+},
+{
+"t": 379.852,
+"m": "s26",
+"line": "g3f",
+"scene": "game3"
+},
+{
+"t": 381.132,
+"m": "s27!",
+"line": "g3f",
+"scene": "game3"
+},
+{
+"t": 381.132,
+"m": "sf:new queen soon.",
+"line": "g3f",
+"scene": "game3"
+},
+{
+"t": 383.008,
+"m": "z:full",
+"line": "g3g",
+"scene": "game3"
+},
+{
+"t": 383.008,
+"m": "s28",
+"line": "g3g",
+"scene": "game3"
+},
+{
+"t": 383.008,
+"m": "pt",
+"line": "g3g",
+"scene": "game3"
+},
+{
+"t": 386.188,
+"m": "s29",
+"line": "g3g",
+"scene": "game3"
+},
+{
+"t": 386.848,
+"m": "s30",
+"line": "g3g",
+"scene": "game3"
+},
+{
+"t": 387.608,
+"m": "s31",
+"line": "g3g",
+"scene": "game3"
+},
+{
+"t": 388.728,
+"m": "s32",
+"line": "g3g",
+"scene": "game3"
+},
+{
+"t": 391.228,
+"m": "s33!",
+"line": "g3g",
+"scene": "game3"
+},
+{
+"t": 391.228,
+"m": "sf:new queen.",
+"line": "g3g",
+"scene": "game3"
+},
+{
+"t": 392.528,
+"m": "t:A NEW QUEEN|RED|130|top|1.6",
+"line": "g3g",
+"scene": "game3"
+},
+{
+"t": 393.808,
+"m": "z:e2,1.35",
+"line": "g3h",
+"scene": "game3"
+},
+{
+"t": 393.808,
+"m": "s34!",
+"line": "g3h",
+"scene": "game3"
+},
+{
+"t": 393.808,
+"m": "pt",
+"line": "g3h",
+"scene": "game3"
+},
+{
+"t": 395.388,
+"m": "howl",
+"line": "g3h",
+"scene": "game3"
+},
+{
+"t": 395.388,
+"m": "t:TERROR!|A3|160|top|1.3",
+"line": "g3h",
+"scene": "game3"
+},
+{
+"t": 396.188,
+"m": "t:2 FROZEN!|ICE|110|top|1.6",
+"line": "g3h",
+"scene": "game3"
+},
+{
+"t": 396.188,
+"m": "sf:!can't move!",
+"line": "g3h",
+"scene": "game3"
+},
+{
+"t": 398.698,
+"m": "z:full",
+"line": "g3i",
+"scene": "game3"
+},
+{
+"t": 398.698,
+"m": "s35!",
+"line": "g3i",
+"scene": "game3"
+},
+{
+"t": 398.698,
+"m": "sf:the rook is fine.",
+"line": "g3i",
+"scene": "game3"
+},
+{
+"t": 402.418,
+"m": "s36",
+"line": "g3i",
+"scene": "game3"
+},
+{
+"t": 403.538,
+"m": "s37",
+"line": "g3i",
+"scene": "game3"
+},
+{
+"t": 404.678,
+"m": "s38",
+"line": "g3i",
+"scene": "game3"
+},
+{
+"t": 405.698,
+"m": "s39",
+"line": "g3i",
+"scene": "game3"
+},
+{
+"t": 407.458,
+"m": "s40",
+"line": "g3i",
+"scene": "game3"
+},
+{
+"t": 407.458,
+"m": "pt",
+"line": "g3i",
+"scene": "game3"
+},
+{
+"t": 410.678,
+"m": "s41!",
+"line": "g3i",
+"scene": "game3"
+},
+{
+"t": 410.678,
+"m": "sf:good game.",
+"line": "g3i",
+"scene": "game3"
+},
+{
+"t": 413.638,
+"m": "t:CHECKMATE|RED|170|top|2",
+"line": "g3i",
+"scene": "game3"
+},
+{
+"t": 417.975,
+"m": "stamp:FAILED",
+"line": "e3a",
+"scene": "rep3"
+},
+{
+"t": 420.075,
+"m": "got",
+"line": "e3b",
+"scene": "rep3"
+},
+{
+"t": 422.895,
+"m": "lost",
+"line": "e3b",
+"scene": "rep3"
+},
+{
+"t": 426.725,
+"m": "note:BIG PIECES IN ITS LINE|GOLD",
+"line": "e3c",
+"scene": "rep3"
+},
+{
+"t": 431.665,
+"m": "note:NEXT: EATS A WHOLE LINE|A4",
+"line": "e3d",
+"scene": "rep3"
+},
+{
+"t": 436.259,
+"m": "t:2 SHARKS ARE STILL HIDING|GOLD|86|top|4.6",
+"line": "s1",
+"scene": "cta"
+},
+{
+"t": 441.239,
+"m": "t:THEN: DRY LAND|SIL|90|top2|2.2",
+"line": "s1",
+"scene": "cta"
+},
+{
+"t": 443.729,
+"m": "k:sub",
+"line": "s2",
+"scene": "cta"
+},
+{
+"t": 448.499,
+"m": "k:stage",
+"line": "c4a",
+"scene": "card4"
+},
+{
+"t": 451.869,
+"m": "k:name",
+"line": "c4b",
+"scene": "card4"
+},
+{
+"t": 454.049,
+"m": "k:fact",
+"line": "c4c",
+"scene": "card4"
+},
+{
+"t": 463.411,
+"m": "k:a",
+"line": "p4a",
+"scene": "pow4"
+},
+{
+"t": 463.411,
+"m": "z:full",
+"line": "p4a",
+"scene": "pow4"
+},
+{
+"t": 464.431,
+"m": "t:MOVES LIKE A ROOK|WHITE|92|bot",
+"line": "p4a",
+"scene": "pow4"
+},
+{
+"t": 466.421,
+"m": "k:a0",
+"line": "p4b",
+"scene": "pow4"
+},
+{
+"t": 467.641,
+"m": "t:TORPEDO!|A4|170|top|1.3",
+"line": "p4b",
+"scene": "pow4"
+},
+{
+"t": 470.881,
+"m": "k:a1",
+"line": "p4c",
+"scene": "pow4"
+},
+{
+"t": 471.121,
+"m": "k:a2",
+"line": "p4c",
+"scene": "pow4"
+},
+{
+"t": 471.461,
+"m": "k:a3",
+"line": "p4c",
+"scene": "pow4"
+},
+{
+"t": 473.664,
+"m": "plan",
+"line": "g4a",
+"scene": "game4"
+},
+{
+"t": 474.864,
+"m": "pl:FIND AN OPEN LINE|GLOW",
+"line": "g4a",
+"scene": "game4"
+},
+{
+"t": 476.284,
+"m": "pl:THEN TORPEDO|A4",
+"line": "g4b",
+"scene": "game4"
+},
+{
+"t": 477.154,
+"m": "planend",
+"line": "g4b",
+"scene": "game4"
+},
+{
+"t": 477.754,
+"m": "z:full",
+"line": "g4c",
+"scene": "game4"
+},
+{
+"t": 477.754,
+"m": "s0",
+"line": "g4c",
+"scene": "game4"
+},
+{
+"t": 478.894,
+"m": "s1",
+"line": "g4c",
+"scene": "game4"
+},
+{
+"t": 480.154,
+"m": "s2",
+"line": "g4c",
+"scene": "game4"
+},
+{
+"t": 481.134,
+"m": "s3",
+"line": "g4c",
+"scene": "game4"
+},
+{
+"t": 482.134,
+"m": "s4",
+"line": "g4c",
+"scene": "game4"
+},
+{
+"t": 482.134,
+"m": "pt",
+"line": "g4c",
+"scene": "game4"
+},
+{
+"t": 485.194,
+"m": "s5",
+"line": "g4c",
+"scene": "game4"
+},
+{
+"t": 486.754,
+"m": "z:full",
+"line": "g4d",
+"scene": "game4"
+},
+{
+"t": 486.754,
+"m": "s6",
+"line": "g4d",
+"scene": "game4"
+},
+{
+"t": 488.874,
+"m": "s7",
+"line": "g4d",
+"scene": "game4"
+},
+{
+"t": 489.874,
+"m": "s8",
+"line": "g4d",
+"scene": "game4"
+},
+{
+"t": 491.354,
+"m": "s9!",
+"line": "g4d",
+"scene": "game4"
+},
+{
+"t": 491.354,
+"m": "sf:develop.",
+"line": "g4d",
+"scene": "game4"
+},
+{
+"t": 492.574,
+"m": "s10",
+"line": "g4d",
+"scene": "game4"
+},
+{
+"t": 492.574,
+"m": "pt",
+"line": "g4d",
+"scene": "game4"
+},
+{
+"t": 495.314,
+"m": "s11",
+"line": "g4d",
+"scene": "game4"
+},
+{
+"t": 496.842,
+"m": "z:full",
+"line": "g4e",
+"scene": "game4"
+},
+{
+"t": 496.842,
+"m": "s12",
+"line": "g4e",
+"scene": "game4"
+},
+{
+"t": 498.082,
+"m": "s13!",
+"line": "g4e",
+"scene": "game4"
+},
+{
+"t": 498.082,
+"m": "sf:safe spot.",
+"line": "g4e",
+"scene": "game4"
+},
+{
+"t": 500.002,
+"m": "s14",
+"line": "g4e",
+"scene": "game4"
+},
+{
+"t": 501.062,
+"m": "s15!",
+"line": "g4e",
+"scene": "game4"
+},
+{
+"t": 501.062,
+"m": "sf:free pawn.",
+"line": "g4e",
+"scene": "game4"
+},
+{
+"t": 503.462,
+"m": "hi:b4 b6 b7 b8|A4|1.6",
+"line": "g4e",
+"scene": "game4"
+},
+{
+"t": 504.962,
+"m": "z:b6,1.3",
+"line": "g4f",
+"scene": "game4"
+},
+{
+"t": 504.962,
+"m": "s16!",
+"line": "g4f",
+"scene": "game4"
+},
+{
+"t": 504.962,
+"m": "pt",
+"line": "g4f",
+"scene": "game4"
+},
+{
+"t": 508.102,
+"m": "rampage",
+"line": "g4f",
+"scene": "game4"
+},
+{
+"t": 509.062,
+"m": "rampage",
+"line": "g4f",
+"scene": "game4"
+},
+{
+"t": 509.902,
+"m": "rampage",
+"line": "g4f",
+"scene": "game4"
+},
+{
+"t": 510.402,
+"m": "rampage",
+"line": "g4f",
+"scene": "game4"
+},
+{
+"t": 510.402,
+"m": "t:THE QUEEN!!|GOLD|150|botr|1.6",
+"line": "g4f",
+"scene": "game4"
+},
+{
+"t": 510.402,
+"m": "sf:!STOP!",
+"line": "g4f",
+"scene": "game4"
+},
+{
+"t": 511.762,
+"m": "t:4 IN ONE RUN!|A4|130|top|1.4",
+"line": "g4f",
+"scene": "game4"
+},
+{
+"t": 513.462,
+"m": "s17!",
+"line": "g4f",
+"scene": "game4"
+},
+{
+"t": 513.462,
+"m": "sf:got it.",
+"line": "g4f",
+"scene": "game4"
+},
+{
+"t": 515.492,
+"m": "z:full",
+"line": "g4g",
+"scene": "game4"
+},
+{
+"t": 515.492,
+"m": "s18",
+"line": "g4g",
+"scene": "game4"
+},
+{
+"t": 516.772,
+"m": "s19",
+"line": "g4g",
+"scene": "game4"
+},
+{
+"t": 518.352,
+"m": "s20",
+"line": "g4g",
+"scene": "game4"
+},
+{
+"t": 519.412,
+"m": "s21",
+"line": "g4g",
+"scene": "game4"
+},
+{
+"t": 520.412,
+"m": "s22",
+"line": "g4g",
+"scene": "game4"
+},
+{
+"t": 520.412,
+"m": "pt",
+"line": "g4g",
+"scene": "game4"
+},
+{
+"t": 524.892,
+"m": "s23",
+"line": "g4g",
+"scene": "game4"
+},
+{
+"t": 526.272,
+"m": "s24",
+"line": "g4g",
+"scene": "game4"
+},
+{
+"t": 527.532,
+"m": "s25",
+"line": "g4g",
+"scene": "game4"
+},
+{
+"t": 528.752,
+"m": "s26",
+"line": "g4g",
+"scene": "game4"
+},
+{
+"t": 529.712,
+"m": "s27!",
+"line": "g4g",
+"scene": "game4"
+},
+{
+"t": 529.712,
+"m": "sf:free pawn.",
+"line": "g4g",
+"scene": "game4"
+},
+{
+"t": 531.232,
+"m": "hi:e3 e6|A4|1.4",
+"line": "g4g",
+"scene": "game4"
+},
+{
+"t": 532.192,
+"m": "z:e3,1.3",
+"line": "g4h",
+"scene": "game4"
+},
+{
+"t": 532.192,
+"m": "s28!",
+"line": "g4h",
+"scene": "game4"
+},
+{
+"t": 532.192,
+"m": "pt",
+"line": "g4h",
+"scene": "game4"
+},
+{
+"t": 533.252,
+"m": "rampage",
+"line": "g4h",
+"scene": "game4"
+},
+{
+"t": 534.132,
+"m": "rampage",
+"line": "g4h",
+"scene": "game4"
+},
+{
+"t": 535.192,
+"m": "s29!",
+"line": "g4h",
+"scene": "game4"
+},
+{
+"t": 535.192,
+"m": "sf:got it.",
+"line": "g4h",
+"scene": "game4"
+},
+{
+"t": 536.972,
+"m": "score",
+"line": "g4h",
+"scene": "game4"
+},
+{
+"t": 538.032,
+"m": "t:10 POINTS AHEAD|RED|110|top|1.6",
+"line": "g4h",
+"scene": "game4"
+},
+{
+"t": 540.118,
+"m": "z:full",
+"line": "g4i",
+"scene": "game4"
+},
+{
+"t": 540.118,
+"m": "danger",
+"line": "g4i",
+"scene": "game4"
+},
+{
+"t": 540.118,
+"m": "s30",
+"line": "g4i",
+"scene": "game4"
+},
+{
+"t": 540.918,
+"m": "s31",
+"line": "g4i",
+"scene": "game4"
+},
+{
+"t": 541.958,
+"m": "s32",
+"line": "g4i",
+"scene": "game4"
+},
+{
+"t": 542.998,
+"m": "s33!",
+"line": "g4i",
+"scene": "game4"
+},
+{
+"t": 542.998,
+"m": "sf:mate in three.",
+"line": "g4i",
+"scene": "game4"
+},
+{
+"t": 543.978,
+"m": "s34",
+"line": "g4i",
+"scene": "game4"
+},
+{
+"t": 543.978,
+"m": "pt",
+"line": "g4i",
+"scene": "game4"
+},
+{
+"t": 546.978,
+"m": "s35",
+"line": "g4i",
+"scene": "game4"
+},
+{
+"t": 548.658,
+"m": "s36",
+"line": "g4j",
+"scene": "game4"
+},
+{
+"t": 549.738,
+"m": "s37",
+"line": "g4j",
+"scene": "game4"
+},
+{
+"t": 550.958,
+"m": "s38",
+"line": "g4j",
+"scene": "game4"
+},
+{
+"t": 551.898,
+"m": "s39!",
+"line": "g4j",
+"scene": "game4"
+},
+{
+"t": 551.898,
+"m": "sf:good game.",
+"line": "g4j",
+"scene": "game4"
+},
+{
+"t": 552.978,
+"m": "t:CHECKMATE|RED|170|top|2",
+"line": "g4j",
+"scene": "game4"
+},
+{
+"t": 557.548,
+"m": "stamp:FAILED",
+"line": "e4a",
+"scene": "rep4"
+},
+{
+"t": 559.658,
+"m": "got",
+"line": "e4b",
+"scene": "rep4"
+},
+{
+"t": 562.638,
+"m": "lost",
+"line": "e4b",
+"scene": "rep4"
+},
+{
+"t": 566.208,
+"m": "note:STOCKFISH EATS THEM BACK|GOLD",
+"line": "e4c",
+"scene": "rep4"
+},
+{
+"t": 570.728,
+"m": "note:NEXT: THE MEGALODON|A5",
+"line": "e4d",
+"scene": "rep4"
+},
+{
+"t": 573.098,
+"m": "k:stage",
+"line": "c5a",
+"scene": "card5"
+},
+{
+"t": 576.028,
+"m": "k:name",
+"line": "c5b",
+"scene": "card5"
+},
+{
+"t": 577.988,
+"m": "k:fact",
+"line": "c5c",
+"scene": "card5"
+},
+{
+"t": 588.858,
+"m": "k:dark",
+"line": "c5d",
+"scene": "card5"
+},
+{
+"t": 588.858,
+"m": "t:FEEDING FRENZY|VIOL|100|top|2.2",
+"line": "c5d",
+"scene": "card5"
+},
+{
+"t": 593.849,
+"m": "k:a",
+"line": "p5a",
+"scene": "pow5"
+},
+{
+"t": 593.849,
+"m": "z:d5,1.2,.7",
+"line": "p5a",
+"scene": "pow5"
+},
+{
+"t": 597.069,
+"m": "k:a0",
+"line": "p5a",
+"scene": "pow5"
+},
+{
+"t": 598.189,
+"m": "k:a1",
+"line": "p5a",
+"scene": "pow5"
+},
+{
+"t": 598.189,
+"m": "t:MEGA BITE!|A5|170|bot|1.3",
+"line": "p5a",
+"scene": "pow5"
+},
+{
+"t": 600.049,
+"m": "t:JOINS MY SIDE|GOLD|130|top|2",
+"line": "p5b",
+"scene": "pow5"
+},
+{
+"t": 605.299,
+"m": "t:ITS OWN POWER|A4|100|top|1.8",
+"line": "p5c",
+"scene": "pow5"
+},
+{
+"t": 607.549,
+"m": "plan",
+"line": "g5a",
+"scene": "game5"
+},
+{
+"t": 608.669,
+"m": "pl:BITE EVERYTHING|A5",
+"line": "g5a",
+"scene": "game5"
+},
+{
+"t": 609.549,
+"m": "pl:BUILD MY OWN ARMY|GRN",
+"line": "g5b",
+"scene": "game5"
+},
+{
+"t": 611.299,
+"m": "planend",
+"line": "g5b",
+"scene": "game5"
+},
+{
+"t": 611.899,
+"m": "z:full",
+"line": "g5c",
+"scene": "game5"
+},
+{
+"t": 611.899,
+"m": "s0",
+"line": "g5c",
+"scene": "game5"
+},
+{
+"t": 613.279,
+"m": "s1",
+"line": "g5c",
+"scene": "game5"
+},
+{
+"t": 614.639,
+"m": "s2!",
+"line": "g5c",
+"scene": "game5"
+},
+{
+"t": 614.639,
+"m": "pt",
+"line": "g5c",
+"scene": "game5"
+},
+{
+"t": 619.339,
+"m": "s3",
+"line": "g5c",
+"scene": "game5"
+},
+{
+"t": 620.719,
+"m": "s4",
+"line": "g5c",
+"scene": "game5"
+},
+{
+"t": 621.719,
+"m": "s5!",
+"line": "g5c",
+"scene": "game5"
+},
+{
+"t": 621.719,
+"m": "sf:free pawn.",
+"line": "g5c",
+"scene": "game5"
+},
+{
+"t": 623.429,
+"m": "z:full",
+"line": "g5d",
+"scene": "game5"
+},
+{
+"t": 623.429,
+"m": "s6!",
+"line": "g5d",
+"scene": "game5"
+},
+{
+"t": 623.429,
+"m": "pt",
+"line": "g5d",
+"scene": "game5"
+},
+{
+"t": 626.849,
+"m": "s7",
+"line": "g5d",
+"scene": "game5"
+},
+{
+"t": 628.029,
+"m": "s8",
+"line": "g5d",
+"scene": "game5"
+},
+{
+"t": 629.029,
+"m": "s9!",
+"line": "g5d",
+"scene": "game5"
+},
+{
+"t": 629.029,
+"m": "sf:another one.",
+"line": "g5d",
+"scene": "game5"
+},
+{
+"t": 630.489,
+"m": "s10!",
+"line": "g5d",
+"scene": "game5"
+},
+{
+"t": 630.489,
+"m": "pt",
+"line": "g5d",
+"scene": "game5"
+},
+{
+"t": 632.069,
+"m": "s11",
+"line": "g5d",
+"scene": "game5"
+},
+{
+"t": 633.229,
+"m": "s12",
+"line": "g5d",
+"scene": "game5"
+},
+{
+"t": 634.229,
+"m": "s13",
+"line": "g5d",
+"scene": "game5"
+},
+{
+"t": 636.023,
+"m": "z:full",
+"line": "g5e",
+"scene": "game5"
+},
+{
+"t": 636.023,
+"m": "s14!",
+"line": "g5e",
+"scene": "game5"
+},
+{
+"t": 636.023,
+"m": "pt",
+"line": "g5e",
+"scene": "game5"
+},
+{
+"t": 639.203,
+"m": "s15",
+"line": "g5e",
+"scene": "game5"
+},
+{
+"t": 640.563,
+"m": "s16",
+"line": "g5e",
+"scene": "game5"
+},
+{
+"t": 641.983,
+"m": "s17!",
+"line": "g5e",
+"scene": "game5"
+},
+{
+"t": 641.983,
+"m": "sf:free pawn.",
+"line": "g5e",
+"scene": "game5"
+},
+{
+"t": 645.173,
+"m": "z:f5,1.5",
+"line": "g5f",
+"scene": "game5"
+},
+{
+"t": 645.173,
+"m": "s18!",
+"line": "g5f",
+"scene": "game5"
+},
+{
+"t": 645.173,
+"m": "pt",
+"line": "g5f",
+"scene": "game5"
+},
+{
+"t": 647.093,
+"m": "bite",
+"line": "g5f",
+"scene": "game5"
+},
+{
+"t": 647.093,
+"m": "t:MEGA BITE!|A5|150|top|1.3",
+"line": "g5f",
+"scene": "game5"
+},
+{
+"t": 647.093,
+"m": "sf:!my bishop?!",
+"line": "g5f",
+"scene": "game5"
+},
+{
+"t": 649.813,
+"m": "s19",
+"line": "g5f",
+"scene": "game5"
+},
+{
+"t": 651.543,
+"m": "z:f5,1.5",
+"line": "g5g",
+"scene": "game5"
+},
+{
+"t": 651.543,
+"m": "s20!",
+"line": "g5g",
+"scene": "game5"
+},
+{
+"t": 651.543,
+"m": "t:THE QUEEN!!|GOLD|190|botl|1.8",
+"line": "g5g",
+"scene": "game5"
+},
+{
+"t": 651.543,
+"m": "sf:!WAIT!",
+"line": "g5g",
+"scene": "game5"
+},
+{
+"t": 655.618,
+"m": "z:full",
+"line": "g5h",
+"scene": "game5"
+},
+{
+"t": 655.618,
+"m": "s21",
+"line": "g5h",
+"scene": "game5"
+},
+{
+"t": 657.478,
+"m": "s22!",
+"line": "g5h",
+"scene": "game5"
+},
+{
+"t": 657.478,
+"m": "pt",
+"line": "g5h",
+"scene": "game5"
+},
+{
+"t": 658.138,
+"m": "bite",
+"line": "g5h",
+"scene": "game5"
+},
+{
+"t": 659.558,
+"m": "s23!",
+"line": "g5h",
+"scene": "game5"
+},
+{
+"t": 659.558,
+"m": "sf:remove it.",
+"line": "g5h",
+"scene": "game5"
+},
+{
+"t": 662.838,
+"m": "s24",
+"line": "g5h",
+"scene": "game5"
+},
+{
+"t": 663.958,
+"m": "s25",
+"line": "g5h",
+"scene": "game5"
+},
+{
+"t": 665.178,
+"m": "z:g6,1.5",
+"line": "g5i",
+"scene": "game5"
+},
+{
+"t": 665.178,
+"m": "s26!",
+"line": "g5i",
+"scene": "game5"
+},
+{
+"t": 665.178,
+"m": "pt",
+"line": "g5i",
+"scene": "game5"
+},
+{
+"t": 666.038,
+"m": "bite",
+"line": "g5i",
+"scene": "game5"
+},
+{
+"t": 668.598,
+"m": "s27",
+"line": "g5i",
+"scene": "game5"
+},
+{
+"t": 670.378,
+"m": "s28",
+"line": "g5i",
+"scene": "game5"
+},
+{
+"t": 672.878,
+"m": "s29",
+"line": "g5i",
+"scene": "game5"
+},
+{
+"t": 674.238,
+"m": "z:e5,1.5",
+"line": "g5j",
+"scene": "game5"
+},
+{
+"t": 674.238,
+"m": "s30!",
+"line": "g5j",
+"scene": "game5"
+},
+{
+"t": 674.238,
+"m": "pt",
+"line": "g5j",
+"scene": "game5"
+},
+{
+"t": 675.178,
+"m": "bite",
+"line": "g5j",
+"scene": "game5"
+},
+{
+"t": 677.138,
+"m": "s31",
+"line": "g5j",
+"scene": "game5"
+},
+{
+"t": 678.238,
+"m": "s32",
+"line": "g5j",
+"scene": "game5"
+},
+{
+"t": 679.378,
+"m": "s33!",
+"line": "g5j",
+"scene": "game5"
+},
+{
+"t": 679.378,
+"m": "sf:defend the king.",
+"line": "g5j",
+"scene": "game5"
+},
+{
+"t": 682.848,
+"m": "z:g7,1.5",
+"line": "g5k",
+"scene": "game5"
+},
+{
+"t": 682.848,
+"m": "s34!",
+"line": "g5k",
+"scene": "game5"
+},
+{
+"t": 682.848,
+"m": "pt",
+"line": "g5k",
+"scene": "game5"
+},
+{
+"t": 685.728,
+"m": "lunge",
+"line": "g5k",
+"scene": "game5"
+},
+{
+"t": 685.728,
+"m": "t:LEAP!|A1|160|top|1.2",
+"line": "g5k",
+"scene": "game5"
+},
+{
+"t": 685.728,
+"m": "sf:!WHAT?!",
+"line": "g5k",
+"scene": "game5"
+},
+{
+"t": 687.668,
+"m": "s35",
+"line": "g5k",
+"scene": "game5"
+},
+{
+"t": 688.908,
+"m": "s36",
+"line": "g5k",
+"scene": "game5"
+},
+{
+"t": 691.468,
+"m": "z:full",
+"line": "g5l",
+"scene": "game5"
+},
+{
+"t": 691.468,
+"m": "s37",
+"line": "g5l",
+"scene": "game5"
+},
+{
+"t": 692.828,
+"m": "s38!",
+"line": "g5l",
+"scene": "game5"
+},
+{
+"t": 692.828,
+"m": "pt",
+"line": "g5l",
+"scene": "game5"
+},
+{
+"t": 693.648,
+"m": "bite",
+"line": "g5l",
+"scene": "game5"
+},
+{
+"t": 694.928,
+"m": "s39",
+"line": "g5l",
+"scene": "game5"
+},
+{
+"t": 696.028,
+"m": "calm",
+"line": "g5l",
+"scene": "game5"
+},
+{
+"t": 696.028,
+"m": "score",
+"line": "g5l",
+"scene": "game5"
+},
+{
+"t": 697.868,
+"m": "t:WE'RE AHEAD!|GRN|120|top|1.6",
+"line": "g5l",
+"scene": "game5"
+},
+{
+"t": 698.888,
+"m": "s40",
+"line": "g5l",
+"scene": "game5"
+},
+{
+"t": 699.888,
+"m": "s41",
+"line": "g5l",
+"scene": "game5"
+},
+{
+"t": 701.728,
+"m": "hi:d8 e8|A5|1.6",
+"line": "g5l",
+"scene": "game5"
+},
+{
+"t": 703.288,
+"m": "z:d8,1.6",
+"line": "g5m",
+"scene": "game5"
+},
+{
+"t": 703.288,
+"m": "s42!",
+"line": "g5m",
+"scene": "game5"
+},
+{
+"t": 703.288,
+"m": "pt",
+"line": "g5m",
+"scene": "game5"
+},
+{
+"t": 704.528,
+"m": "bite",
+"line": "g5m",
+"scene": "game5"
+},
+{
+"t": 704.528,
+"m": "sf:!...",
+"line": "g5m",
+"scene": "game5"
+},
+{
+"t": 709.468,
+"m": "t:CHECKMATE!|GOLD|190|botl|2.4",
+"line": "g5m",
+"scene": "game5"
+},
+{
+"t": 713.667,
+"m": "stamp:WE WON!",
+"line": "e5a",
+"scene": "rep5"
+},
+{
+"t": 714.747,
+"m": "got",
+"line": "e5a",
+"scene": "rep5"
+},
+{
+"t": 726.077,
+"m": "lost",
+"line": "e5b",
+"scene": "rep5"
+},
+{
+"t": 728.757,
+"m": "note:STOCKFISH'S OWN PIECES BEAT IT|GOLD",
+"line": "e5c",
+"scene": "rep5"
+},
+{
+"t": 731.697,
+"m": "note:NEXT: ALL THE SHARKS|GRN",
+"line": "e5d",
+"scene": "rep5"
+},
+{
+"t": 736.027,
+"m": "k:m1",
+"line": "c6a",
+"scene": "card6"
+},
+{
+"t": 737.407,
+"m": "k:m2",
+"line": "c6a",
+"scene": "card6"
+},
+{
+"t": 738.647,
+"m": "k:m3",
+"line": "c6a",
+"scene": "card6"
+},
+{
+"t": 739.847,
+"m": "k:m4",
+"line": "c6a",
+"scene": "card6"
+},
+{
+"t": 741.187,
+"m": "k:all",
+"line": "c6a",
+"scene": "card6"
+},
+{
+"t": 742.727,
+"m": "k:dark",
+"line": "c6b",
+"scene": "card6"
+},
+{
+"t": 744.627,
+"m": "k:name",
+"line": "c6b",
+"scene": "card6"
+},
+{
+"t": 746.967,
+"m": "k:silver",
+"line": "c6c",
+"scene": "card6"
+},
+{
+"t": 749.887,
+"m": "k:burn",
+"line": "c6c",
+"scene": "card6"
+},
+{
+"t": 754.257,
+"m": "k:a",
+"line": "p6a",
+"scene": "pow6"
+},
+{
+"t": 754.257,
+"m": "z:e4,1.5,.7",
+"line": "p6a",
+"scene": "pow6"
+},
+{
+"t": 756.317,
+"m": "t:EVERY PAWN = DRY LAND|SIL|100|top|1.8",
+"line": "p6a",
+"scene": "pow6"
+},
+{
+"t": 761.447,
+"m": "k:a1",
+"line": "p6b",
+"scene": "pow6"
+},
+{
+"t": 761.447,
+"m": "t:BEACHED!|RED|150|bot|1.6",
+"line": "p6b",
+"scene": "pow6"
+},
+{
+"t": 762.947,
+"m": "k:b",
+"line": "p6c",
+"scene": "pow6"
+},
+{
+"t": 766.867,
+"m": "k:b1",
+"line": "p6c",
+"scene": "pow6"
+},
+{
+"t": 766.867,
+"m": "t:NORMAL MOVE = SAFE|GRN|120|top|1.6",
+"line": "p6c",
+"scene": "pow6"
+},
+{
+"t": 768.931,
+"m": "plan",
+"line": "g6a",
+"scene": "game6"
+},
+{
+"t": 770.131,
+"m": "pl:STAY OFF DRY LAND|SIL",
+"line": "g6a",
+"scene": "game6"
+},
+{
+"t": 771.411,
+"m": "pl:EAT EVERYTHING ELSE|GRN",
+"line": "g6b",
+"scene": "game6"
+},
+{
+"t": 773.081,
+"m": "planend",
+"line": "g6b",
+"scene": "game6"
+},
+{
+"t": 773.681,
+"m": "z:full",
+"line": "g6c",
+"scene": "game6"
+},
+{
+"t": 773.681,
+"m": "s0",
+"line": "g6c",
+"scene": "game6"
+},
+{
+"t": 775.341,
+"m": "s1!",
+"line": "g6c",
+"scene": "game6"
+},
+{
+"t": 775.341,
+"m": "sf:normal opening.",
+"line": "g6c",
+"scene": "game6"
+},
+{
+"t": 776.661,
+"m": "s2!",
+"line": "g6c",
+"scene": "game6"
+},
+{
+"t": 776.661,
+"m": "pt",
+"line": "g6c",
+"scene": "game6"
+},
+{
+"t": 780.161,
+"m": "s3",
+"line": "g6c",
+"scene": "game6"
+},
+{
+"t": 781.181,
+"m": "s4",
+"line": "g6c",
+"scene": "game6"
+},
+{
+"t": 782.301,
+"m": "s5",
+"line": "g6c",
+"scene": "game6"
+},
+{
+"t": 783.861,
+"m": "hi:f7 d8 b7|A2|1.6",
+"line": "g6c",
+"scene": "game6"
+},
+{
+"t": 784.701,
+"m": "z:d8,1.4",
+"line": "g6d",
+"scene": "game6"
+},
+{
+"t": 784.701,
+"m": "s6!",
+"line": "g6d",
+"scene": "game6"
+},
+{
+"t": 784.701,
+"m": "pt",
+"line": "g6d",
+"scene": "game6"
+},
+{
+"t": 785.781,
+"m": "hunt",
+"line": "g6d",
+"scene": "game6"
+},
+{
+"t": 786.321,
+"m": "hunt",
+"line": "g6d",
+"scene": "game6"
+},
+{
+"t": 786.321,
+"m": "t:THE QUEEN!!|GOLD|180|botl|1.6",
+"line": "g6d",
+"scene": "game6"
+},
+{
+"t": 786.321,
+"m": "sf:!NO!",
+"line": "g6d",
+"scene": "game6"
+},
+{
+"t": 786.821,
+"m": "hunt",
+"line": "g6d",
+"scene": "game6"
+},
+{
+"t": 788.941,
+"m": "burn",
+"line": "g6d",
+"scene": "game6"
+},
+{
+"t": 788.941,
+"m": "sf:!heh.",
+"line": "g6d",
+"scene": "game6"
+},
+{
+"t": 791.984,
+"m": "z:full",
+"line": "g6e",
+"scene": "game6"
+},
+{
+"t": 791.984,
+"m": "score",
+"line": "g6e",
+"scene": "game6"
+},
+{
+"t": 793.964,
+"m": "t:5 POINTS AHEAD|GRN|110|top|1.6",
+"line": "g6e",
+"scene": "game6"
+},
+{
+"t": 795.584,
+"m": "s7",
+"line": "g6e",
+"scene": "game6"
+},
+{
+"t": 796.404,
+"m": "s8",
+"line": "g6e",
+"scene": "game6"
+},
+{
+"t": 797.464,
+"m": "s9",
+"line": "g6e",
+"scene": "game6"
+},
+{
+"t": 798.464,
+"m": "s10!",
+"line": "g6e",
+"scene": "game6"
+},
+{
+"t": 798.464,
+"m": "pt",
+"line": "g6e",
+"scene": "game6"
+},
+{
+"t": 800.104,
+"m": "s11",
+"line": "g6e",
+"scene": "game6"
+},
+{
+"t": 801.464,
+"m": "s12",
+"line": "g6e",
+"scene": "game6"
+},
+{
+"t": 802.504,
+"m": "s13",
+"line": "g6e",
+"scene": "game6"
+},
+{
+"t": 804.124,
+"m": "z:c4,1.5",
+"line": "g6f",
+"scene": "game6"
+},
+{
+"t": 804.124,
+"m": "s14!",
+"line": "g6f",
+"scene": "game6"
+},
+{
+"t": 804.124,
+"m": "pt",
+"line": "g6f",
+"scene": "game6"
+},
+{
+"t": 807.304,
+"m": "lunge",
+"line": "g6f",
+"scene": "game6"
+},
+{
+"t": 808.904,
+"m": "burn",
+"line": "g6f",
+"scene": "game6"
+},
+{
+"t": 808.904,
+"m": "sf:!heh.",
+"line": "g6f",
+"scene": "game6"
+},
+{
+"t": 811.194,
+"m": "z:full",
+"line": "g6g",
+"scene": "game6"
+},
+{
+"t": 811.194,
+"m": "s15",
+"line": "g6g",
+"scene": "game6"
+},
+{
+"t": 813.254,
+"m": "s16",
+"line": "g6g",
+"scene": "game6"
+},
+{
+"t": 815.694,
+"m": "s17",
+"line": "g6g",
+"scene": "game6"
+},
+{
+"t": 817.654,
+"m": "hi:a7 c6 b8|A2|1.6",
+"line": "g6g",
+"scene": "game6"
+},
+{
+"t": 818.574,
+"m": "z:c6,1.4",
+"line": "g6h",
+"scene": "game6"
+},
+{
+"t": 818.574,
+"m": "s18!",
+"line": "g6h",
+"scene": "game6"
+},
+{
+"t": 818.574,
+"m": "pt",
+"line": "g6h",
+"scene": "game6"
+},
+{
+"t": 819.774,
+"m": "hunt",
+"line": "g6h",
+"scene": "game6"
+},
+{
+"t": 820.634,
+"m": "hunt",
+"line": "g6h",
+"scene": "game6"
+},
+{
+"t": 821.454,
+"m": "hunt",
+"line": "g6h",
+"scene": "game6"
+},
+{
+"t": 821.454,
+"m": "t:THE ROOK!|GOLD|160|botl|1.4",
+"line": "g6h",
+"scene": "game6"
+},
+{
+"t": 821.454,
+"m": "sf:!stop!",
+"line": "g6h",
+"scene": "game6"
+},
+{
+"t": 824.654,
+"m": "burn",
+"line": "g6h",
+"scene": "game6"
+},
+{
+"t": 826.044,
+"m": "z:full",
+"line": "g6i",
+"scene": "game6"
+},
+{
+"t": 826.044,
+"m": "s19",
+"line": "g6i",
+"scene": "game6"
+},
+{
+"t": 827.404,
+"m": "s20",
+"line": "g6i",
+"scene": "game6"
+},
+{
+"t": 828.224,
+"m": "s21",
+"line": "g6i",
+"scene": "game6"
+},
+{
+"t": 829.564,
+"m": "s22!",
+"line": "g6i",
+"scene": "game6"
+},
+{
+"t": 829.564,
+"m": "pt",
+"line": "g6i",
+"scene": "game6"
+},
+{
+"t": 834.244,
+"m": "s23",
+"line": "g6i",
+"scene": "game6"
+},
+{
+"t": 835.344,
+"m": "s24",
+"line": "g6i",
+"scene": "game6"
+},
+{
+"t": 836.204,
+"m": "s25!",
+"line": "g6i",
+"scene": "game6"
+},
+{
+"t": 836.204,
+"m": "sf:check!",
+"line": "g6i",
+"scene": "game6"
+},
+{
+"t": 838.184,
+"m": "z:f2,1.5",
+"line": "g6j",
+"scene": "game6"
+},
+{
+"t": 838.184,
+"m": "s26!",
+"line": "g6j",
+"scene": "game6"
+},
+{
+"t": 838.184,
+"m": "pt",
+"line": "g6j",
+"scene": "game6"
+},
+{
+"t": 840.504,
+"m": "lunge",
+"line": "g6j",
+"scene": "game6"
+},
+{
+"t": 840.504,
+"m": "t:LEAP!|A1|160|top|1.2",
+"line": "g6j",
+"scene": "game6"
+},
+{
+"t": 841.764,
+"m": "s27",
+"line": "g6j",
+"scene": "game6"
+},
+{
+"t": 843.084,
+"m": "s28",
+"line": "g6j",
+"scene": "game6"
+},
+{
+"t": 844.064,
+"m": "s29!",
+"line": "g6j",
+"scene": "game6"
+},
+{
+"t": 844.064,
+"m": "sf:free rook.",
+"line": "g6j",
+"scene": "game6"
+},
+{
+"t": 847.123,
+"m": "z:full",
+"line": "g6k",
+"scene": "game6"
+},
+{
+"t": 847.123,
+"m": "s30!",
+"line": "g6k",
+"scene": "game6"
+},
+{
+"t": 847.123,
+"m": "pt",
+"line": "g6k",
+"scene": "game6"
+},
+{
+"t": 849.203,
+"m": "s31",
+"line": "g6k",
+"scene": "game6"
+},
+{
+"t": 850.243,
+"m": "s32",
+"line": "g6k",
+"scene": "game6"
+},
+{
+"t": 852.623,
+"m": "s33!",
+"line": "g6k",
+"scene": "game6"
+},
+{
+"t": 852.623,
+"m": "sf:escape.",
+"line": "g6k",
+"scene": "game6"
+},
+{
+"t": 856.233,
+"m": "z:f2,1.5",
+"line": "g6l",
+"scene": "game6"
+},
+{
+"t": 856.233,
+"m": "s34!",
+"line": "g6l",
+"scene": "game6"
+},
+{
+"t": 856.233,
+"m": "pt",
+"line": "g6l",
+"scene": "game6"
+},
+{
+"t": 857.533,
+"m": "bite",
+"line": "g6l",
+"scene": "game6"
+},
+{
+"t": 857.533,
+"m": "t:MEGA BITE!|A5|150|top|1.3",
+"line": "g6l",
+"scene": "game6"
+},
+{
+"t": 859.433,
+"m": "s35",
+"line": "g6l",
+"scene": "game6"
+},
+{
+"t": 860.793,
+"m": "s36",
+"line": "g6l",
+"scene": "game6"
+},
+{
+"t": 863.373,
+"m": "s37!",
+"line": "g6l",
+"scene": "game6"
+},
+{
+"t": 863.373,
+"m": "sf:block.",
+"line": "g6l",
+"scene": "game6"
+},
+{
+"t": 864.793,
+"m": "hi:a8 e8 f8|A4|1.6",
+"line": "g6l",
+"scene": "game6"
+},
+{
+"t": 866.363,
+"m": "z:e8,1.3",
+"line": "g6m",
+"scene": "game6"
+},
+{
+"t": 866.363,
+"m": "s38!",
+"line": "g6m",
+"scene": "game6"
+},
+{
+"t": 866.363,
+"m": "pt",
+"line": "g6m",
+"scene": "game6"
+},
+{
+"t": 870.023,
+"m": "rampage",
+"line": "g6m",
+"scene": "game6"
+},
+{
+"t": 870.903,
+"m": "rampage",
+"line": "g6m",
+"scene": "game6"
+},
+{
+"t": 870.903,
+"m": "t:THE ROOK!|GOLD|160|bot|1.4",
+"line": "g6m",
+"scene": "game6"
+},
+{
+"t": 870.903,
+"m": "sf:!...",
+"line": "g6m",
+"scene": "game6"
+},
+{
+"t": 875.103,
+"m": "t:CHECKMATE!|GOLD|190|botl|2.4",
+"line": "g6m",
+"scene": "game6"
+},
+{
+"t": 879.193,
+"m": "stamp:WE WON!",
+"line": "e6a",
+"scene": "rep6"
+},
+{
+"t": 880.473,
+"m": "got",
+"line": "e6a",
+"scene": "rep6"
+},
+{
+"t": 888.063,
+"m": "lost",
+"line": "e6b",
+"scene": "rep6"
+},
+{
+"t": 890.413,
+"m": "note:DRY LAND GOT 3 SHARKS|SIL",
+"line": "e6c",
+"scene": "rep6"
+},
+{
+"t": 894.683,
+"m": "k:which",
+"line": "o1",
+"scene": "outro"
+},
+{
+"t": 897.223,
+"m": "k:n1",
+"line": "o1",
+"scene": "outro"
+},
+{
+"t": 898.503,
+"m": "k:n2",
+"line": "o1",
+"scene": "outro"
+},
+{
+"t": 899.543,
+"m": "k:n3",
+"line": "o1",
+"scene": "outro"
+},
+{
+"t": 900.683,
+"m": "k:n4",
+"line": "o1",
+"scene": "outro"
+},
+{
+"t": 901.923,
+"m": "k:n5",
+"line": "o1",
+"scene": "outro"
+},
+{
+"t": 904.713,
+"m": "k:sub",
+"line": "o2",
+"scene": "outro"
+},
+{
+"t": 907.253,
+"m": "k:growl",
+"line": "o2",
+"scene": "outro"
+}
+],
+"words": [
+[
+0.3,
+1.1,
+"Last",
+"i1"
+],
+[
+1.1,
+1.4,
+"week,",
+"i1"
+],
+[
+1.66,
+1.68,
+"a",
+"i1"
+],
+[
+1.68,
+1.94,
+"fishing",
+"i1"
+],
+[
+1.94,
+2.26,
+"boat",
+"i1"
+],
+[
+2.26,
+2.6,
+"pulled",
+"i1"
+],
+[
+2.6,
+2.9,
+"something",
+"i1"
+],
+[
+2.9,
+3.38,
+"strange",
+"i1"
+],
+[
+3.38,
+3.58,
+"out",
+"i1"
+],
+[
+3.58,
+3.68,
+"of",
+"i1"
+],
+[
+3.68,
+3.8,
+"the",
+"i1"
+],
+[
+3.8,
+4.12,
+"ocean.",
+"i1"
+],
+[
+4.46,
+4.68,
+"From",
+"i1"
+],
+[
+4.68,
+4.84,
+"the",
+"i1"
+],
+[
+4.84,
+5.02,
+"very",
+"i1"
+],
+[
+5.02,
+5.38,
+"bottom.",
+"i1"
+],
+[
+6.15,
+6.27,
+"An",
+"i2"
+],
+[
+6.27,
+6.51,
+"old",
+"i2"
+],
+[
+6.51,
+7.13,
+"chessboard.",
+"i2"
+],
+[
+7.65,
+7.73,
+"Then",
+"i2"
+],
+[
+7.73,
+7.83,
+"a",
+"i2"
+],
+[
+7.83,
+8.15,
+"fin",
+"i2"
+],
+[
+8.15,
+8.43,
+"came",
+"i2"
+],
+[
+8.43,
+8.59,
+"up",
+"i2"
+],
+[
+8.59,
+8.73,
+"out",
+"i2"
+],
+[
+8.73,
+8.87,
+"of",
+"i2"
+],
+[
+8.87,
+8.95,
+"the",
+"i2"
+],
+[
+8.95,
+9.29,
+"water.",
+"i2"
+],
+[
+9.67,
+9.85,
+"And",
+"i2"
+],
+[
+9.85,
+9.99,
+"then",
+"i2"
+],
+[
+9.99,
+10.21,
+"a",
+"i2"
+],
+[
+10.21,
+10.51,
+"really",
+"i2"
+],
+[
+10.51,
+10.87,
+"big",
+"i2"
+],
+[
+10.87,
+11.17,
+"one.",
+"i2"
+],
+[
+11.889,
+12.289,
+"So",
+"i3"
+],
+[
+12.289,
+12.449,
+"I",
+"i3"
+],
+[
+12.449,
+12.689,
+"kept",
+"i3"
+],
+[
+12.689,
+12.969,
+"every",
+"i3"
+],
+[
+12.969,
+13.269,
+"shark",
+"i3"
+],
+[
+13.269,
+13.429,
+"on",
+"i3"
+],
+[
+13.429,
+13.589,
+"that",
+"i3"
+],
+[
+13.589,
+13.929,
+"board,",
+"i3"
+],
+[
+13.929,
+14.289,
+"and",
+"i3"
+],
+[
+14.289,
+14.549,
+"turned",
+"i3"
+],
+[
+14.549,
+14.709,
+"them",
+"i3"
+],
+[
+14.709,
+14.889,
+"into",
+"i3"
+],
+[
+14.889,
+15.069,
+"my",
+"i3"
+],
+[
+15.069,
+15.329,
+"chess",
+"i3"
+],
+[
+15.329,
+15.749,
+"pieces.",
+"i3"
+],
+[
+16.499,
+17.159,
+"The",
+"i4"
+],
+[
+17.159,
+17.479,
+"spinner",
+"i4"
+],
+[
+17.479,
+17.759,
+"sharks",
+"i4"
+],
+[
+17.759,
+18.059,
+"leap",
+"i4"
+],
+[
+18.059,
+18.299,
+"in",
+"i4"
+],
+[
+18.299,
+18.559,
+"any",
+"i4"
+],
+[
+18.559,
+19.079,
+"direction,",
+"i4"
+],
+[
+19.299,
+19.459,
+"right",
+"i4"
+],
+[
+19.459,
+19.719,
+"over",
+"i4"
+],
+[
+19.719,
+20.159,
+"anything.",
+"i4"
+],
+[
+20.929,
+21.009,
+"The",
+"i5"
+],
+[
+21.009,
+21.429,
+"hammerhead",
+"i5"
+],
+[
+21.429,
+21.789,
+"strikes",
+"i5"
+],
+[
+21.789,
+22.109,
+"three",
+"i5"
+],
+[
+22.109,
+22.489,
+"times",
+"i5"
+],
+[
+22.489,
+22.669,
+"in",
+"i5"
+],
+[
+22.669,
+22.869,
+"one",
+"i5"
+],
+[
+22.869,
+23.249,
+"turn.",
+"i5"
+],
+[
+23.889,
+24.009,
+"When",
+"i6"
+],
+[
+24.009,
+24.149,
+"the",
+"i6"
+],
+[
+24.149,
+24.349,
+"great",
+"i6"
+],
+[
+24.349,
+24.589,
+"white",
+"i6"
+],
+[
+24.589,
+24.969,
+"circles,",
+"i6"
+],
+[
+25.229,
+25.469,
+"nobody",
+"i6"
+],
+[
+25.469,
+25.849,
+"dares",
+"i6"
+],
+[
+25.849,
+26.049,
+"to",
+"i6"
+],
+[
+26.049,
+26.349,
+"move.",
+"i6"
+],
+[
+27.069,
+27.209,
+"The",
+"i7"
+],
+[
+27.209,
+27.469,
+"tiger",
+"i7"
+],
+[
+27.469,
+27.769,
+"shark",
+"i7"
+],
+[
+27.769,
+28.409,
+"torpedoes",
+"i7"
+],
+[
+28.409,
+28.609,
+"through",
+"i7"
+],
+[
+28.609,
+29.109,
+"everything",
+"i7"
+],
+[
+29.109,
+29.269,
+"in",
+"i7"
+],
+[
+29.269,
+29.429,
+"a",
+"i7"
+],
+[
+29.429,
+29.729,
+"line.",
+"i7"
+],
+[
+30.329,
+30.429,
+"And",
+"i8"
+],
+[
+30.429,
+30.549,
+"the",
+"i8"
+],
+[
+30.549,
+31.129,
+"Megalodon?",
+"i8"
+],
+[
+31.509,
+31.669,
+"One",
+"i8"
+],
+[
+31.669,
+31.969,
+"bite,",
+"i8"
+],
+[
+32.289,
+32.369,
+"and",
+"i8"
+],
+[
+32.369,
+32.549,
+"your",
+"i8"
+],
+[
+32.549,
+32.809,
+"piece",
+"i8"
+],
+[
+32.809,
+33.129,
+"fights",
+"i8"
+],
+[
+33.129,
+33.329,
+"for",
+"i8"
+],
+[
+33.329,
+33.529,
+"me.",
+"i8"
+],
+[
+34.341,
+35.161,
+"Stockfish",
+"i9"
+],
+[
+35.161,
+35.361,
+"took",
+"i9"
+],
+[
+35.361,
+35.681,
+"one",
+"i9"
+],
+[
+35.681,
+35.881,
+"look",
+"i9"
+],
+[
+35.881,
+36.041,
+"at",
+"i9"
+],
+[
+36.041,
+36.161,
+"the",
+"i9"
+],
+[
+36.161,
+36.481,
+"board,",
+"i9"
+],
+[
+36.481,
+36.941,
+"and",
+"i9"
+],
+[
+36.941,
+37.541,
+"crashed.",
+"i9"
+],
+[
+38.001,
+38.281,
+"Error:",
+"i9"
+],
+[
+38.641,
+38.801,
+"piece",
+"i9"
+],
+[
+38.801,
+39.061,
+"has",
+"i9"
+],
+[
+39.061,
+39.521,
+"fins.",
+"i9"
+],
+[
+40.351,
+40.491,
+"So",
+"i9b"
+],
+[
+40.491,
+40.611,
+"I",
+"i9b"
+],
+[
+40.611,
+40.751,
+"made",
+"i9b"
+],
+[
+40.751,
+40.991,
+"a",
+"i9b"
+],
+[
+40.991,
+41.191,
+"threat",
+"i9b"
+],
+[
+41.191,
+41.571,
+"file.",
+"i9b"
+],
+[
+42.011,
+42.411,
+"Spinner",
+"i9b"
+],
+[
+42.411,
+42.651,
+"sharks,",
+"i9b"
+],
+[
+42.651,
+43.111,
+"low.",
+"i9b"
+],
+[
+43.551,
+43.991,
+"Hammerheads,",
+"i9b"
+],
+[
+43.991,
+44.471,
+"medium.",
+"i9b"
+],
+[
+44.951,
+45.131,
+"Great",
+"i9b"
+],
+[
+45.131,
+45.391,
+"whites,",
+"i9b"
+],
+[
+45.391,
+45.831,
+"high.",
+"i9b"
+],
+[
+46.351,
+46.531,
+"Tiger",
+"i9b"
+],
+[
+46.531,
+46.891,
+"sharks,",
+"i9b"
+],
+[
+46.891,
+47.351,
+"severe.",
+"i9b"
+],
+[
+47.891,
+47.971,
+"And",
+"i9b"
+],
+[
+47.971,
+48.131,
+"the",
+"i9b"
+],
+[
+48.131,
+48.731,
+"Megalodon?",
+"i9b"
+],
+[
+49.211,
+49.671,
+"Extreme.",
+"i9b"
+],
+[
+50.251,
+50.851,
+"Classified.",
+"i9b"
+],
+[
+51.681,
+51.781,
+"So",
+"i10"
+],
+[
+51.781,
+52.121,
+"tonight,",
+"i10"
+],
+[
+52.481,
+52.541,
+"we",
+"i10"
+],
+[
+52.541,
+52.841,
+"find",
+"i10"
+],
+[
+52.841,
+53.321,
+"out.",
+"i10"
+],
+[
+53.501,
+53.741,
+"Can",
+"i10"
+],
+[
+53.741,
+54.081,
+"sharks",
+"i10"
+],
+[
+54.081,
+54.341,
+"beat",
+"i10"
+],
+[
+54.341,
+54.881,
+"Stockfish",
+"i10"
+],
+[
+54.881,
+55.941,
+"eighteen,",
+"i10"
+],
+[
+55.941,
+56.081,
+"one",
+"i10"
+],
+[
+56.081,
+56.181,
+"of",
+"i10"
+],
+[
+56.181,
+56.421,
+"the",
+"i10"
+],
+[
+56.421,
+56.781,
+"strongest",
+"i10"
+],
+[
+56.781,
+57.061,
+"chess",
+"i10"
+],
+[
+57.061,
+57.381,
+"engines",
+"i10"
+],
+[
+57.381,
+57.601,
+"in",
+"i10"
+],
+[
+57.601,
+57.721,
+"the",
+"i10"
+],
+[
+57.721,
+58.061,
+"world?",
+"i10"
+],
+[
+58.911,
+59.011,
+"But",
+"i11"
+],
+[
+59.011,
+59.111,
+"in",
+"i11"
+],
+[
+59.111,
+59.271,
+"the",
+"i11"
+],
+[
+59.271,
+59.551,
+"final",
+"i11"
+],
+[
+59.551,
+59.931,
+"battle,",
+"i11"
+],
+[
+60.151,
+60.551,
+"Stockfish",
+"i11"
+],
+[
+60.551,
+60.831,
+"brings",
+"i11"
+],
+[
+60.831,
+61.031,
+"the",
+"i11"
+],
+[
+61.031,
+61.291,
+"one",
+"i11"
+],
+[
+61.291,
+61.591,
+"thing",
+"i11"
+],
+[
+61.591,
+61.951,
+"every",
+"i11"
+],
+[
+61.951,
+62.271,
+"shark",
+"i11"
+],
+[
+62.271,
+62.651,
+"fears.",
+"i11"
+],
+[
+63.231,
+63.451,
+"Dry",
+"i11"
+],
+[
+63.451,
+63.851,
+"land.",
+"i11"
+],
+[
+64.512,
+65.192,
+"Here's",
+"r1"
+],
+[
+65.192,
+65.312,
+"how",
+"r1"
+],
+[
+65.312,
+65.432,
+"it",
+"r1"
+],
+[
+65.432,
+65.832,
+"works.",
+"r1"
+],
+[
+66.272,
+66.792,
+"Stockfish",
+"r1"
+],
+[
+66.792,
+67.192,
+"can't",
+"r1"
+],
+[
+67.192,
+67.352,
+"see",
+"r1"
+],
+[
+67.352,
+67.812,
+"sharks.",
+"r1"
+],
+[
+68.352,
+68.452,
+"We",
+"r2"
+],
+[
+68.452,
+68.672,
+"see",
+"r2"
+],
+[
+68.672,
+68.812,
+"a",
+"r2"
+],
+[
+68.812,
+69.152,
+"spinner",
+"r2"
+],
+[
+69.152,
+69.532,
+"shark.",
+"r2"
+],
+[
+69.902,
+70.422,
+"Stockfish",
+"r3"
+],
+[
+70.422,
+70.682,
+"sees",
+"r3"
+],
+[
+70.682,
+70.862,
+"a",
+"r3"
+],
+[
+70.862,
+71.082,
+"normal",
+"r3"
+],
+[
+71.082,
+71.442,
+"pawn.",
+"r3"
+],
+[
+72.152,
+72.192,
+"And",
+"r4"
+],
+[
+72.192,
+72.332,
+"the",
+"r4"
+],
+[
+72.332,
+72.592,
+"sharks",
+"r4"
+],
+[
+72.592,
+72.952,
+"only",
+"r4"
+],
+[
+72.952,
+73.312,
+"attack",
+"r4"
+],
+[
+73.312,
+73.512,
+"when",
+"r4"
+],
+[
+73.512,
+73.792,
+"there's",
+"r4"
+],
+[
+73.792,
+74.012,
+"blood",
+"r4"
+],
+[
+74.012,
+74.172,
+"in",
+"r4"
+],
+[
+74.172,
+74.312,
+"the",
+"r4"
+],
+[
+74.312,
+74.552,
+"water.",
+"r4"
+],
+[
+74.912,
+75.072,
+"On",
+"r4"
+],
+[
+75.072,
+75.412,
+"every",
+"r4"
+],
+[
+75.412,
+75.732,
+"third",
+"r4"
+],
+[
+75.732,
+76.152,
+"move,",
+"r4"
+],
+[
+76.392,
+76.472,
+"it's",
+"r4"
+],
+[
+76.472,
+76.612,
+"a",
+"r4"
+],
+[
+76.612,
+76.832,
+"shark",
+"r4"
+],
+[
+76.832,
+77.252,
+"attack.",
+"r4"
+],
+[
+77.512,
+77.632,
+"The",
+"r4"
+],
+[
+77.632,
+77.812,
+"rest",
+"r4"
+],
+[
+77.812,
+77.972,
+"of",
+"r4"
+],
+[
+77.972,
+78.092,
+"the",
+"r4"
+],
+[
+78.092,
+78.372,
+"time,",
+"r4"
+],
+[
+78.512,
+78.692,
+"it's",
+"r4"
+],
+[
+78.692,
+78.852,
+"just",
+"r4"
+],
+[
+78.852,
+79.232,
+"normal",
+"r4"
+],
+[
+79.232,
+79.612,
+"chess.",
+"r4"
+],
+[
+80.312,
+80.712,
+"The",
+"r5"
+],
+[
+80.712,
+81.112,
+"sharks",
+"r5"
+],
+[
+81.112,
+81.352,
+"come",
+"r5"
+],
+[
+81.352,
+81.532,
+"in",
+"r5"
+],
+[
+81.532,
+81.872,
+"five",
+"r5"
+],
+[
+81.872,
+82.472,
+"stages.",
+"r5"
+],
+[
+82.852,
+83.212,
+"Spinner",
+"r5"
+],
+[
+83.212,
+83.452,
+"sharks",
+"r5"
+],
+[
+83.452,
+83.952,
+"first.",
+"r5"
+],
+[
+84.352,
+84.432,
+"The",
+"r5"
+],
+[
+84.432,
+85.092,
+"Megalodon",
+"r5"
+],
+[
+85.092,
+85.532,
+"last.",
+"r5"
+],
+[
+86.222,
+86.382,
+"Each",
+"r6"
+],
+[
+86.382,
+86.762,
+"stage,",
+"r6"
+],
+[
+86.762,
+86.982,
+"I",
+"r6"
+],
+[
+86.982,
+87.122,
+"get",
+"r6"
+],
+[
+87.122,
+87.302,
+"my",
+"r6"
+],
+[
+87.302,
+87.662,
+"king,",
+"r6"
+],
+[
+88.042,
+88.122,
+"my",
+"r6"
+],
+[
+88.122,
+88.822,
+"pawns,",
+"r6"
+],
+[
+88.922,
+89.082,
+"and",
+"r6"
+],
+[
+89.082,
+89.362,
+"only",
+"r6"
+],
+[
+89.362,
+89.602,
+"the",
+"r6"
+],
+[
+89.602,
+89.862,
+"newest",
+"r6"
+],
+[
+89.862,
+90.382,
+"sharks.",
+"r6"
+],
+[
+90.942,
+91.042,
+"And",
+"r7"
+],
+[
+91.042,
+91.142,
+"in",
+"r7"
+],
+[
+91.142,
+91.262,
+"the",
+"r7"
+],
+[
+91.262,
+91.582,
+"final",
+"r7"
+],
+[
+91.582,
+91.922,
+"battle,",
+"r7"
+],
+[
+91.922,
+92.122,
+"I",
+"r7"
+],
+[
+92.122,
+92.282,
+"get",
+"r7"
+],
+[
+92.282,
+92.582,
+"all",
+"r7"
+],
+[
+92.582,
+92.762,
+"of",
+"r7"
+],
+[
+92.762,
+92.942,
+"them,",
+"r7"
+],
+[
+92.942,
+93.302,
+"at",
+"r7"
+],
+[
+93.302,
+93.662,
+"once.",
+"r7"
+],
+[
+95.012,
+95.752,
+"Stage",
+"c1a"
+],
+[
+95.752,
+96.352,
+"one.",
+"c1a"
+],
+[
+96.872,
+96.932,
+"The",
+"c1b"
+],
+[
+96.932,
+97.392,
+"spinner",
+"c1b"
+],
+[
+97.392,
+97.872,
+"sharks!",
+"c1b"
+],
+[
+99.152,
+99.632,
+"Spinner",
+"c1c"
+],
+[
+99.632,
+99.972,
+"sharks",
+"c1c"
+],
+[
+99.972,
+100.312,
+"shoot",
+"c1c"
+],
+[
+100.312,
+100.672,
+"straight",
+"c1c"
+],
+[
+100.672,
+100.932,
+"up",
+"c1c"
+],
+[
+100.932,
+101.072,
+"through",
+"c1c"
+],
+[
+101.072,
+101.272,
+"a",
+"c1c"
+],
+[
+101.272,
+101.492,
+"school",
+"c1c"
+],
+[
+101.492,
+101.752,
+"of",
+"c1c"
+],
+[
+101.752,
+102.072,
+"fish,",
+"c1c"
+],
+[
+102.312,
+102.792,
+"spinning",
+"c1c"
+],
+[
+102.792,
+103.052,
+"as",
+"c1c"
+],
+[
+103.052,
+103.232,
+"they",
+"c1c"
+],
+[
+103.232,
+103.552,
+"go.",
+"c1c"
+],
+[
+103.972,
+104.172,
+"They're",
+"c1c"
+],
+[
+104.172,
+104.332,
+"so",
+"c1c"
+],
+[
+104.332,
+104.712,
+"fast",
+"c1c"
+],
+[
+104.712,
+104.912,
+"they",
+"c1c"
+],
+[
+104.912,
+105.252,
+"fly",
+"c1c"
+],
+[
+105.252,
+105.592,
+"right",
+"c1c"
+],
+[
+105.592,
+105.832,
+"out",
+"c1c"
+],
+[
+105.832,
+105.952,
+"of",
+"c1c"
+],
+[
+105.952,
+106.052,
+"the",
+"c1c"
+],
+[
+106.052,
+106.332,
+"water.",
+"c1c"
+],
+[
+109.378,
+109.898,
+"Normally,",
+"p1a"
+],
+[
+110.178,
+110.238,
+"a",
+"p1a"
+],
+[
+110.238,
+110.658,
+"spinner",
+"p1a"
+],
+[
+110.658,
+110.918,
+"shark",
+"p1a"
+],
+[
+110.918,
+111.378,
+"moves",
+"p1a"
+],
+[
+111.378,
+111.578,
+"like",
+"p1a"
+],
+[
+111.578,
+111.778,
+"a",
+"p1a"
+],
+[
+111.778,
+112.018,
+"normal",
+"p1a"
+],
+[
+112.018,
+112.418,
+"pawn.",
+"p1a"
+],
+[
+112.928,
+113.088,
+"But",
+"p1b"
+],
+[
+113.088,
+113.188,
+"in",
+"p1b"
+],
+[
+113.188,
+113.328,
+"a",
+"p1b"
+],
+[
+113.328,
+113.608,
+"shark",
+"p1b"
+],
+[
+113.608,
+113.988,
+"attack,",
+"p1b"
+],
+[
+113.988,
+114.348,
+"it",
+"p1b"
+],
+[
+114.348,
+114.548,
+"can",
+"p1b"
+],
+[
+114.548,
+114.928,
+"leap.",
+"p1b"
+],
+[
+115.508,
+115.728,
+"One",
+"p1c"
+],
+[
+115.728,
+115.848,
+"or",
+"p1c"
+],
+[
+115.848,
+116.088,
+"two",
+"p1c"
+],
+[
+116.088,
+116.528,
+"squares",
+"p1c"
+],
+[
+116.528,
+116.788,
+"in",
+"p1c"
+],
+[
+116.788,
+117.108,
+"any",
+"p1c"
+],
+[
+117.108,
+117.608,
+"direction,",
+"p1c"
+],
+[
+117.988,
+118.188,
+"right",
+"p1c"
+],
+[
+118.188,
+118.408,
+"over",
+"p1c"
+],
+[
+118.408,
+118.908,
+"anything",
+"p1c"
+],
+[
+118.908,
+119.088,
+"in",
+"p1c"
+],
+[
+119.088,
+119.168,
+"the",
+"p1c"
+],
+[
+119.168,
+119.408,
+"way.",
+"p1c"
+],
+[
+120.858,
+121.478,
+"The",
+"g1a"
+],
+[
+121.478,
+121.798,
+"plan?",
+"g1a"
+],
+[
+122.278,
+122.418,
+"Wait",
+"g1a"
+],
+[
+122.418,
+122.618,
+"for",
+"g1a"
+],
+[
+122.618,
+122.758,
+"blood",
+"g1a"
+],
+[
+122.758,
+122.878,
+"in",
+"g1a"
+],
+[
+122.878,
+122.998,
+"the",
+"g1a"
+],
+[
+122.998,
+123.298,
+"water,",
+"g1a"
+],
+[
+123.778,
+123.858,
+"then",
+"g1b"
+],
+[
+123.858,
+124.138,
+"leap.",
+"g1b"
+],
+[
+125.088,
+126.188,
+"H3.",
+"g1c"
+],
+[
+126.448,
+127.188,
+"D6.",
+"g1c"
+],
+[
+127.608,
+128.288,
+"B4.",
+"g1c"
+],
+[
+128.648,
+128.828,
+"Knight",
+"g1c"
+],
+[
+128.828,
+129.808,
+"F6.",
+"g1c"
+],
+[
+130.228,
+130.328,
+"Now",
+"g1c"
+],
+[
+130.328,
+130.528,
+"look",
+"g1c"
+],
+[
+130.528,
+130.728,
+"at",
+"g1c"
+],
+[
+130.728,
+131.088,
+"this.",
+"g1c"
+],
+[
+131.728,
+132.068,
+"Shark",
+"g1d"
+],
+[
+132.068,
+132.488,
+"attack!",
+"g1d"
+],
+[
+132.908,
+133.028,
+"The",
+"g1d"
+],
+[
+133.028,
+133.348,
+"shark",
+"g1d"
+],
+[
+133.348,
+133.508,
+"on",
+"g1d"
+],
+[
+133.508,
+134.088,
+"B4",
+"g1d"
+],
+[
+134.088,
+134.448,
+"leaps",
+"g1d"
+],
+[
+134.448,
+134.748,
+"two",
+"g1d"
+],
+[
+134.748,
+135.328,
+"squares,",
+"g1d"
+],
+[
+135.668,
+135.908,
+"onto",
+"g1d"
+],
+[
+135.908,
+136.768,
+"D6!",
+"g1d"
+],
+[
+137.148,
+137.228,
+"But",
+"g1d"
+],
+[
+137.228,
+137.508,
+"C",
+"g1d"
+],
+[
+137.508,
+137.808,
+"takes",
+"g1d"
+],
+[
+137.808,
+138.528,
+"D6,",
+"g1d"
+],
+[
+138.828,
+138.888,
+"and",
+"g1d"
+],
+[
+138.888,
+139.148,
+"it's",
+"g1d"
+],
+[
+139.148,
+139.428,
+"gone.",
+"g1d"
+],
+[
+140.271,
+141.251,
+"C3.",
+"g1e"
+],
+[
+141.511,
+141.591,
+"The",
+"g1e"
+],
+[
+141.591,
+141.791,
+"queen",
+"g1e"
+],
+[
+141.791,
+142.011,
+"comes",
+"g1e"
+],
+[
+142.011,
+142.171,
+"out",
+"g1e"
+],
+[
+142.171,
+142.311,
+"to",
+"g1e"
+],
+[
+142.311,
+142.911,
+"A5.",
+"g1e"
+],
+[
+143.211,
+143.291,
+"My",
+"g1e"
+],
+[
+143.291,
+143.531,
+"king",
+"g1e"
+],
+[
+143.531,
+143.811,
+"steps",
+"g1e"
+],
+[
+143.811,
+143.971,
+"to",
+"g1e"
+],
+[
+143.971,
+144.471,
+"F1.",
+"g1e"
+],
+[
+144.771,
+145.411,
+"H5.",
+"g1e"
+],
+[
+145.631,
+145.691,
+"The",
+"g1e"
+],
+[
+145.691,
+145.951,
+"queen",
+"g1e"
+],
+[
+145.951,
+146.111,
+"is",
+"g1e"
+],
+[
+146.111,
+146.351,
+"two",
+"g1e"
+],
+[
+146.351,
+146.671,
+"squares",
+"g1e"
+],
+[
+146.671,
+146.871,
+"from",
+"g1e"
+],
+[
+146.871,
+147.031,
+"a",
+"g1e"
+],
+[
+147.031,
+147.351,
+"shark.",
+"g1e"
+],
+[
+147.931,
+148.211,
+"Shark",
+"g1f"
+],
+[
+148.211,
+148.571,
+"attack!",
+"g1f"
+],
+[
+148.991,
+149.051,
+"It",
+"g1f"
+],
+[
+149.051,
+149.331,
+"leaps",
+"g1f"
+],
+[
+149.331,
+149.631,
+"right",
+"g1f"
+],
+[
+149.631,
+149.891,
+"onto",
+"g1f"
+],
+[
+149.891,
+150.031,
+"the",
+"g1f"
+],
+[
+150.031,
+150.311,
+"queen!",
+"g1f"
+],
+[
+151.261,
+151.761,
+"Knight",
+"g1g"
+],
+[
+151.761,
+152.601,
+"A6.",
+"g1g"
+],
+[
+153.001,
+153.661,
+"F4.",
+"g1g"
+],
+[
+154.221,
+154.461,
+"Bishop",
+"g1g"
+],
+[
+154.461,
+155.181,
+"D7.",
+"g1g"
+],
+[
+155.661,
+156.261,
+"D3.",
+"g1g"
+],
+[
+156.801,
+156.961,
+"Rook",
+"g1g"
+],
+[
+156.961,
+157.961,
+"C8.",
+"g1g"
+],
+[
+158.461,
+158.601,
+"Shark",
+"g1h"
+],
+[
+158.601,
+158.921,
+"attack",
+"g1h"
+],
+[
+158.921,
+159.401,
+"again.",
+"g1h"
+],
+[
+159.761,
+159.881,
+"The",
+"g1h"
+],
+[
+159.881,
+160.181,
+"queen",
+"g1h"
+],
+[
+160.181,
+160.461,
+"eater",
+"g1h"
+],
+[
+160.461,
+160.801,
+"eats",
+"g1h"
+],
+[
+160.801,
+160.981,
+"the",
+"g1h"
+],
+[
+160.981,
+161.361,
+"knight.",
+"g1h"
+],
+[
+161.801,
+161.901,
+"But",
+"g1h"
+],
+[
+161.901,
+162.261,
+"B",
+"g1h"
+],
+[
+162.261,
+162.601,
+"takes",
+"g1h"
+],
+[
+162.601,
+163.281,
+"A6.",
+"g1h"
+],
+[
+164.301,
+164.821,
+"G4.",
+"g1i"
+],
+[
+164.821,
+164.951,
+"H",
+"g1i"
+],
+[
+164.951,
+165.081,
+"takes",
+"g1i"
+],
+[
+165.081,
+165.341,
+"G4.",
+"g1i"
+],
+[
+165.341,
+165.736,
+"H",
+"g1i"
+],
+[
+165.736,
+166.131,
+"takes",
+"g1i"
+],
+[
+166.131,
+166.701,
+"G4.",
+"g1i"
+],
+[
+166.981,
+167.141,
+"Knight",
+"g1i"
+],
+[
+167.141,
+167.641,
+"takes",
+"g1i"
+],
+[
+167.641,
+168.141,
+"G4.",
+"g1i"
+],
+[
+168.381,
+168.421,
+"I",
+"g1i"
+],
+[
+168.421,
+168.601,
+"only",
+"g1i"
+],
+[
+168.601,
+168.821,
+"have",
+"g1i"
+],
+[
+168.821,
+169.341,
+"pawns,",
+"g1i"
+],
+[
+169.341,
+169.541,
+"and",
+"g1i"
+],
+[
+169.541,
+170.061,
+"Stockfish",
+"g1i"
+],
+[
+170.061,
+170.301,
+"is",
+"g1i"
+],
+[
+170.301,
+170.521,
+"still",
+"g1i"
+],
+[
+170.521,
+170.781,
+"about",
+"g1i"
+],
+[
+170.781,
+171.121,
+"twelve",
+"g1i"
+],
+[
+171.121,
+171.381,
+"points",
+"g1i"
+],
+[
+171.381,
+171.781,
+"ahead.",
+"g1i"
+],
+[
+172.321,
+172.461,
+"One",
+"g1j"
+],
+[
+172.461,
+172.721,
+"last",
+"g1j"
+],
+[
+172.721,
+173.001,
+"shark",
+"g1j"
+],
+[
+173.001,
+173.421,
+"attack.",
+"g1j"
+],
+[
+173.761,
+173.861,
+"The",
+"g1j"
+],
+[
+173.861,
+174.121,
+"shark",
+"g1j"
+],
+[
+174.121,
+174.281,
+"on",
+"g1j"
+],
+[
+174.281,
+174.701,
+"E2",
+"g1j"
+],
+[
+174.701,
+175.041,
+"leaps",
+"g1j"
+],
+[
+175.041,
+175.301,
+"onto",
+"g1j"
+],
+[
+175.301,
+175.461,
+"the",
+"g1j"
+],
+[
+175.461,
+175.721,
+"knight.",
+"g1j"
+],
+[
+176.021,
+176.141,
+"But",
+"g1j"
+],
+[
+176.141,
+176.301,
+"look",
+"g1j"
+],
+[
+176.301,
+176.421,
+"at",
+"g1j"
+],
+[
+176.421,
+176.541,
+"my",
+"g1j"
+],
+[
+176.541,
+176.901,
+"king.",
+"g1j"
+],
+[
+177.161,
+177.341,
+"Rook",
+"g1j"
+],
+[
+177.341,
+178.001,
+"H2.",
+"g1j"
+],
+[
+178.221,
+178.701,
+"A3.",
+"g1j"
+],
+[
+178.981,
+179.141,
+"Rook",
+"g1j"
+],
+[
+179.141,
+179.741,
+"C1.",
+"g1j"
+],
+[
+179.981,
+180.401,
+"Checkmate.",
+"g1j"
+],
+[
+182.5,
+183.18,
+"Stage",
+"e1a"
+],
+[
+183.18,
+183.64,
+"one.",
+"e1a"
+],
+[
+183.9,
+184.4,
+"Failed.",
+"e1a"
+],
+[
+184.96,
+185.04,
+"The",
+"e1b"
+],
+[
+185.04,
+185.32,
+"spinner",
+"e1b"
+],
+[
+185.32,
+185.58,
+"sharks",
+"e1b"
+],
+[
+185.58,
+185.88,
+"ate",
+"e1b"
+],
+[
+185.88,
+186.06,
+"the",
+"e1b"
+],
+[
+186.06,
+186.34,
+"queen,",
+"e1b"
+],
+[
+186.5,
+186.66,
+"two",
+"e1b"
+],
+[
+186.66,
+186.92,
+"knights",
+"e1b"
+],
+[
+186.92,
+187.14,
+"and",
+"e1b"
+],
+[
+187.14,
+187.28,
+"two",
+"e1b"
+],
+[
+187.28,
+187.88,
+"pawns.",
+"e1b"
+],
+[
+188.04,
+188.1,
+"But",
+"e1b"
+],
+[
+188.1,
+188.22,
+"I",
+"e1b"
+],
+[
+188.22,
+188.48,
+"lost",
+"e1b"
+],
+[
+188.48,
+188.76,
+"four",
+"e1b"
+],
+[
+188.76,
+189.48,
+"pawns.",
+"e1b"
+],
+[
+189.99,
+190.09,
+"The",
+"e1c"
+],
+[
+190.09,
+190.43,
+"problem?",
+"e1c"
+],
+[
+190.83,
+190.97,
+"A",
+"e1c"
+],
+[
+190.97,
+191.29,
+"spinner",
+"e1c"
+],
+[
+191.29,
+191.51,
+"shark",
+"e1c"
+],
+[
+191.51,
+191.75,
+"only",
+"e1c"
+],
+[
+191.75,
+191.99,
+"gets",
+"e1c"
+],
+[
+191.99,
+192.33,
+"one",
+"e1c"
+],
+[
+192.33,
+192.55,
+"bite",
+"e1c"
+],
+[
+192.55,
+192.79,
+"per",
+"e1c"
+],
+[
+192.79,
+193.09,
+"leap.",
+"e1c"
+],
+[
+193.69,
+193.77,
+"I",
+"e1d"
+],
+[
+193.77,
+193.91,
+"need",
+"e1d"
+],
+[
+193.91,
+194.19,
+"something",
+"e1d"
+],
+[
+194.19,
+194.39,
+"that",
+"e1d"
+],
+[
+194.39,
+194.65,
+"bites",
+"e1d"
+],
+[
+194.65,
+194.97,
+"more.",
+"e1d"
+],
+[
+196.32,
+196.88,
+"Stage",
+"c2a"
+],
+[
+196.88,
+197.32,
+"two.",
+"c2a"
+],
+[
+197.74,
+197.86,
+"Look",
+"c2a"
+],
+[
+197.86,
+198.16,
+"around",
+"c2a"
+],
+[
+198.16,
+198.54,
+"you.",
+"c2a"
+],
+[
+199.15,
+199.23,
+"The",
+"c2b"
+],
+[
+199.23,
+199.91,
+"hammerheads!",
+"c2b"
+],
+[
+201.17,
+201.27,
+"A",
+"c2c"
+],
+[
+201.27,
+201.81,
+"hammerhead's",
+"c2c"
+],
+[
+201.81,
+202.05,
+"wide",
+"c2c"
+],
+[
+202.05,
+202.31,
+"head",
+"c2c"
+],
+[
+202.31,
+202.55,
+"puts",
+"c2c"
+],
+[
+202.55,
+202.69,
+"its",
+"c2c"
+],
+[
+202.69,
+203.05,
+"eyes",
+"c2c"
+],
+[
+203.05,
+203.41,
+"far",
+"c2c"
+],
+[
+203.41,
+203.93,
+"apart,",
+"c2c"
+],
+[
+203.93,
+204.33,
+"so",
+"c2c"
+],
+[
+204.33,
+204.45,
+"it",
+"c2c"
+],
+[
+204.45,
+204.61,
+"can",
+"c2c"
+],
+[
+204.61,
+204.81,
+"see",
+"c2c"
+],
+[
+204.81,
+205.15,
+"almost",
+"c2c"
+],
+[
+205.15,
+205.53,
+"all",
+"c2c"
+],
+[
+205.53,
+205.67,
+"the",
+"c2c"
+],
+[
+205.67,
+205.79,
+"way",
+"c2c"
+],
+[
+205.79,
+206.07,
+"around",
+"c2c"
+],
+[
+206.07,
+206.51,
+"itself.",
+"c2c"
+],
+[
+206.85,
+206.95,
+"You",
+"c2c"
+],
+[
+206.95,
+207.27,
+"can't",
+"c2c"
+],
+[
+207.27,
+207.49,
+"sneak",
+"c2c"
+],
+[
+207.49,
+207.69,
+"up",
+"c2c"
+],
+[
+207.69,
+207.81,
+"on",
+"c2c"
+],
+[
+207.81,
+207.99,
+"it.",
+"c2c"
+],
+[
+210.989,
+211.349,
+"The",
+"p2a"
+],
+[
+211.349,
+211.829,
+"hammerhead",
+"p2a"
+],
+[
+211.829,
+212.229,
+"moves",
+"p2a"
+],
+[
+212.229,
+212.369,
+"like",
+"p2a"
+],
+[
+212.369,
+212.589,
+"a",
+"p2a"
+],
+[
+212.589,
+212.849,
+"knight.",
+"p2a"
+],
+[
+213.369,
+213.469,
+"But",
+"p2b"
+],
+[
+213.469,
+213.569,
+"in",
+"p2b"
+],
+[
+213.569,
+213.729,
+"a",
+"p2b"
+],
+[
+213.729,
+213.929,
+"shark",
+"p2b"
+],
+[
+213.929,
+214.349,
+"attack,",
+"p2b"
+],
+[
+214.589,
+214.649,
+"it",
+"p2b"
+],
+[
+214.649,
+214.789,
+"can",
+"p2b"
+],
+[
+214.789,
+215.109,
+"chain",
+"p2b"
+],
+[
+215.109,
+215.449,
+"strike:",
+"p2b"
+],
+[
+216.009,
+216.309,
+"bite,",
+"p2c"
+],
+[
+216.709,
+216.989,
+"bite,",
+"p2c"
+],
+[
+217.389,
+217.689,
+"bite.",
+"p2c"
+],
+[
+218.149,
+218.229,
+"Up",
+"p2c"
+],
+[
+218.289,
+218.449,
+"to",
+"p2c"
+],
+[
+218.449,
+218.709,
+"three",
+"p2c"
+],
+[
+218.709,
+218.949,
+"knight",
+"p2c"
+],
+[
+218.949,
+219.269,
+"jumps",
+"p2c"
+],
+[
+219.269,
+219.449,
+"in",
+"p2c"
+],
+[
+219.449,
+219.689,
+"one",
+"p2c"
+],
+[
+219.689,
+220.089,
+"turn,",
+"p2c"
+],
+[
+220.329,
+220.529,
+"eating",
+"p2c"
+],
+[
+220.529,
+220.749,
+"on",
+"p2c"
+],
+[
+220.749,
+221.049,
+"every",
+"p2c"
+],
+[
+221.049,
+221.349,
+"one.",
+"p2c"
+],
+[
+222.799,
+223.139,
+"The",
+"g2a"
+],
+[
+223.139,
+223.619,
+"plan?",
+"g2a"
+],
+[
+224.159,
+224.359,
+"Swim",
+"g2a"
+],
+[
+224.359,
+224.499,
+"in",
+"g2a"
+],
+[
+224.499,
+224.819,
+"close,",
+"g2a"
+],
+[
+225.439,
+225.599,
+"and",
+"g2b"
+],
+[
+225.599,
+225.779,
+"chain",
+"g2b"
+],
+[
+225.779,
+226.199,
+"strike.",
+"g2b"
+],
+[
+227.149,
+227.629,
+"Knight",
+"g2c"
+],
+[
+227.629,
+228.329,
+"C3.",
+"g2c"
+],
+[
+228.609,
+228.729,
+"Knight",
+"g2c"
+],
+[
+228.729,
+229.609,
+"H6.",
+"g2c"
+],
+[
+229.969,
+230.029,
+"The",
+"g2c"
+],
+[
+230.029,
+230.529,
+"hammerhead",
+"g2c"
+],
+[
+230.529,
+230.949,
+"swims",
+"g2c"
+],
+[
+230.949,
+231.069,
+"to",
+"g2c"
+],
+[
+231.069,
+231.709,
+"D5.",
+"g2c"
+],
+[
+231.989,
+232.729,
+"C6.",
+"g2c"
+],
+[
+233.029,
+233.109,
+"And",
+"g2c"
+],
+[
+233.109,
+233.389,
+"now,",
+"g2c"
+],
+[
+233.669,
+233.829,
+"look",
+"g2c"
+],
+[
+233.829,
+233.989,
+"at",
+"g2c"
+],
+[
+233.989,
+234.249,
+"this.",
+"g2c"
+],
+[
+234.789,
+235.129,
+"Shark",
+"g2d"
+],
+[
+235.129,
+235.529,
+"attack!",
+"g2d"
+],
+[
+236.069,
+236.169,
+"It",
+"g2d"
+],
+[
+236.169,
+236.449,
+"bites",
+"g2d"
+],
+[
+236.449,
+237.069,
+"E7,",
+"g2d"
+],
+[
+237.229,
+237.749,
+"C6,",
+"g2d"
+],
+[
+237.929,
+238.049,
+"and",
+"g2d"
+],
+[
+238.049,
+238.169,
+"the",
+"g2d"
+],
+[
+238.169,
+238.469,
+"queen!",
+"g2d"
+],
+[
+238.989,
+239.149,
+"The",
+"g2d"
+],
+[
+239.149,
+239.329,
+"king",
+"g2d"
+],
+[
+239.329,
+239.689,
+"takes",
+"g2d"
+],
+[
+239.689,
+239.909,
+"it.",
+"g2d"
+],
+[
+240.859,
+241.239,
+"My",
+"g2e"
+],
+[
+241.239,
+241.419,
+"other",
+"g2e"
+],
+[
+241.419,
+241.939,
+"hammerhead",
+"g2e"
+],
+[
+241.939,
+242.239,
+"waits",
+"g2e"
+],
+[
+242.239,
+242.399,
+"on",
+"g2e"
+],
+[
+242.399,
+243.119,
+"H3.",
+"g2e"
+],
+[
+243.539,
+243.759,
+"Bishop",
+"g2e"
+],
+[
+243.759,
+244.499,
+"D6.",
+"g2e"
+],
+[
+244.979,
+245.039,
+"It",
+"g2e"
+],
+[
+245.039,
+245.539,
+"swims",
+"g2e"
+],
+[
+245.539,
+245.619,
+"to",
+"g2e"
+],
+[
+245.619,
+246.359,
+"G5.",
+"g2e"
+],
+[
+246.819,
+246.999,
+"Knight",
+"g2e"
+],
+[
+246.999,
+247.899,
+"C6.",
+"g2e"
+],
+[
+248.339,
+248.419,
+"And",
+"g2e"
+],
+[
+248.419,
+248.719,
+"look.",
+"g2e"
+],
+[
+249.359,
+249.679,
+"Shark",
+"g2f"
+],
+[
+249.679,
+250.139,
+"attack!",
+"g2f"
+],
+[
+250.519,
+251.119,
+"F7,",
+"g2f"
+],
+[
+251.319,
+251.359,
+"the",
+"g2f"
+],
+[
+251.359,
+251.779,
+"bishop,",
+"g2f"
+],
+[
+252.139,
+252.219,
+"and",
+"g2f"
+],
+[
+252.219,
+252.359,
+"the",
+"g2f"
+],
+[
+252.359,
+252.579,
+"other",
+"g2f"
+],
+[
+252.579,
+252.999,
+"bishop!",
+"g2f"
+],
+[
+253.439,
+253.579,
+"But",
+"g2f"
+],
+[
+253.579,
+253.679,
+"the",
+"g2f"
+],
+[
+253.679,
+253.919,
+"rook",
+"g2f"
+],
+[
+253.919,
+254.299,
+"takes",
+"g2f"
+],
+[
+254.299,
+254.519,
+"it.",
+"g2f"
+],
+[
+255.354,
+255.894,
+"Six",
+"g2g"
+],
+[
+255.894,
+256.194,
+"pieces",
+"g2g"
+],
+[
+256.194,
+256.554,
+"eaten,",
+"g2g"
+],
+[
+256.554,
+256.894,
+"and",
+"g2g"
+],
+[
+256.894,
+257.334,
+"Stockfish",
+"g2g"
+],
+[
+257.334,
+257.574,
+"is",
+"g2g"
+],
+[
+257.574,
+257.734,
+"still",
+"g2g"
+],
+[
+257.734,
+257.954,
+"about",
+"g2g"
+],
+[
+257.954,
+258.234,
+"nine",
+"g2g"
+],
+[
+258.234,
+258.474,
+"points",
+"g2g"
+],
+[
+258.474,
+258.874,
+"ahead.",
+"g2g"
+],
+[
+259.294,
+259.854,
+"G3.",
+"g2g"
+],
+[
+259.854,
+260.414,
+"Rook",
+"g2g"
+],
+[
+260.414,
+260.774,
+"E8.",
+"g2g"
+],
+[
+261.254,
+261.734,
+"B3.",
+"g2g"
+],
+[
+261.734,
+262.514,
+"Knight",
+"g2g"
+],
+[
+262.514,
+262.914,
+"B4.",
+"g2g"
+],
+[
+263.274,
+263.434,
+"Shark",
+"g2g"
+],
+[
+263.434,
+263.794,
+"attack,",
+"g2g"
+],
+[
+264.034,
+264.074,
+"but",
+"g2g"
+],
+[
+264.074,
+264.174,
+"I",
+"g2g"
+],
+[
+264.174,
+264.294,
+"have",
+"g2g"
+],
+[
+264.294,
+264.454,
+"no",
+"g2g"
+],
+[
+264.454,
+264.714,
+"sharks",
+"g2g"
+],
+[
+264.714,
+265.054,
+"left.",
+"g2g"
+],
+[
+265.434,
+265.974,
+"A4.",
+"g2g"
+],
+[
+265.974,
+266.419,
+"Rook",
+"g2g"
+],
+[
+266.419,
+266.864,
+"takes",
+"g2g"
+],
+[
+266.864,
+267.354,
+"C2.",
+"g2g"
+],
+[
+267.974,
+268.554,
+"E3.",
+"g2h"
+],
+[
+268.554,
+269.254,
+"Rook",
+"g2h"
+],
+[
+269.254,
+269.634,
+"E6.",
+"g2h"
+],
+[
+270.054,
+270.514,
+"F3.",
+"g2h"
+],
+[
+270.514,
+271.334,
+"Rook",
+"g2h"
+],
+[
+271.334,
+271.774,
+"D6.",
+"g2h"
+],
+[
+272.314,
+272.394,
+"Another",
+"g2h"
+],
+[
+272.394,
+272.694,
+"shark",
+"g2h"
+],
+[
+272.694,
+273.054,
+"attack,",
+"g2h"
+],
+[
+273.054,
+273.274,
+"with",
+"g2h"
+],
+[
+273.274,
+273.574,
+"nobody",
+"g2h"
+],
+[
+273.574,
+273.774,
+"to",
+"g2h"
+],
+[
+273.774,
+274.154,
+"attack.",
+"g2h"
+],
+[
+274.474,
+275.094,
+"D4.",
+"g2h"
+],
+[
+275.094,
+275.864,
+"Knight",
+"g2h"
+],
+[
+275.864,
+276.274,
+"F5.",
+"g2h"
+],
+[
+276.274,
+277.024,
+"King",
+"g2h"
+],
+[
+277.024,
+277.374,
+"D1.",
+"g2h"
+],
+[
+277.374,
+277.809,
+"Knight",
+"g2h"
+],
+[
+277.809,
+278.244,
+"takes",
+"g2h"
+],
+[
+278.244,
+278.714,
+"E3,",
+"g2h"
+],
+[
+278.714,
+279.169,
+"check.",
+"g2h"
+],
+[
+279.169,
+279.624,
+"King",
+"g2h"
+],
+[
+279.624,
+280.254,
+"E1.",
+"g2h"
+],
+[
+280.254,
+280.964,
+"Knight",
+"g2h"
+],
+[
+280.964,
+281.394,
+"D3.",
+"g2h"
+],
+[
+281.394,
+281.594,
+"Checkmate.",
+"g2h"
+],
+[
+283.494,
+284.074,
+"Stage",
+"e2a"
+],
+[
+284.074,
+284.534,
+"two.",
+"e2a"
+],
+[
+284.854,
+285.274,
+"Failed.",
+"e2a"
+],
+[
+285.934,
+286.114,
+"Six",
+"e2b"
+],
+[
+286.114,
+286.634,
+"pieces!",
+"e2b"
+],
+[
+287.054,
+287.234,
+"The",
+"e2b"
+],
+[
+287.234,
+287.614,
+"queen,",
+"e2b"
+],
+[
+287.974,
+288.174,
+"both",
+"e2b"
+],
+[
+288.174,
+288.594,
+"bishops",
+"e2b"
+],
+[
+288.934,
+289.134,
+"and",
+"e2b"
+],
+[
+289.134,
+289.334,
+"three",
+"e2b"
+],
+[
+289.334,
+290.094,
+"pawns.",
+"e2b"
+],
+[
+290.254,
+290.434,
+"But",
+"e2b"
+],
+[
+290.434,
+290.654,
+"both",
+"e2b"
+],
+[
+290.654,
+291.134,
+"hammerheads",
+"e2b"
+],
+[
+291.134,
+291.354,
+"got",
+"e2b"
+],
+[
+291.354,
+291.714,
+"eaten,",
+"e2b"
+],
+[
+291.934,
+292.174,
+"right",
+"e2b"
+],
+[
+292.174,
+292.434,
+"after",
+"e2b"
+],
+[
+292.434,
+292.574,
+"they",
+"e2b"
+],
+[
+292.574,
+292.894,
+"struck.",
+"e2b"
+],
+[
+293.644,
+293.764,
+"The",
+"e2c"
+],
+[
+293.764,
+294.084,
+"problem?",
+"e2c"
+],
+[
+294.424,
+294.624,
+"They",
+"e2c"
+],
+[
+294.624,
+294.824,
+"bite",
+"e2c"
+],
+[
+294.824,
+294.964,
+"a",
+"e2c"
+],
+[
+294.964,
+295.204,
+"lot,",
+"e2c"
+],
+[
+295.464,
+295.604,
+"but",
+"e2c"
+],
+[
+295.604,
+295.704,
+"they",
+"e2c"
+],
+[
+295.704,
+296.024,
+"can't",
+"e2c"
+],
+[
+296.024,
+296.284,
+"stop",
+"e2c"
+],
+[
+296.284,
+296.664,
+"anyone.",
+"e2c"
+],
+[
+297.324,
+297.424,
+"So",
+"e2d"
+],
+[
+297.424,
+297.844,
+"next,",
+"e2d"
+],
+[
+298.224,
+298.304,
+"a",
+"e2d"
+],
+[
+298.304,
+298.604,
+"shark",
+"e2d"
+],
+[
+298.604,
+298.804,
+"that",
+"e2d"
+],
+[
+298.804,
+299.144,
+"scares",
+"e2d"
+],
+[
+299.144,
+299.384,
+"the",
+"e2d"
+],
+[
+299.384,
+299.584,
+"enemy",
+"e2d"
+],
+[
+299.584,
+300.024,
+"stiff.",
+"e2d"
+],
+[
+301.374,
+301.994,
+"Stage",
+"c3a"
+],
+[
+301.994,
+302.414,
+"three.",
+"c3a"
+],
+[
+302.994,
+303.294,
+"Don't",
+"c3a"
+],
+[
+303.294,
+303.634,
+"move.",
+"c3a"
+],
+[
+304.304,
+304.364,
+"The",
+"c3b"
+],
+[
+304.364,
+304.564,
+"great",
+"c3b"
+],
+[
+304.564,
+304.944,
+"whites!",
+"c3b"
+],
+[
+306.264,
+306.524,
+"Great",
+"c3c"
+],
+[
+306.524,
+306.764,
+"whites",
+"c3c"
+],
+[
+306.764,
+306.944,
+"can",
+"c3c"
+],
+[
+306.944,
+307.184,
+"feel",
+"c3c"
+],
+[
+307.184,
+307.344,
+"the",
+"c3c"
+],
+[
+307.344,
+307.704,
+"tiny",
+"c3c"
+],
+[
+307.704,
+308.184,
+"electric",
+"c3c"
+],
+[
+308.184,
+308.604,
+"signals",
+"c3c"
+],
+[
+308.604,
+308.844,
+"that",
+"c3c"
+],
+[
+308.844,
+309.164,
+"every",
+"c3c"
+],
+[
+309.164,
+309.524,
+"living",
+"c3c"
+],
+[
+309.524,
+309.864,
+"animal",
+"c3c"
+],
+[
+309.864,
+310.144,
+"gives",
+"c3c"
+],
+[
+310.144,
+310.504,
+"off.",
+"c3c"
+],
+[
+310.924,
+311.004,
+"You",
+"c3c"
+],
+[
+311.004,
+311.164,
+"can",
+"c3c"
+],
+[
+311.164,
+311.444,
+"hide",
+"c3c"
+],
+[
+311.444,
+311.644,
+"from",
+"c3c"
+],
+[
+311.644,
+311.784,
+"its",
+"c3c"
+],
+[
+311.784,
+312.244,
+"eyes,",
+"c3c"
+],
+[
+312.664,
+312.924,
+"but",
+"c3c"
+],
+[
+312.924,
+313.084,
+"not",
+"c3c"
+],
+[
+313.084,
+313.304,
+"from",
+"c3c"
+],
+[
+313.304,
+313.584,
+"that.",
+"c3c"
+],
+[
+316.634,
+317.074,
+"The",
+"p3a"
+],
+[
+317.074,
+317.434,
+"great",
+"p3a"
+],
+[
+317.434,
+317.834,
+"white",
+"p3a"
+],
+[
+317.834,
+318.414,
+"moves",
+"p3a"
+],
+[
+318.414,
+318.694,
+"like",
+"p3a"
+],
+[
+318.694,
+318.994,
+"a",
+"p3a"
+],
+[
+318.994,
+319.274,
+"bishop.",
+"p3a"
+],
+[
+319.844,
+320.064,
+"But",
+"p3b"
+],
+[
+320.064,
+320.164,
+"in",
+"p3b"
+],
+[
+320.164,
+320.404,
+"a",
+"p3b"
+],
+[
+320.404,
+320.584,
+"shark",
+"p3b"
+],
+[
+320.584,
+321.024,
+"attack,",
+"p3b"
+],
+[
+321.344,
+321.504,
+"it",
+"p3b"
+],
+[
+321.504,
+321.804,
+"starts",
+"p3b"
+],
+[
+321.804,
+322.104,
+"to",
+"p3b"
+],
+[
+322.104,
+322.444,
+"circle.",
+"p3b"
+],
+[
+323.124,
+323.264,
+"The",
+"p3c"
+],
+[
+323.264,
+323.564,
+"first",
+"p3c"
+],
+[
+323.564,
+323.884,
+"enemy",
+"p3c"
+],
+[
+323.884,
+324.064,
+"it",
+"p3c"
+],
+[
+324.064,
+324.384,
+"sees",
+"p3c"
+],
+[
+324.384,
+324.604,
+"on",
+"p3c"
+],
+[
+324.604,
+324.944,
+"every",
+"p3c"
+],
+[
+324.944,
+325.504,
+"diagonal",
+"p3c"
+],
+[
+325.504,
+325.764,
+"is",
+"p3c"
+],
+[
+325.764,
+326.104,
+"too",
+"p3c"
+],
+[
+326.104,
+326.464,
+"scared",
+"p3c"
+],
+[
+326.464,
+326.684,
+"to",
+"p3c"
+],
+[
+326.684,
+327.004,
+"move,",
+"p3c"
+],
+[
+327.324,
+327.504,
+"for",
+"p3c"
+],
+[
+327.504,
+327.764,
+"two",
+"p3c"
+],
+[
+327.764,
+328.184,
+"moves.",
+"p3c"
+],
+[
+328.754,
+329.154,
+"Stockfish",
+"p3d"
+],
+[
+329.154,
+329.394,
+"wants",
+"p3d"
+],
+[
+329.394,
+329.574,
+"to",
+"p3d"
+],
+[
+329.574,
+329.734,
+"move",
+"p3d"
+],
+[
+329.734,
+329.874,
+"its",
+"p3d"
+],
+[
+329.874,
+330.254,
+"queen.",
+"p3d"
+],
+[
+330.654,
+330.774,
+"It",
+"p3d"
+],
+[
+330.774,
+331.254,
+"can't.",
+"p3d"
+],
+[
+331.534,
+331.854,
+"It's",
+"p3d"
+],
+[
+331.854,
+332.134,
+"frozen",
+"p3d"
+],
+[
+332.134,
+332.374,
+"in",
+"p3d"
+],
+[
+332.374,
+332.634,
+"fear.",
+"p3d"
+],
+[
+334.058,
+334.398,
+"The",
+"g3a"
+],
+[
+334.398,
+334.758,
+"plan?",
+"g3a"
+],
+[
+335.358,
+335.538,
+"Find",
+"g3a"
+],
+[
+335.538,
+335.698,
+"the",
+"g3a"
+],
+[
+335.698,
+335.838,
+"big",
+"g3a"
+],
+[
+335.838,
+336.278,
+"pieces,",
+"g3a"
+],
+[
+336.478,
+337.018,
+"and",
+"g3b"
+],
+[
+337.018,
+337.398,
+"circle",
+"g3b"
+],
+[
+337.398,
+337.638,
+"them.",
+"g3b"
+],
+[
+338.556,
+339.335,
+"B3.",
+"g3c"
+],
+[
+339.636,
+339.776,
+"Knight",
+"g3c"
+],
+[
+339.776,
+340.556,
+"C6.",
+"g3c"
+],
+[
+340.835,
+341.416,
+"C4.",
+"g3c"
+],
+[
+341.716,
+341.835,
+"Knight",
+"g3c"
+],
+[
+341.835,
+342.556,
+"F6.",
+"g3c"
+],
+[
+342.956,
+343.096,
+"Shark",
+"g3c"
+],
+[
+343.096,
+343.476,
+"attack,",
+"g3c"
+],
+[
+343.476,
+343.696,
+"but",
+"g3c"
+],
+[
+343.696,
+343.835,
+"my",
+"g3c"
+],
+[
+343.835,
+344.156,
+"great",
+"g3c"
+],
+[
+344.156,
+344.416,
+"whites",
+"g3c"
+],
+[
+344.416,
+344.596,
+"are",
+"g3c"
+],
+[
+344.596,
+344.816,
+"still",
+"g3c"
+],
+[
+344.816,
+344.936,
+"at",
+"g3c"
+],
+[
+344.936,
+345.335,
+"home.",
+"g3c"
+],
+[
+345.596,
+346.216,
+"H4.",
+"g3c"
+],
+[
+346.436,
+347.156,
+"D6.",
+"g3c"
+],
+[
+347.736,
+348.236,
+"F3.",
+"g3d"
+],
+[
+348.616,
+349.236,
+"H5.",
+"g3d"
+],
+[
+349.576,
+350.056,
+"A3.",
+"g3d"
+],
+[
+350.416,
+350.616,
+"Bishop",
+"g3d"
+],
+[
+350.616,
+351.356,
+"D7.",
+"g3d"
+],
+[
+351.796,
+351.916,
+"Another",
+"g3d"
+],
+[
+351.916,
+352.216,
+"shark",
+"g3d"
+],
+[
+352.216,
+352.556,
+"attack,",
+"g3d"
+],
+[
+352.556,
+352.796,
+"and",
+"g3d"
+],
+[
+352.796,
+353.076,
+"still",
+"g3d"
+],
+[
+353.076,
+353.396,
+"nothing",
+"g3d"
+],
+[
+353.396,
+353.576,
+"in",
+"g3d"
+],
+[
+353.576,
+353.956,
+"range.",
+"g3d"
+],
+[
+354.296,
+354.936,
+"B4.",
+"g3d"
+],
+[
+355.236,
+355.456,
+"Queen",
+"g3d"
+],
+[
+355.456,
+356.016,
+"C8.",
+"g3d"
+],
+[
+356.912,
+357.912,
+"E3.",
+"g3e"
+],
+[
+357.912,
+358.852,
+"A6.",
+"g3e"
+],
+[
+358.852,
+359.952,
+"G4.",
+"g3e"
+],
+[
+359.952,
+360.552,
+"H",
+"g3e"
+],
+[
+360.552,
+360.852,
+"takes",
+"g3e"
+],
+[
+360.852,
+361.572,
+"G4.",
+"g3e"
+],
+[
+361.572,
+362.192,
+"Shark",
+"g3e"
+],
+[
+362.192,
+362.532,
+"attack,",
+"g3e"
+],
+[
+362.532,
+362.912,
+"still",
+"g3e"
+],
+[
+362.912,
+363.312,
+"nothing.",
+"g3e"
+],
+[
+363.312,
+364.312,
+"B5.",
+"g3e"
+],
+[
+364.312,
+364.772,
+"G",
+"g3e"
+],
+[
+364.772,
+365.032,
+"takes",
+"g3e"
+],
+[
+365.032,
+365.632,
+"F3.",
+"g3e"
+],
+[
+365.632,
+366.172,
+"B",
+"g3e"
+],
+[
+366.172,
+366.412,
+"takes",
+"g3e"
+],
+[
+366.412,
+367.152,
+"C6,",
+"g3e"
+],
+[
+367.152,
+367.452,
+"a",
+"g3e"
+],
+[
+367.452,
+367.872,
+"knight!",
+"g3e"
+],
+[
+367.872,
+368.532,
+"Bishop",
+"g3e"
+],
+[
+368.532,
+368.832,
+"takes",
+"g3e"
+],
+[
+368.832,
+369.632,
+"C6.",
+"g3e"
+],
+[
+369.932,
+370.772,
+"D3.",
+"g3f"
+],
+[
+370.772,
+371.212,
+"Rook",
+"g3f"
+],
+[
+371.212,
+371.512,
+"takes",
+"g3f"
+],
+[
+371.512,
+372.252,
+"H4.",
+"g3f"
+],
+[
+372.252,
+372.832,
+"Shark",
+"g3f"
+],
+[
+372.832,
+373.212,
+"attack,",
+"g3f"
+],
+[
+373.212,
+373.392,
+"but",
+"g3f"
+],
+[
+373.392,
+373.512,
+"I",
+"g3f"
+],
+[
+373.512,
+373.672,
+"have",
+"g3f"
+],
+[
+373.672,
+373.852,
+"to",
+"g3f"
+],
+[
+373.852,
+374.212,
+"run.",
+"g3f"
+],
+[
+374.212,
+374.672,
+"King",
+"g3f"
+],
+[
+374.672,
+375.492,
+"D2.",
+"g3f"
+],
+[
+375.492,
+375.792,
+"Rook",
+"g3f"
+],
+[
+375.792,
+376.672,
+"H2,",
+"g3f"
+],
+[
+376.672,
+377.092,
+"check.",
+"g3f"
+],
+[
+377.092,
+377.712,
+"King",
+"g3f"
+],
+[
+377.712,
+378.352,
+"E1.",
+"g3f"
+],
+[
+378.352,
+379.152,
+"F2,",
+"g3f"
+],
+[
+379.152,
+379.852,
+"check.",
+"g3f"
+],
+[
+379.852,
+380.432,
+"King",
+"g3f"
+],
+[
+380.432,
+381.132,
+"E2.",
+"g3f"
+],
+[
+381.132,
+381.552,
+"Bishop",
+"g3f"
+],
+[
+381.552,
+382.192,
+"F3,",
+"g3f"
+],
+[
+382.192,
+382.408,
+"check.",
+"g3f"
+],
+[
+383.008,
+383.528,
+"Another",
+"g3g"
+],
+[
+383.528,
+383.828,
+"shark",
+"g3g"
+],
+[
+383.828,
+384.148,
+"attack,",
+"g3g"
+],
+[
+384.308,
+384.508,
+"still",
+"g3g"
+],
+[
+384.508,
+384.868,
+"running.",
+"g3g"
+],
+[
+385.148,
+385.328,
+"King",
+"g3g"
+],
+[
+385.328,
+385.908,
+"D2.",
+"g3g"
+],
+[
+386.188,
+386.748,
+"C5.",
+"g3g"
+],
+[
+386.848,
+387.428,
+"A4.",
+"g3g"
+],
+[
+387.608,
+387.728,
+"Knight",
+"g3g"
+],
+[
+387.728,
+388.348,
+"D7.",
+"g3g"
+],
+[
+388.728,
+389.048,
+"Finally,",
+"g3g"
+],
+[
+389.048,
+389.268,
+"a",
+"g3g"
+],
+[
+389.268,
+389.508,
+"great",
+"g3g"
+],
+[
+389.508,
+389.708,
+"white",
+"g3g"
+],
+[
+389.708,
+389.968,
+"comes",
+"g3g"
+],
+[
+389.968,
+390.248,
+"out,",
+"g3g"
+],
+[
+390.248,
+390.428,
+"to",
+"g3g"
+],
+[
+390.428,
+391.008,
+"E2.",
+"g3g"
+],
+[
+391.228,
+391.268,
+"And",
+"g3g"
+],
+[
+391.268,
+391.448,
+"the",
+"g3g"
+],
+[
+391.448,
+391.588,
+"pawn",
+"g3g"
+],
+[
+391.588,
+391.748,
+"on",
+"g3g"
+],
+[
+391.748,
+392.188,
+"F2",
+"g3g"
+],
+[
+392.188,
+392.528,
+"becomes",
+"g3g"
+],
+[
+392.528,
+392.688,
+"a",
+"g3g"
+],
+[
+392.688,
+392.828,
+"new",
+"g3g"
+],
+[
+392.828,
+393.228,
+"queen.",
+"g3g"
+],
+[
+393.808,
+393.988,
+"Shark",
+"g3h"
+],
+[
+393.988,
+394.468,
+"attack!",
+"g3h"
+],
+[
+394.768,
+394.868,
+"The",
+"g3h"
+],
+[
+394.868,
+395.188,
+"great",
+"g3h"
+],
+[
+395.188,
+395.388,
+"white",
+"g3h"
+],
+[
+395.388,
+395.828,
+"circles.",
+"g3h"
+],
+[
+396.188,
+396.348,
+"The",
+"g3h"
+],
+[
+396.348,
+396.608,
+"bishop",
+"g3h"
+],
+[
+396.608,
+396.808,
+"and",
+"g3h"
+],
+[
+396.808,
+396.928,
+"the",
+"g3h"
+],
+[
+396.928,
+397.088,
+"new",
+"g3h"
+],
+[
+397.088,
+397.328,
+"queen",
+"g3h"
+],
+[
+397.328,
+397.548,
+"are",
+"g3h"
+],
+[
+397.548,
+397.908,
+"frozen!",
+"g3h"
+],
+[
+398.698,
+398.898,
+"But",
+"g3i"
+],
+[
+398.898,
+399.038,
+"the",
+"g3i"
+],
+[
+399.038,
+399.238,
+"rook",
+"g3i"
+],
+[
+399.238,
+399.438,
+"was",
+"g3i"
+],
+[
+399.438,
+399.658,
+"not",
+"g3i"
+],
+[
+399.658,
+399.818,
+"in",
+"g3i"
+],
+[
+399.818,
+399.958,
+"its",
+"g3i"
+],
+[
+399.958,
+400.338,
+"line.",
+"g3i"
+],
+[
+400.578,
+400.878,
+"Rook",
+"g3i"
+],
+[
+400.878,
+401.098,
+"takes",
+"g3i"
+],
+[
+401.098,
+401.718,
+"E2,",
+"g3i"
+],
+[
+401.778,
+402.138,
+"check.",
+"g3i"
+],
+[
+402.418,
+402.618,
+"King",
+"g3i"
+],
+[
+402.618,
+403.278,
+"C3.",
+"g3i"
+],
+[
+403.538,
+403.738,
+"Queen",
+"g3i"
+],
+[
+403.738,
+404.418,
+"C6.",
+"g3i"
+],
+[
+404.678,
+404.838,
+"King",
+"g3i"
+],
+[
+404.838,
+405.418,
+"B3.",
+"g3i"
+],
+[
+405.698,
+405.938,
+"Queen",
+"g3i"
+],
+[
+405.938,
+406.598,
+"B6,",
+"g3i"
+],
+[
+406.858,
+407.178,
+"check.",
+"g3i"
+],
+[
+407.458,
+407.758,
+"Shark",
+"g3i"
+],
+[
+407.758,
+408.138,
+"attack,",
+"g3i"
+],
+[
+408.478,
+408.658,
+"nothing",
+"g3i"
+],
+[
+408.658,
+408.898,
+"in",
+"g3i"
+],
+[
+408.898,
+409.258,
+"range.",
+"g3i"
+],
+[
+409.578,
+409.738,
+"King",
+"g3i"
+],
+[
+409.738,
+410.358,
+"C3.",
+"g3i"
+],
+[
+410.678,
+410.758,
+"And",
+"g3i"
+],
+[
+410.758,
+410.918,
+"the",
+"g3i"
+],
+[
+410.918,
+411.218,
+"frozen",
+"g3i"
+],
+[
+411.218,
+411.518,
+"queen",
+"g3i"
+],
+[
+411.518,
+411.778,
+"wakes",
+"g3i"
+],
+[
+411.778,
+412.218,
+"up.",
+"g3i"
+],
+[
+412.418,
+412.698,
+"Queen",
+"g3i"
+],
+[
+412.698,
+413.018,
+"takes",
+"g3i"
+],
+[
+413.018,
+413.638,
+"C1.",
+"g3i"
+],
+[
+413.638,
+414.358,
+"Checkmate.",
+"g3i"
+],
+[
+416.475,
+417.155,
+"Stage",
+"e3a"
+],
+[
+417.155,
+417.635,
+"three.",
+"e3a"
+],
+[
+417.975,
+418.475,
+"Failed.",
+"e3a"
+],
+[
+419.055,
+419.135,
+"The",
+"e3b"
+],
+[
+419.135,
+419.455,
+"great",
+"e3b"
+],
+[
+419.455,
+419.815,
+"whites",
+"e3b"
+],
+[
+419.815,
+420.075,
+"ate",
+"e3b"
+],
+[
+420.075,
+420.535,
+"nothing.",
+"e3b"
+],
+[
+420.875,
+421.095,
+"A",
+"e3b"
+],
+[
+421.095,
+421.315,
+"pawn",
+"e3b"
+],
+[
+421.315,
+421.555,
+"ate",
+"e3b"
+],
+[
+421.555,
+421.755,
+"a",
+"e3b"
+],
+[
+421.755,
+421.975,
+"knight.",
+"e3b"
+],
+[
+422.375,
+422.455,
+"And",
+"e3b"
+],
+[
+422.455,
+422.615,
+"I",
+"e3b"
+],
+[
+422.615,
+422.895,
+"lost",
+"e3b"
+],
+[
+422.895,
+423.235,
+"both",
+"e3b"
+],
+[
+423.235,
+423.575,
+"great",
+"e3b"
+],
+[
+423.575,
+423.955,
+"whites.",
+"e3b"
+],
+[
+424.685,
+424.845,
+"The",
+"e3c"
+],
+[
+424.845,
+425.165,
+"problem?",
+"e3c"
+],
+[
+425.625,
+425.845,
+"Fear",
+"e3c"
+],
+[
+425.845,
+426.145,
+"only",
+"e3c"
+],
+[
+426.145,
+426.525,
+"works",
+"e3c"
+],
+[
+426.525,
+426.725,
+"if",
+"e3c"
+],
+[
+426.725,
+426.905,
+"the",
+"e3c"
+],
+[
+426.905,
+427.065,
+"big",
+"e3c"
+],
+[
+427.065,
+427.465,
+"pieces",
+"e3c"
+],
+[
+427.465,
+427.665,
+"are",
+"e3c"
+],
+[
+427.665,
+427.805,
+"in",
+"e3c"
+],
+[
+427.805,
+427.965,
+"its",
+"e3c"
+],
+[
+427.965,
+428.365,
+"line.",
+"e3c"
+],
+[
+428.665,
+428.765,
+"And",
+"e3c"
+],
+[
+428.765,
+428.865,
+"it",
+"e3c"
+],
+[
+428.865,
+429.065,
+"came",
+"e3c"
+],
+[
+429.065,
+429.345,
+"out",
+"e3c"
+],
+[
+429.345,
+429.585,
+"way",
+"e3c"
+],
+[
+429.585,
+429.805,
+"too",
+"e3c"
+],
+[
+429.805,
+430.125,
+"late.",
+"e3c"
+],
+[
+430.805,
+430.925,
+"I",
+"e3d"
+],
+[
+430.925,
+431.105,
+"need",
+"e3d"
+],
+[
+431.105,
+431.465,
+"something",
+"e3d"
+],
+[
+431.465,
+431.665,
+"that",
+"e3d"
+],
+[
+431.665,
+431.905,
+"eats",
+"e3d"
+],
+[
+431.905,
+432.105,
+"a",
+"e3d"
+],
+[
+432.105,
+432.285,
+"whole",
+"e3d"
+],
+[
+432.285,
+432.725,
+"line.",
+"e3d"
+],
+[
+434.099,
+434.539,
+"Quick",
+"s1"
+],
+[
+434.539,
+434.939,
+"break!",
+"s1"
+],
+[
+435.339,
+435.499,
+"Two",
+"s1"
+],
+[
+435.499,
+435.799,
+"sharks",
+"s1"
+],
+[
+435.799,
+435.979,
+"are",
+"s1"
+],
+[
+435.979,
+436.259,
+"still",
+"s1"
+],
+[
+436.259,
+436.579,
+"hiding",
+"s1"
+],
+[
+436.579,
+436.759,
+"in",
+"s1"
+],
+[
+436.759,
+436.819,
+"the",
+"s1"
+],
+[
+436.819,
+437.099,
+"deep,",
+"s1"
+],
+[
+437.099,
+437.419,
+"and",
+"s1"
+],
+[
+437.419,
+437.619,
+"one",
+"s1"
+],
+[
+437.619,
+437.719,
+"of",
+"s1"
+],
+[
+437.719,
+437.899,
+"them",
+"s1"
+],
+[
+437.899,
+438.079,
+"is",
+"s1"
+],
+[
+438.079,
+438.239,
+"the",
+"s1"
+],
+[
+438.239,
+438.799,
+"Megalodon.",
+"s1"
+],
+[
+439.339,
+439.559,
+"After",
+"s1"
+],
+[
+439.559,
+439.859,
+"that,",
+"s1"
+],
+[
+440.039,
+440.199,
+"it's",
+"s1"
+],
+[
+440.199,
+440.419,
+"all",
+"s1"
+],
+[
+440.419,
+440.579,
+"of",
+"s1"
+],
+[
+440.579,
+440.779,
+"them,",
+"s1"
+],
+[
+440.939,
+441.239,
+"against",
+"s1"
+],
+[
+441.239,
+441.539,
+"dry",
+"s1"
+],
+[
+441.539,
+441.939,
+"land.",
+"s1"
+],
+[
+442.589,
+442.669,
+"If",
+"s2"
+],
+[
+442.669,
+442.789,
+"you",
+"s2"
+],
+[
+442.789,
+442.929,
+"want",
+"s2"
+],
+[
+442.929,
+442.989,
+"to",
+"s2"
+],
+[
+442.989,
+443.149,
+"see",
+"s2"
+],
+[
+443.149,
+443.429,
+"that,",
+"s2"
+],
+[
+443.589,
+443.729,
+"hit",
+"s2"
+],
+[
+443.729,
+444.189,
+"subscribe.",
+"s2"
+],
+[
+444.649,
+444.909,
+"It's",
+"s2"
+],
+[
+444.909,
+445.089,
+"free,",
+"s2"
+],
+[
+445.089,
+445.589,
+"and",
+"s2"
+],
+[
+445.589,
+445.689,
+"it",
+"s2"
+],
+[
+445.689,
+445.909,
+"only",
+"s2"
+],
+[
+445.909,
+446.209,
+"bites",
+"s2"
+],
+[
+446.209,
+446.489,
+"during",
+"s2"
+],
+[
+446.489,
+446.629,
+"a",
+"s2"
+],
+[
+446.629,
+446.809,
+"shark",
+"s2"
+],
+[
+446.809,
+447.149,
+"attack.",
+"s2"
+],
+[
+448.499,
+449.219,
+"Stage",
+"c4a"
+],
+[
+449.219,
+449.699,
+"four.",
+"c4a"
+],
+[
+450.139,
+450.359,
+"Don't",
+"c4a"
+],
+[
+450.359,
+450.579,
+"stand",
+"c4a"
+],
+[
+450.579,
+450.739,
+"in",
+"c4a"
+],
+[
+450.739,
+450.879,
+"a",
+"c4a"
+],
+[
+450.879,
+451.219,
+"line.",
+"c4a"
+],
+[
+451.869,
+451.949,
+"The",
+"c4b"
+],
+[
+451.949,
+452.329,
+"tiger",
+"c4b"
+],
+[
+452.329,
+452.809,
+"sharks!",
+"c4b"
+],
+[
+454.049,
+454.289,
+"Tiger",
+"c4c"
+],
+[
+454.289,
+454.589,
+"sharks",
+"c4c"
+],
+[
+454.589,
+454.809,
+"eat",
+"c4c"
+],
+[
+454.809,
+455.129,
+"almost",
+"c4c"
+],
+[
+455.129,
+455.749,
+"anything.",
+"c4c"
+],
+[
+456.169,
+456.509,
+"Scientists",
+"c4c"
+],
+[
+456.509,
+456.769,
+"have",
+"c4c"
+],
+[
+456.769,
+457.009,
+"found",
+"c4c"
+],
+[
+457.009,
+457.569,
+"tires,",
+"c4c"
+],
+[
+457.889,
+458.169,
+"license",
+"c4c"
+],
+[
+458.169,
+458.429,
+"plates",
+"c4c"
+],
+[
+458.429,
+458.669,
+"and",
+"c4c"
+],
+[
+458.669,
+459.109,
+"cans",
+"c4c"
+],
+[
+459.109,
+459.569,
+"inside",
+"c4c"
+],
+[
+459.569,
+459.829,
+"their",
+"c4c"
+],
+[
+459.829,
+460.469,
+"stomachs.",
+"c4c"
+],
+[
+463.411,
+463.791,
+"The",
+"p4a"
+],
+[
+463.791,
+464.131,
+"tiger",
+"p4a"
+],
+[
+464.131,
+464.431,
+"shark",
+"p4a"
+],
+[
+464.431,
+464.831,
+"moves",
+"p4a"
+],
+[
+464.831,
+465.051,
+"like",
+"p4a"
+],
+[
+465.051,
+465.311,
+"a",
+"p4a"
+],
+[
+465.311,
+465.531,
+"rook.",
+"p4a"
+],
+[
+466.061,
+466.161,
+"But",
+"p4b"
+],
+[
+466.161,
+466.261,
+"in",
+"p4b"
+],
+[
+466.261,
+466.421,
+"a",
+"p4b"
+],
+[
+466.421,
+466.641,
+"shark",
+"p4b"
+],
+[
+466.641,
+467.081,
+"attack,",
+"p4b"
+],
+[
+467.381,
+467.501,
+"it",
+"p4b"
+],
+[
+467.501,
+467.641,
+"can",
+"p4b"
+],
+[
+467.641,
+468.261,
+"torpedo:",
+"p4b"
+],
+[
+468.781,
+469.061,
+"full",
+"p4c"
+],
+[
+469.061,
+469.421,
+"speed",
+"p4c"
+],
+[
+469.421,
+469.581,
+"in",
+"p4c"
+],
+[
+469.581,
+469.761,
+"a",
+"p4c"
+],
+[
+469.761,
+469.961,
+"straight",
+"p4c"
+],
+[
+469.961,
+470.401,
+"line,",
+"p4c"
+],
+[
+470.741,
+470.761,
+"and",
+"p4c"
+],
+[
+470.761,
+470.881,
+"it",
+"p4c"
+],
+[
+470.881,
+471.121,
+"eats",
+"p4c"
+],
+[
+471.121,
+471.461,
+"every",
+"p4c"
+],
+[
+471.461,
+471.781,
+"enemy",
+"p4c"
+],
+[
+471.781,
+471.921,
+"in",
+"p4c"
+],
+[
+471.921,
+472.001,
+"the",
+"p4c"
+],
+[
+472.001,
+472.261,
+"way.",
+"p4c"
+],
+[
+473.664,
+474.164,
+"The",
+"g4a"
+],
+[
+474.164,
+474.484,
+"plan?",
+"g4a"
+],
+[
+474.864,
+475.024,
+"Find",
+"g4a"
+],
+[
+475.024,
+475.204,
+"an",
+"g4a"
+],
+[
+475.204,
+475.484,
+"open",
+"g4a"
+],
+[
+475.484,
+475.864,
+"line,",
+"g4a"
+],
+[
+476.284,
+476.444,
+"then",
+"g4b"
+],
+[
+476.444,
+476.804,
+"torpedo.",
+"g4b"
+],
+[
+477.754,
+478.634,
+"A4.",
+"g4c"
+],
+[
+478.894,
+479.074,
+"Knight",
+"g4c"
+],
+[
+479.074,
+479.874,
+"C6.",
+"g4c"
+],
+[
+480.154,
+480.234,
+"I",
+"g4c"
+],
+[
+480.234,
+480.694,
+"castle.",
+"g4c"
+],
+[
+481.134,
+481.754,
+"A5.",
+"g4c"
+],
+[
+482.134,
+482.274,
+"Shark",
+"g4c"
+],
+[
+482.274,
+482.674,
+"attack,",
+"g4c"
+],
+[
+482.674,
+482.874,
+"but",
+"g4c"
+],
+[
+482.874,
+483.074,
+"no",
+"g4c"
+],
+[
+483.074,
+483.374,
+"open",
+"g4c"
+],
+[
+483.374,
+483.654,
+"line",
+"g4c"
+],
+[
+483.654,
+484.014,
+"yet.",
+"g4c"
+],
+[
+484.314,
+484.894,
+"B3.",
+"g4c"
+],
+[
+485.194,
+485.354,
+"Knight",
+"g4c"
+],
+[
+485.354,
+486.114,
+"H6.",
+"g4c"
+],
+[
+486.754,
+486.874,
+"A",
+"g4d"
+],
+[
+486.874,
+487.214,
+"tiger",
+"g4d"
+],
+[
+487.214,
+487.494,
+"shark",
+"g4d"
+],
+[
+487.494,
+487.894,
+"slides",
+"g4d"
+],
+[
+487.894,
+488.054,
+"to",
+"g4d"
+],
+[
+488.054,
+488.554,
+"D1.",
+"g4d"
+],
+[
+488.874,
+489.534,
+"B6.",
+"g4d"
+],
+[
+489.874,
+489.954,
+"The",
+"g4d"
+],
+[
+489.954,
+490.154,
+"other",
+"g4d"
+],
+[
+490.154,
+490.314,
+"one",
+"g4d"
+],
+[
+490.314,
+490.434,
+"to",
+"g4d"
+],
+[
+490.434,
+491.054,
+"B1.",
+"g4d"
+],
+[
+491.354,
+491.574,
+"Bishop",
+"g4d"
+],
+[
+491.574,
+492.214,
+"B7.",
+"g4d"
+],
+[
+492.574,
+492.774,
+"Shark",
+"g4d"
+],
+[
+492.774,
+493.134,
+"attack,",
+"g4d"
+],
+[
+493.454,
+493.614,
+"still",
+"g4d"
+],
+[
+493.614,
+493.814,
+"no",
+"g4d"
+],
+[
+493.814,
+494.154,
+"line.",
+"g4d"
+],
+[
+494.414,
+494.994,
+"F4.",
+"g4d"
+],
+[
+495.314,
+496.214,
+"F6.",
+"g4d"
+],
+[
+496.842,
+497.822,
+"E3.",
+"g4e"
+],
+[
+498.082,
+498.202,
+"The",
+"g4e"
+],
+[
+498.202,
+498.482,
+"queen",
+"g4e"
+],
+[
+498.482,
+498.942,
+"hides",
+"g4e"
+],
+[
+498.942,
+499.102,
+"on",
+"g4e"
+],
+[
+499.102,
+499.702,
+"B8.",
+"g4e"
+],
+[
+500.002,
+500.682,
+"B4.",
+"g4e"
+],
+[
+501.062,
+501.242,
+"A",
+"g4e"
+],
+[
+501.242,
+501.562,
+"takes",
+"g4e"
+],
+[
+501.562,
+502.302,
+"B4.",
+"g4e"
+],
+[
+502.682,
+502.802,
+"And",
+"g4e"
+],
+[
+502.802,
+503.142,
+"now,",
+"g4e"
+],
+[
+503.462,
+503.582,
+"look",
+"g4e"
+],
+[
+503.582,
+503.782,
+"up",
+"g4e"
+],
+[
+503.782,
+503.982,
+"that",
+"g4e"
+],
+[
+503.982,
+504.342,
+"line.",
+"g4e"
+],
+[
+504.962,
+505.222,
+"Shark",
+"g4f"
+],
+[
+505.222,
+505.642,
+"attack!",
+"g4f"
+],
+[
+506.322,
+506.382,
+"The",
+"g4f"
+],
+[
+506.382,
+506.682,
+"tiger",
+"g4f"
+],
+[
+506.682,
+506.982,
+"shark",
+"g4f"
+],
+[
+506.982,
+507.782,
+"torpedoes.",
+"g4f"
+],
+[
+508.102,
+508.762,
+"B4,",
+"g4f"
+],
+[
+509.062,
+509.602,
+"B6,",
+"g4f"
+],
+[
+509.902,
+510.062,
+"the",
+"g4f"
+],
+[
+510.062,
+510.402,
+"bishop,",
+"g4f"
+],
+[
+510.402,
+510.762,
+"and",
+"g4f"
+],
+[
+510.762,
+510.882,
+"the",
+"g4f"
+],
+[
+510.882,
+511.242,
+"queen!",
+"g4f"
+],
+[
+511.762,
+512.122,
+"Four",
+"g4f"
+],
+[
+512.122,
+512.302,
+"in",
+"g4f"
+],
+[
+512.302,
+512.622,
+"one",
+"g4f"
+],
+[
+512.622,
+512.982,
+"run!",
+"g4f"
+],
+[
+513.462,
+513.602,
+"But",
+"g4f"
+],
+[
+513.602,
+513.722,
+"the",
+"g4f"
+],
+[
+513.722,
+513.922,
+"rook",
+"g4f"
+],
+[
+513.922,
+514.282,
+"takes",
+"g4f"
+],
+[
+514.282,
+514.542,
+"it.",
+"g4f"
+],
+[
+515.492,
+516.552,
+"F5.",
+"g4g"
+],
+[
+516.772,
+516.992,
+"Knight",
+"g4g"
+],
+[
+516.992,
+517.292,
+"takes",
+"g4g"
+],
+[
+517.292,
+518.152,
+"F5.",
+"g4g"
+],
+[
+518.352,
+519.052,
+"C3.",
+"g4g"
+],
+[
+519.412,
+520.032,
+"E6.",
+"g4g"
+],
+[
+520.412,
+520.592,
+"Shark",
+"g4g"
+],
+[
+520.592,
+520.952,
+"attack,",
+"g4g"
+],
+[
+521.252,
+521.352,
+"no",
+"g4g"
+],
+[
+521.352,
+521.652,
+"line",
+"g4g"
+],
+[
+521.652,
+521.992,
+"yet,",
+"g4g"
+],
+[
+522.232,
+522.292,
+"so",
+"g4g"
+],
+[
+522.292,
+522.432,
+"my",
+"g4g"
+],
+[
+522.432,
+522.752,
+"last",
+"g4g"
+],
+[
+522.752,
+523.072,
+"tiger",
+"g4g"
+],
+[
+523.072,
+523.332,
+"shark",
+"g4g"
+],
+[
+523.332,
+523.672,
+"lines",
+"g4g"
+],
+[
+523.672,
+523.872,
+"up",
+"g4g"
+],
+[
+523.872,
+524.012,
+"on",
+"g4g"
+],
+[
+524.012,
+524.592,
+"E1.",
+"g4g"
+],
+[
+524.892,
+525.152,
+"Knight",
+"g4g"
+],
+[
+525.152,
+525.972,
+"E5.",
+"g4g"
+],
+[
+526.272,
+526.452,
+"King",
+"g4g"
+],
+[
+526.452,
+527.072,
+"H1.",
+"g4g"
+],
+[
+527.532,
+527.672,
+"Knight",
+"g4g"
+],
+[
+527.672,
+528.372,
+"C4.",
+"g4g"
+],
+[
+528.752,
+529.312,
+"D4.",
+"g4g"
+],
+[
+529.712,
+529.912,
+"Knight",
+"g4g"
+],
+[
+529.912,
+530.172,
+"takes",
+"g4g"
+],
+[
+530.172,
+530.792,
+"E3.",
+"g4g"
+],
+[
+531.092,
+531.232,
+"And",
+"g4g"
+],
+[
+531.232,
+531.472,
+"look.",
+"g4g"
+],
+[
+532.192,
+532.412,
+"Shark",
+"g4h"
+],
+[
+532.412,
+532.792,
+"attack!",
+"g4h"
+],
+[
+533.252,
+533.352,
+"The",
+"g4h"
+],
+[
+533.352,
+533.712,
+"knight,",
+"g4h"
+],
+[
+534.132,
+534.752,
+"E6!",
+"g4h"
+],
+[
+535.192,
+535.272,
+"But",
+"g4h"
+],
+[
+535.272,
+535.572,
+"D",
+"g4h"
+],
+[
+535.572,
+535.872,
+"takes",
+"g4h"
+],
+[
+535.872,
+536.572,
+"E6.",
+"g4h"
+],
+[
+536.972,
+537.092,
+"And",
+"g4h"
+],
+[
+537.092,
+537.612,
+"Stockfish",
+"g4h"
+],
+[
+537.612,
+537.852,
+"is",
+"g4h"
+],
+[
+537.852,
+538.032,
+"still",
+"g4h"
+],
+[
+538.032,
+538.292,
+"about",
+"g4h"
+],
+[
+538.292,
+538.572,
+"ten",
+"g4h"
+],
+[
+538.572,
+538.812,
+"points",
+"g4h"
+],
+[
+538.812,
+539.212,
+"ahead.",
+"g4h"
+],
+[
+540.118,
+540.918,
+"G3.",
+"g4i"
+],
+[
+540.918,
+541.238,
+"Rook",
+"g4i"
+],
+[
+541.238,
+541.958,
+"G8.",
+"g4i"
+],
+[
+541.958,
+542.998,
+"H3.",
+"g4i"
+],
+[
+542.998,
+543.238,
+"Rook",
+"g4i"
+],
+[
+543.238,
+543.978,
+"B2.",
+"g4i"
+],
+[
+543.978,
+544.478,
+"Shark",
+"g4i"
+],
+[
+544.478,
+544.998,
+"attack,",
+"g4i"
+],
+[
+544.998,
+545.238,
+"with",
+"g4i"
+],
+[
+545.238,
+545.458,
+"no",
+"g4i"
+],
+[
+545.458,
+545.978,
+"sharks.",
+"g4i"
+],
+[
+545.978,
+546.978,
+"H4.",
+"g4i"
+],
+[
+546.978,
+547.498,
+"Bishop",
+"g4i"
+],
+[
+547.498,
+548.358,
+"D6.",
+"g4i"
+],
+[
+548.658,
+549.738,
+"H5.",
+"g4j"
+],
+[
+549.738,
+550.098,
+"Knight",
+"g4j"
+],
+[
+550.098,
+550.958,
+"E3.",
+"g4j"
+],
+[
+550.958,
+551.898,
+"G4.",
+"g4j"
+],
+[
+551.898,
+552.198,
+"Rook",
+"g4j"
+],
+[
+552.198,
+552.978,
+"B1.",
+"g4j"
+],
+[
+552.978,
+553.678,
+"Checkmate.",
+"g4j"
+],
+[
+555.928,
+556.728,
+"Stage",
+"e4a"
+],
+[
+556.728,
+557.168,
+"four.",
+"e4a"
+],
+[
+557.548,
+557.948,
+"Failed.",
+"e4a"
+],
+[
+558.618,
+558.738,
+"The",
+"e4b"
+],
+[
+558.738,
+558.978,
+"tiger",
+"e4b"
+],
+[
+558.978,
+559.338,
+"sharks",
+"e4b"
+],
+[
+559.338,
+559.658,
+"ate",
+"e4b"
+],
+[
+559.658,
+559.958,
+"six",
+"e4b"
+],
+[
+559.958,
+560.458,
+"pieces,",
+"e4b"
+],
+[
+560.598,
+560.938,
+"including",
+"e4b"
+],
+[
+560.938,
+561.178,
+"the",
+"e4b"
+],
+[
+561.178,
+561.438,
+"queen.",
+"e4b"
+],
+[
+561.818,
+562.098,
+"But",
+"e4b"
+],
+[
+562.098,
+562.358,
+"both",
+"e4b"
+],
+[
+562.358,
+562.498,
+"of",
+"e4b"
+],
+[
+562.498,
+562.638,
+"them",
+"e4b"
+],
+[
+562.638,
+562.818,
+"got",
+"e4b"
+],
+[
+562.818,
+563.218,
+"caught.",
+"e4b"
+],
+[
+563.988,
+564.108,
+"The",
+"e4c"
+],
+[
+564.108,
+564.408,
+"problem?",
+"e4c"
+],
+[
+564.828,
+565.068,
+"Every",
+"e4c"
+],
+[
+565.068,
+565.288,
+"time",
+"e4c"
+],
+[
+565.288,
+565.448,
+"they",
+"e4c"
+],
+[
+565.448,
+565.768,
+"eat,",
+"e4c"
+],
+[
+566.208,
+566.588,
+"Stockfish",
+"e4c"
+],
+[
+566.588,
+566.868,
+"eats",
+"e4c"
+],
+[
+566.868,
+567.028,
+"them",
+"e4c"
+],
+[
+567.028,
+567.248,
+"right",
+"e4c"
+],
+[
+567.248,
+567.648,
+"back.",
+"e4c"
+],
+[
+568.308,
+568.448,
+"I",
+"e4d"
+],
+[
+568.448,
+568.628,
+"need",
+"e4d"
+],
+[
+568.628,
+568.928,
+"pieces",
+"e4d"
+],
+[
+568.928,
+569.148,
+"that",
+"e4d"
+],
+[
+569.148,
+569.468,
+"can't",
+"e4d"
+],
+[
+569.468,
+569.608,
+"be",
+"e4d"
+],
+[
+569.608,
+569.808,
+"eaten",
+"e4d"
+],
+[
+569.808,
+570.188,
+"back,",
+"e4d"
+],
+[
+570.508,
+570.728,
+"because",
+"e4d"
+],
+[
+570.728,
+570.908,
+"they",
+"e4d"
+],
+[
+570.908,
+571.108,
+"work",
+"e4d"
+],
+[
+571.108,
+571.308,
+"for",
+"e4d"
+],
+[
+571.308,
+571.448,
+"me",
+"e4d"
+],
+[
+571.448,
+571.748,
+"now.",
+"e4d"
+],
+[
+573.098,
+573.798,
+"Stage",
+"c5a"
+],
+[
+573.798,
+574.418,
+"five.",
+"c5a"
+],
+[
+574.778,
+574.898,
+"The",
+"c5a"
+],
+[
+574.898,
+575.358,
+"boss.",
+"c5a"
+],
+[
+576.028,
+576.108,
+"The",
+"c5b"
+],
+[
+576.108,
+576.788,
+"Megalodon!",
+"c5b"
+],
+[
+577.988,
+578.088,
+"The",
+"c5c"
+],
+[
+578.088,
+578.688,
+"Megalodon",
+"c5c"
+],
+[
+578.688,
+578.888,
+"was",
+"c5c"
+],
+[
+578.888,
+579.288,
+"real.",
+"c5c"
+],
+[
+579.708,
+579.808,
+"It",
+"c5c"
+],
+[
+579.808,
+580.068,
+"lived",
+"c5c"
+],
+[
+580.068,
+580.468,
+"millions",
+"c5c"
+],
+[
+580.468,
+580.668,
+"of",
+"c5c"
+],
+[
+580.668,
+580.868,
+"years",
+"c5c"
+],
+[
+580.868,
+581.248,
+"ago,",
+"c5c"
+],
+[
+581.448,
+581.528,
+"it",
+"c5c"
+],
+[
+581.528,
+581.688,
+"was",
+"c5c"
+],
+[
+581.688,
+581.848,
+"up",
+"c5c"
+],
+[
+581.848,
+582.048,
+"to",
+"c5c"
+],
+[
+582.048,
+582.268,
+"about",
+"c5c"
+],
+[
+582.268,
+582.768,
+"eighteen",
+"c5c"
+],
+[
+582.768,
+583.068,
+"meters",
+"c5c"
+],
+[
+583.068,
+583.548,
+"long,",
+"c5c"
+],
+[
+583.548,
+583.928,
+"and",
+"c5c"
+],
+[
+583.928,
+584.088,
+"its",
+"c5c"
+],
+[
+584.088,
+584.388,
+"teeth",
+"c5c"
+],
+[
+584.388,
+584.588,
+"were",
+"c5c"
+],
+[
+584.588,
+584.708,
+"as",
+"c5c"
+],
+[
+584.708,
+584.988,
+"big",
+"c5c"
+],
+[
+584.988,
+585.128,
+"as",
+"c5c"
+],
+[
+585.128,
+585.268,
+"your",
+"c5c"
+],
+[
+585.268,
+585.708,
+"hand.",
+"c5c"
+],
+[
+586.538,
+586.678,
+"And",
+"c5d"
+],
+[
+586.678,
+586.818,
+"from",
+"c5d"
+],
+[
+586.818,
+587.078,
+"now",
+"c5d"
+],
+[
+587.078,
+587.418,
+"on,",
+"c5d"
+],
+[
+587.658,
+587.738,
+"it",
+"c5d"
+],
+[
+587.738,
+587.958,
+"gets",
+"c5d"
+],
+[
+587.958,
+588.358,
+"worse.",
+"c5d"
+],
+[
+588.858,
+588.998,
+"A",
+"c5d"
+],
+[
+588.998,
+589.258,
+"shark",
+"c5d"
+],
+[
+589.258,
+589.598,
+"attack",
+"c5d"
+],
+[
+589.598,
+589.898,
+"comes",
+"c5d"
+],
+[
+589.898,
+590.258,
+"every",
+"c5d"
+],
+[
+590.258,
+590.478,
+"other",
+"c5d"
+],
+[
+590.478,
+590.838,
+"move.",
+"c5d"
+],
+[
+593.849,
+594.469,
+"The",
+"p5a"
+],
+[
+594.469,
+595.069,
+"Megalodon",
+"p5a"
+],
+[
+595.069,
+595.489,
+"moves",
+"p5a"
+],
+[
+595.489,
+595.729,
+"like",
+"p5a"
+],
+[
+595.729,
+595.969,
+"a",
+"p5a"
+],
+[
+595.969,
+596.209,
+"queen.",
+"p5a"
+],
+[
+596.449,
+596.749,
+"But",
+"p5a"
+],
+[
+596.749,
+596.849,
+"in",
+"p5a"
+],
+[
+596.849,
+597.069,
+"a",
+"p5a"
+],
+[
+597.069,
+597.229,
+"shark",
+"p5a"
+],
+[
+597.229,
+597.629,
+"attack,",
+"p5a"
+],
+[
+597.629,
+598.029,
+"it",
+"p5a"
+],
+[
+598.029,
+598.189,
+"can",
+"p5a"
+],
+[
+598.189,
+598.529,
+"bite.",
+"p5a"
+],
+[
+599.249,
+599.529,
+"Whatever",
+"p5b"
+],
+[
+599.529,
+599.729,
+"it",
+"p5b"
+],
+[
+599.729,
+600.049,
+"bites",
+"p5b"
+],
+[
+600.049,
+600.409,
+"joins",
+"p5b"
+],
+[
+600.409,
+600.649,
+"my",
+"p5b"
+],
+[
+600.649,
+601.089,
+"side,",
+"p5b"
+],
+[
+601.249,
+601.469,
+"as",
+"p5b"
+],
+[
+601.469,
+601.689,
+"a",
+"p5b"
+],
+[
+601.689,
+601.949,
+"shark.",
+"p5b"
+],
+[
+602.659,
+602.859,
+"That",
+"p5c"
+],
+[
+602.859,
+603.099,
+"rook",
+"p5c"
+],
+[
+603.099,
+603.359,
+"is",
+"p5c"
+],
+[
+603.359,
+603.599,
+"a",
+"p5c"
+],
+[
+603.599,
+603.879,
+"tiger",
+"p5c"
+],
+[
+603.879,
+604.179,
+"shark",
+"p5c"
+],
+[
+604.179,
+604.499,
+"now.",
+"p5c"
+],
+[
+604.759,
+604.879,
+"It",
+"p5c"
+],
+[
+604.879,
+605.079,
+"even",
+"p5c"
+],
+[
+605.079,
+605.299,
+"gets",
+"p5c"
+],
+[
+605.299,
+605.479,
+"its",
+"p5c"
+],
+[
+605.479,
+605.779,
+"own",
+"p5c"
+],
+[
+605.779,
+606.159,
+"power.",
+"p5c"
+],
+[
+607.549,
+607.889,
+"The",
+"g5a"
+],
+[
+607.889,
+608.249,
+"plan?",
+"g5a"
+],
+[
+608.669,
+608.889,
+"Bite",
+"g5a"
+],
+[
+608.889,
+609.349,
+"everything,",
+"g5a"
+],
+[
+609.549,
+610.009,
+"and",
+"g5b"
+],
+[
+610.009,
+610.209,
+"build",
+"g5b"
+],
+[
+610.209,
+610.409,
+"my",
+"g5b"
+],
+[
+610.409,
+610.629,
+"own",
+"g5b"
+],
+[
+610.629,
+610.949,
+"army.",
+"g5b"
+],
+[
+611.899,
+612.979,
+"E4.",
+"g5c"
+],
+[
+613.279,
+613.439,
+"Knight",
+"g5c"
+],
+[
+613.439,
+614.199,
+"C6.",
+"g5c"
+],
+[
+614.639,
+614.919,
+"Feeding",
+"g5c"
+],
+[
+614.919,
+615.319,
+"frenzy,",
+"g5c"
+],
+[
+615.319,
+615.639,
+"but",
+"g5c"
+],
+[
+615.639,
+616.039,
+"nothing",
+"g5c"
+],
+[
+616.039,
+616.239,
+"to",
+"g5c"
+],
+[
+616.239,
+616.479,
+"bite",
+"g5c"
+],
+[
+616.479,
+616.919,
+"yet.",
+"g5c"
+],
+[
+617.359,
+617.379,
+"The",
+"g5c"
+],
+[
+617.379,
+617.879,
+"Megalodon",
+"g5c"
+],
+[
+617.879,
+618.339,
+"swims",
+"g5c"
+],
+[
+618.339,
+618.459,
+"to",
+"g5c"
+],
+[
+618.459,
+618.959,
+"B1.",
+"g5c"
+],
+[
+619.339,
+619.599,
+"Knight",
+"g5c"
+],
+[
+619.599,
+620.239,
+"F6.",
+"g5c"
+],
+[
+620.719,
+621.279,
+"E5.",
+"g5c"
+],
+[
+621.719,
+621.899,
+"Knight",
+"g5c"
+],
+[
+621.899,
+622.179,
+"takes",
+"g5c"
+],
+[
+622.179,
+622.899,
+"E5.",
+"g5c"
+],
+[
+623.429,
+623.669,
+"Frenzy",
+"g5d"
+],
+[
+623.669,
+624.069,
+"again.",
+"g5d"
+],
+[
+624.529,
+624.749,
+"Still",
+"g5d"
+],
+[
+624.749,
+625.049,
+"nothing",
+"g5d"
+],
+[
+625.049,
+625.469,
+"close.",
+"g5d"
+],
+[
+625.889,
+626.469,
+"F4.",
+"g5d"
+],
+[
+626.849,
+626.969,
+"Knight",
+"g5d"
+],
+[
+626.969,
+627.709,
+"C6.",
+"g5d"
+],
+[
+628.029,
+628.629,
+"G4.",
+"g5d"
+],
+[
+629.029,
+629.189,
+"Knight",
+"g5d"
+],
+[
+629.189,
+629.449,
+"takes",
+"g5d"
+],
+[
+629.449,
+630.049,
+"G4.",
+"g5d"
+],
+[
+630.489,
+630.749,
+"Frenzy.",
+"g5d"
+],
+[
+631.169,
+631.829,
+"C4.",
+"g5d"
+],
+[
+632.069,
+632.789,
+"D6.",
+"g5d"
+],
+[
+633.229,
+633.909,
+"F5.",
+"g5d"
+],
+[
+634.229,
+634.469,
+"Bishop",
+"g5d"
+],
+[
+634.469,
+635.109,
+"D7.",
+"g5d"
+],
+[
+636.023,
+636.723,
+"Frenzy.",
+"g5e"
+],
+[
+637.103,
+637.243,
+"The",
+"g5e"
+],
+[
+637.243,
+637.763,
+"Megalodon",
+"g5e"
+],
+[
+637.763,
+638.043,
+"moves",
+"g5e"
+],
+[
+638.043,
+638.203,
+"to",
+"g5e"
+],
+[
+638.203,
+638.883,
+"C2.",
+"g5e"
+],
+[
+639.203,
+639.483,
+"Queen",
+"g5e"
+],
+[
+639.483,
+640.223,
+"C8.",
+"g5e"
+],
+[
+640.563,
+640.743,
+"Then",
+"g5e"
+],
+[
+640.743,
+640.923,
+"to",
+"g5e"
+],
+[
+640.923,
+641.603,
+"E4.",
+"g5e"
+],
+[
+641.983,
+642.023,
+"And",
+"g5e"
+],
+[
+642.023,
+642.143,
+"the",
+"g5e"
+],
+[
+642.143,
+642.383,
+"bishop",
+"g5e"
+],
+[
+642.383,
+642.703,
+"takes",
+"g5e"
+],
+[
+642.703,
+643.443,
+"F5.",
+"g5e"
+],
+[
+643.703,
+643.963,
+"Right",
+"g5e"
+],
+[
+643.963,
+644.163,
+"in",
+"g5e"
+],
+[
+644.163,
+644.303,
+"front",
+"g5e"
+],
+[
+644.303,
+644.443,
+"of",
+"g5e"
+],
+[
+644.443,
+644.643,
+"it.",
+"g5e"
+],
+[
+645.173,
+645.493,
+"Feeding",
+"g5f"
+],
+[
+645.493,
+645.993,
+"frenzy!",
+"g5f"
+],
+[
+646.393,
+646.493,
+"The",
+"g5f"
+],
+[
+646.493,
+647.093,
+"Megalodon",
+"g5f"
+],
+[
+647.093,
+647.453,
+"bites",
+"g5f"
+],
+[
+647.453,
+647.653,
+"the",
+"g5f"
+],
+[
+647.653,
+647.973,
+"bishop.",
+"g5f"
+],
+[
+648.373,
+648.573,
+"Now",
+"g5f"
+],
+[
+648.573,
+648.773,
+"it's",
+"g5f"
+],
+[
+648.773,
+648.893,
+"my",
+"g5f"
+],
+[
+648.893,
+649.173,
+"great",
+"g5f"
+],
+[
+649.173,
+649.533,
+"white!",
+"g5f"
+],
+[
+649.813,
+649.973,
+"But",
+"g5f"
+],
+[
+649.973,
+650.093,
+"their",
+"g5f"
+],
+[
+650.093,
+650.433,
+"queen",
+"g5f"
+],
+[
+650.433,
+650.773,
+"takes",
+"g5f"
+],
+[
+650.773,
+651.053,
+"it.",
+"g5f"
+],
+[
+651.543,
+651.663,
+"So",
+"g5g"
+],
+[
+651.663,
+651.823,
+"the",
+"g5g"
+],
+[
+651.823,
+652.363,
+"Megalodon",
+"g5g"
+],
+[
+652.363,
+652.583,
+"just",
+"g5g"
+],
+[
+652.583,
+652.883,
+"eats",
+"g5g"
+],
+[
+652.883,
+653.103,
+"their",
+"g5g"
+],
+[
+653.103,
+653.463,
+"queen.",
+"g5g"
+],
+[
+653.803,
+654.003,
+"A",
+"g5g"
+],
+[
+654.003,
+654.303,
+"normal",
+"g5g"
+],
+[
+654.303,
+654.703,
+"move!",
+"g5g"
+],
+[
+655.618,
+656.298,
+"Knight",
+"g5h"
+],
+[
+656.498,
+657.098,
+"E5.",
+"g5h"
+],
+[
+657.478,
+657.678,
+"Frenzy!",
+"g5h"
+],
+[
+658.138,
+658.258,
+"That",
+"g5h"
+],
+[
+658.258,
+658.418,
+"knight",
+"g5h"
+],
+[
+658.418,
+658.638,
+"is",
+"g5h"
+],
+[
+658.638,
+658.838,
+"mine",
+"g5h"
+],
+[
+658.838,
+659.218,
+"now.",
+"g5h"
+],
+[
+659.558,
+659.558,
+"And",
+"g5h"
+],
+[
+659.558,
+659.858,
+"D",
+"g5h"
+],
+[
+659.858,
+660.158,
+"takes",
+"g5h"
+],
+[
+660.158,
+660.758,
+"E5.",
+"g5h"
+],
+[
+661.318,
+661.398,
+"They",
+"g5h"
+],
+[
+661.398,
+661.598,
+"eat",
+"g5h"
+],
+[
+661.598,
+661.778,
+"their",
+"g5h"
+],
+[
+661.778,
+661.898,
+"own",
+"g5h"
+],
+[
+661.898,
+662.278,
+"knight.",
+"g5h"
+],
+[
+662.838,
+663.458,
+"H3.",
+"g5h"
+],
+[
+663.958,
+664.618,
+"G6.",
+"g5h"
+],
+[
+665.178,
+665.438,
+"Frenzy!",
+"g5i"
+],
+[
+666.038,
+666.198,
+"The",
+"g5i"
+],
+[
+666.198,
+666.338,
+"pawn",
+"g5i"
+],
+[
+666.338,
+666.518,
+"on",
+"g5i"
+],
+[
+666.518,
+666.958,
+"G6",
+"g5i"
+],
+[
+666.958,
+667.278,
+"becomes",
+"g5i"
+],
+[
+667.278,
+667.498,
+"a",
+"g5i"
+],
+[
+667.498,
+667.738,
+"spinner",
+"g5i"
+],
+[
+667.738,
+668.098,
+"shark.",
+"g5i"
+],
+[
+668.598,
+668.838,
+"H",
+"g5i"
+],
+[
+668.838,
+669.138,
+"takes",
+"g5i"
+],
+[
+669.138,
+669.838,
+"G6.",
+"g5i"
+],
+[
+670.378,
+670.518,
+"The",
+"g5i"
+],
+[
+670.518,
+670.978,
+"Megalodon",
+"g5i"
+],
+[
+670.978,
+671.438,
+"swims",
+"g5i"
+],
+[
+671.438,
+671.618,
+"back",
+"g5i"
+],
+[
+671.618,
+671.798,
+"to",
+"g5i"
+],
+[
+671.798,
+672.298,
+"E4.",
+"g5i"
+],
+[
+672.878,
+673.538,
+"A5.",
+"g5i"
+],
+[
+674.238,
+674.518,
+"Frenzy!",
+"g5j"
+],
+[
+675.178,
+675.278,
+"Now",
+"g5j"
+],
+[
+675.278,
+675.418,
+"the",
+"g5j"
+],
+[
+675.418,
+675.618,
+"pawn",
+"g5j"
+],
+[
+675.618,
+675.758,
+"on",
+"g5j"
+],
+[
+675.758,
+676.158,
+"E5",
+"g5j"
+],
+[
+676.158,
+676.338,
+"is",
+"g5j"
+],
+[
+676.338,
+676.658,
+"mine.",
+"g5j"
+],
+[
+677.138,
+677.778,
+"E6.",
+"g5j"
+],
+[
+678.238,
+678.838,
+"F4.",
+"g5j"
+],
+[
+679.378,
+679.598,
+"Bishop",
+"g5j"
+],
+[
+679.598,
+680.258,
+"G7.",
+"g5j"
+],
+[
+680.778,
+680.918,
+"Two",
+"g5j"
+],
+[
+680.918,
+681.258,
+"squares",
+"g5j"
+],
+[
+681.258,
+681.478,
+"from",
+"g5j"
+],
+[
+681.478,
+681.638,
+"my",
+"g5j"
+],
+[
+681.638,
+681.818,
+"new",
+"g5j"
+],
+[
+681.818,
+682.198,
+"shark.",
+"g5j"
+],
+[
+682.848,
+683.608,
+"Feeding",
+"g5k"
+],
+[
+683.608,
+683.908,
+"frenzy!",
+"g5k"
+],
+[
+684.568,
+685.168,
+"Stockfish's",
+"g5k"
+],
+[
+685.168,
+685.388,
+"own",
+"g5k"
+],
+[
+685.388,
+685.728,
+"pawn",
+"g5k"
+],
+[
+685.728,
+686.108,
+"leaps",
+"g5k"
+],
+[
+686.108,
+686.408,
+"onto",
+"g5k"
+],
+[
+686.408,
+686.568,
+"its",
+"g5k"
+],
+[
+686.568,
+686.868,
+"own",
+"g5k"
+],
+[
+686.868,
+687.228,
+"bishop!",
+"g5k"
+],
+[
+687.668,
+688.028,
+"Rook",
+"g5k"
+],
+[
+688.028,
+688.528,
+"G8.",
+"g5k"
+],
+[
+688.908,
+689.048,
+"The",
+"g5k"
+],
+[
+689.048,
+689.528,
+"Megalodon",
+"g5k"
+],
+[
+689.528,
+689.808,
+"takes",
+"g5k"
+],
+[
+689.808,
+690.468,
+"C7.",
+"g5k"
+],
+[
+691.468,
+691.728,
+"Knight",
+"g5l"
+],
+[
+691.728,
+692.368,
+"D8.",
+"g5l"
+],
+[
+692.828,
+693.128,
+"Frenzy!",
+"g5l"
+],
+[
+693.648,
+693.788,
+"That",
+"g5l"
+],
+[
+693.788,
+693.968,
+"knight",
+"g5l"
+],
+[
+693.968,
+694.148,
+"is",
+"g5l"
+],
+[
+694.148,
+694.508,
+"mine.",
+"g5l"
+],
+[
+694.928,
+695.188,
+"Rook",
+"g5l"
+],
+[
+695.188,
+695.448,
+"takes",
+"g5l"
+],
+[
+695.448,
+695.688,
+"it.",
+"g5l"
+],
+[
+696.028,
+696.168,
+"And",
+"g5l"
+],
+[
+696.168,
+696.528,
+"now,",
+"g5l"
+],
+[
+696.748,
+696.868,
+"for",
+"g5l"
+],
+[
+696.868,
+697.008,
+"the",
+"g5l"
+],
+[
+697.008,
+697.248,
+"first",
+"g5l"
+],
+[
+697.248,
+697.628,
+"time,",
+"g5l"
+],
+[
+697.868,
+698.028,
+"we're",
+"g5l"
+],
+[
+698.028,
+698.368,
+"ahead.",
+"g5l"
+],
+[
+698.888,
+699.488,
+"C5.",
+"g5l"
+],
+[
+699.888,
+700.188,
+"Rook",
+"g5l"
+],
+[
+700.188,
+700.368,
+"takes",
+"g5l"
+],
+[
+700.368,
+701.028,
+"G7.",
+"g5l"
+],
+[
+701.428,
+701.568,
+"And",
+"g5l"
+],
+[
+701.568,
+701.728,
+"look",
+"g5l"
+],
+[
+701.728,
+701.888,
+"where",
+"g5l"
+],
+[
+701.888,
+702.108,
+"the",
+"g5l"
+],
+[
+702.108,
+702.208,
+"king",
+"g5l"
+],
+[
+702.208,
+702.608,
+"is.",
+"g5l"
+],
+[
+703.288,
+703.808,
+"Feeding",
+"g5m"
+],
+[
+703.808,
+704.128,
+"frenzy!",
+"g5m"
+],
+[
+704.528,
+704.688,
+"The",
+"g5m"
+],
+[
+704.688,
+705.168,
+"Megalodon",
+"g5m"
+],
+[
+705.168,
+705.508,
+"bites",
+"g5m"
+],
+[
+705.508,
+705.728,
+"the",
+"g5m"
+],
+[
+705.728,
+705.848,
+"rook",
+"g5m"
+],
+[
+705.848,
+706.068,
+"on",
+"g5m"
+],
+[
+706.068,
+706.528,
+"D8.",
+"g5m"
+],
+[
+706.868,
+707.028,
+"Now",
+"g5m"
+],
+[
+707.028,
+707.208,
+"it's",
+"g5m"
+],
+[
+707.208,
+707.368,
+"my",
+"g5m"
+],
+[
+707.368,
+707.708,
+"rook,",
+"g5m"
+],
+[
+707.988,
+708.188,
+"right",
+"g5m"
+],
+[
+708.188,
+708.388,
+"next",
+"g5m"
+],
+[
+708.388,
+708.548,
+"to",
+"g5m"
+],
+[
+708.548,
+708.708,
+"the",
+"g5m"
+],
+[
+708.708,
+708.928,
+"king.",
+"g5m"
+],
+[
+709.468,
+709.948,
+"Checkmate!",
+"g5m"
+],
+[
+712.187,
+712.707,
+"Stage",
+"e5a"
+],
+[
+712.707,
+713.107,
+"five.",
+"e5a"
+],
+[
+713.667,
+713.767,
+"We",
+"e5a"
+],
+[
+713.767,
+714.167,
+"won!",
+"e5a"
+],
+[
+714.747,
+714.887,
+"We",
+"e5a"
+],
+[
+714.887,
+715.347,
+"actually",
+"e5a"
+],
+[
+715.347,
+715.687,
+"beat",
+"e5a"
+],
+[
+715.687,
+716.387,
+"Stockfish.",
+"e5a"
+],
+[
+717.037,
+717.537,
+"Stockfish",
+"e5b"
+],
+[
+717.537,
+717.817,
+"lost",
+"e5b"
+],
+[
+717.817,
+718.037,
+"its",
+"e5b"
+],
+[
+718.037,
+718.397,
+"queen,",
+"e5b"
+],
+[
+718.877,
+719.057,
+"a",
+"e5b"
+],
+[
+719.057,
+719.257,
+"rook,",
+"e5b"
+],
+[
+719.737,
+719.897,
+"two",
+"e5b"
+],
+[
+719.897,
+720.277,
+"bishops,",
+"e5b"
+],
+[
+720.917,
+721.037,
+"two",
+"e5b"
+],
+[
+721.037,
+721.337,
+"knights",
+"e5b"
+],
+[
+721.577,
+721.817,
+"and",
+"e5b"
+],
+[
+721.817,
+721.977,
+"three",
+"e5b"
+],
+[
+721.977,
+722.917,
+"pawns.",
+"e5b"
+],
+[
+723.157,
+723.357,
+"Six",
+"e5b"
+],
+[
+723.357,
+723.517,
+"of",
+"e5b"
+],
+[
+723.517,
+723.657,
+"them",
+"e5b"
+],
+[
+723.657,
+723.857,
+"were",
+"e5b"
+],
+[
+723.857,
+724.037,
+"bitten",
+"e5b"
+],
+[
+724.037,
+724.257,
+"to",
+"e5b"
+],
+[
+724.257,
+724.417,
+"my",
+"e5b"
+],
+[
+724.417,
+724.837,
+"side.",
+"e5b"
+],
+[
+725.277,
+725.397,
+"And",
+"e5b"
+],
+[
+725.397,
+725.577,
+"the",
+"e5b"
+],
+[
+725.577,
+726.077,
+"Megalodon",
+"e5b"
+],
+[
+726.077,
+726.297,
+"was",
+"e5b"
+],
+[
+726.297,
+726.597,
+"never",
+"e5b"
+],
+[
+726.597,
+726.997,
+"caught.",
+"e5b"
+],
+[
+727.677,
+727.797,
+"The",
+"e5c"
+],
+[
+727.797,
+728.117,
+"trick?",
+"e5c"
+],
+[
+728.757,
+729.357,
+"Stockfish's",
+"e5c"
+],
+[
+729.357,
+729.597,
+"own",
+"e5c"
+],
+[
+729.597,
+729.977,
+"pieces",
+"e5c"
+],
+[
+729.977,
+730.277,
+"beat",
+"e5c"
+],
+[
+730.277,
+730.577,
+"it.",
+"e5c"
+],
+[
+731.057,
+731.297,
+"Now",
+"e5d"
+],
+[
+731.297,
+731.697,
+"imagine",
+"e5d"
+],
+[
+731.697,
+732.037,
+"all",
+"e5d"
+],
+[
+732.037,
+732.237,
+"the",
+"e5d"
+],
+[
+732.237,
+732.457,
+"sharks",
+"e5d"
+],
+[
+732.457,
+732.657,
+"at",
+"e5d"
+],
+[
+732.657,
+733.037,
+"once.",
+"e5d"
+],
+[
+734.487,
+735.027,
+"Everybody",
+"c6a"
+],
+[
+735.027,
+735.267,
+"is",
+"c6a"
+],
+[
+735.267,
+735.567,
+"here.",
+"c6a"
+],
+[
+735.867,
+736.027,
+"Eight",
+"c6a"
+],
+[
+736.027,
+736.407,
+"spinner",
+"c6a"
+],
+[
+736.407,
+736.827,
+"sharks,",
+"c6a"
+],
+[
+737.267,
+737.407,
+"two",
+"c6a"
+],
+[
+737.407,
+738.047,
+"hammerheads,",
+"c6a"
+],
+[
+738.507,
+738.647,
+"two",
+"c6a"
+],
+[
+738.647,
+738.907,
+"great",
+"c6a"
+],
+[
+738.907,
+739.287,
+"whites,",
+"c6a"
+],
+[
+739.727,
+739.847,
+"two",
+"c6a"
+],
+[
+739.847,
+740.207,
+"tiger",
+"c6a"
+],
+[
+740.207,
+740.627,
+"sharks,",
+"c6a"
+],
+[
+741.027,
+741.067,
+"and",
+"c6a"
+],
+[
+741.067,
+741.187,
+"the",
+"c6a"
+],
+[
+741.187,
+741.827,
+"Megalodon.",
+"c6a"
+],
+[
+742.727,
+742.947,
+"In",
+"c6b"
+],
+[
+742.947,
+743.147,
+"a",
+"c6b"
+],
+[
+743.147,
+743.367,
+"feeding",
+"c6b"
+],
+[
+743.367,
+743.807,
+"frenzy.",
+"c6b"
+],
+[
+744.267,
+744.367,
+"This",
+"c6b"
+],
+[
+744.367,
+744.507,
+"is",
+"c6b"
+],
+[
+744.507,
+744.627,
+"the",
+"c6b"
+],
+[
+744.627,
+744.947,
+"final",
+"c6b"
+],
+[
+744.947,
+745.407,
+"battle.",
+"c6b"
+],
+[
+746.967,
+747.087,
+"But",
+"c6c"
+],
+[
+747.087,
+747.647,
+"Stockfish",
+"c6c"
+],
+[
+747.647,
+747.887,
+"came",
+"c6c"
+],
+[
+747.887,
+748.407,
+"prepared.",
+"c6c"
+],
+[
+748.787,
+748.967,
+"All",
+"c6c"
+],
+[
+748.967,
+749.127,
+"eight",
+"c6c"
+],
+[
+749.127,
+749.207,
+"of",
+"c6c"
+],
+[
+749.207,
+749.367,
+"its",
+"c6c"
+],
+[
+749.367,
+749.807,
+"pawns",
+"c6c"
+],
+[
+749.807,
+749.887,
+"are",
+"c6c"
+],
+[
+749.887,
+750.307,
+"standing",
+"c6c"
+],
+[
+750.307,
+750.527,
+"on",
+"c6c"
+],
+[
+750.527,
+750.767,
+"dry",
+"c6c"
+],
+[
+750.767,
+751.207,
+"land.",
+"c6c"
+],
+[
+754.257,
+754.757,
+"Here's",
+"p6a"
+],
+[
+754.757,
+754.917,
+"how",
+"p6a"
+],
+[
+754.917,
+755.197,
+"dry",
+"p6a"
+],
+[
+755.197,
+755.477,
+"land",
+"p6a"
+],
+[
+755.477,
+755.877,
+"works.",
+"p6a"
+],
+[
+756.317,
+756.537,
+"Every",
+"p6a"
+],
+[
+756.537,
+756.697,
+"one",
+"p6a"
+],
+[
+756.697,
+756.837,
+"of",
+"p6a"
+],
+[
+756.837,
+757.517,
+"Stockfish's",
+"p6a"
+],
+[
+757.517,
+757.877,
+"pawns",
+"p6a"
+],
+[
+757.877,
+757.997,
+"is",
+"p6a"
+],
+[
+757.997,
+758.377,
+"standing",
+"p6a"
+],
+[
+758.377,
+758.577,
+"on",
+"p6a"
+],
+[
+758.577,
+759.017,
+"sand.",
+"p6a"
+],
+[
+759.407,
+759.527,
+"If",
+"p6b"
+],
+[
+759.527,
+759.727,
+"a",
+"p6b"
+],
+[
+759.727,
+759.887,
+"shark",
+"p6b"
+],
+[
+759.887,
+760.187,
+"uses",
+"p6b"
+],
+[
+760.187,
+760.367,
+"its",
+"p6b"
+],
+[
+760.367,
+760.667,
+"power",
+"p6b"
+],
+[
+760.667,
+760.887,
+"on",
+"p6b"
+],
+[
+760.887,
+761.207,
+"one,",
+"p6b"
+],
+[
+761.447,
+761.547,
+"it",
+"p6b"
+],
+[
+761.547,
+761.767,
+"gets",
+"p6b"
+],
+[
+761.767,
+762.227,
+"beached.",
+"p6b"
+],
+[
+762.947,
+763.047,
+"But",
+"p6c"
+],
+[
+763.047,
+763.307,
+"outside",
+"p6c"
+],
+[
+763.307,
+763.487,
+"a",
+"p6c"
+],
+[
+763.487,
+763.727,
+"shark",
+"p6c"
+],
+[
+763.727,
+764.107,
+"attack,",
+"p6c"
+],
+[
+764.327,
+764.447,
+"my",
+"p6c"
+],
+[
+764.447,
+764.747,
+"pieces",
+"p6c"
+],
+[
+764.747,
+764.987,
+"are",
+"p6c"
+],
+[
+764.987,
+765.187,
+"just",
+"p6c"
+],
+[
+765.187,
+765.607,
+"pieces,",
+"p6c"
+],
+[
+765.907,
+766.087,
+"so",
+"p6c"
+],
+[
+766.087,
+766.247,
+"a",
+"p6c"
+],
+[
+766.247,
+766.467,
+"normal",
+"p6c"
+],
+[
+766.467,
+766.867,
+"capture",
+"p6c"
+],
+[
+766.867,
+767.067,
+"is",
+"p6c"
+],
+[
+767.067,
+767.387,
+"safe.",
+"p6c"
+],
+[
+768.931,
+769.271,
+"The",
+"g6a"
+],
+[
+769.271,
+769.651,
+"plan?",
+"g6a"
+],
+[
+770.131,
+770.331,
+"Stay",
+"g6a"
+],
+[
+770.331,
+770.591,
+"off",
+"g6a"
+],
+[
+770.591,
+770.811,
+"dry",
+"g6a"
+],
+[
+770.811,
+771.211,
+"land,",
+"g6a"
+],
+[
+771.411,
+771.711,
+"and",
+"g6b"
+],
+[
+771.711,
+771.971,
+"eat",
+"g6b"
+],
+[
+771.971,
+772.411,
+"everything",
+"g6b"
+],
+[
+772.411,
+772.731,
+"else.",
+"g6b"
+],
+[
+773.681,
+774.341,
+"Hammerhead",
+"g6c"
+],
+[
+774.341,
+774.441,
+"to",
+"g6c"
+],
+[
+774.441,
+775.021,
+"F3.",
+"g6c"
+],
+[
+775.341,
+775.521,
+"Knight",
+"g6c"
+],
+[
+775.521,
+776.261,
+"F6.",
+"g6c"
+],
+[
+776.661,
+776.981,
+"Feeding",
+"g6c"
+],
+[
+776.981,
+777.361,
+"frenzy",
+"g6c"
+],
+[
+777.361,
+777.861,
+"already.",
+"g6c"
+],
+[
+778.201,
+778.281,
+"My",
+"g6c"
+],
+[
+778.281,
+778.481,
+"other",
+"g6c"
+],
+[
+778.481,
+778.941,
+"hammerhead",
+"g6c"
+],
+[
+778.941,
+779.141,
+"goes",
+"g6c"
+],
+[
+779.141,
+779.301,
+"to",
+"g6c"
+],
+[
+779.301,
+779.901,
+"A3.",
+"g6c"
+],
+[
+780.161,
+780.901,
+"C5.",
+"g6c"
+],
+[
+781.181,
+781.381,
+"Knight",
+"g6c"
+],
+[
+781.381,
+782.061,
+"G5.",
+"g6c"
+],
+[
+782.301,
+782.901,
+"D5.",
+"g6c"
+],
+[
+783.101,
+783.221,
+"And",
+"g6c"
+],
+[
+783.221,
+783.541,
+"now,",
+"g6c"
+],
+[
+783.861,
+784.081,
+"look.",
+"g6c"
+],
+[
+784.701,
+784.921,
+"Feeding",
+"g6d"
+],
+[
+784.921,
+785.401,
+"frenzy!",
+"g6d"
+],
+[
+785.781,
+786.321,
+"F7,",
+"g6d"
+],
+[
+786.321,
+786.461,
+"the",
+"g6d"
+],
+[
+786.461,
+786.821,
+"queen,",
+"g6d"
+],
+[
+786.821,
+787.641,
+"B7!",
+"g6d"
+],
+[
+787.961,
+788.021,
+"But",
+"g6d"
+],
+[
+788.021,
+788.581,
+"B7",
+"g6d"
+],
+[
+788.581,
+788.761,
+"was",
+"g6d"
+],
+[
+788.761,
+788.941,
+"a",
+"g6d"
+],
+[
+788.941,
+789.261,
+"sand",
+"g6d"
+],
+[
+789.261,
+789.561,
+"pawn.",
+"g6d"
+],
+[
+789.901,
+790.001,
+"My",
+"g6d"
+],
+[
+790.001,
+790.441,
+"hammerhead",
+"g6d"
+],
+[
+790.441,
+790.601,
+"is",
+"g6d"
+],
+[
+790.601,
+791.061,
+"beached.",
+"g6d"
+],
+[
+791.984,
+792.644,
+"Still",
+"g6e"
+],
+[
+792.644,
+792.944,
+"worth",
+"g6e"
+],
+[
+792.944,
+793.324,
+"it.",
+"g6e"
+],
+[
+793.664,
+793.784,
+"Now",
+"g6e"
+],
+[
+793.784,
+793.964,
+"we're",
+"g6e"
+],
+[
+793.964,
+794.164,
+"about",
+"g6e"
+],
+[
+794.164,
+794.524,
+"five",
+"g6e"
+],
+[
+794.524,
+794.824,
+"points",
+"g6e"
+],
+[
+794.824,
+795.224,
+"ahead.",
+"g6e"
+],
+[
+795.584,
+796.244,
+"E5.",
+"g6e"
+],
+[
+796.404,
+797.044,
+"D3.",
+"g6e"
+],
+[
+797.464,
+798.024,
+"C4.",
+"g6e"
+],
+[
+798.464,
+798.724,
+"Frenzy.",
+"g6e"
+],
+[
+799.164,
+799.704,
+"F3.",
+"g6e"
+],
+[
+800.104,
+800.324,
+"Bishop",
+"g6e"
+],
+[
+800.324,
+801.164,
+"C5.",
+"g6e"
+],
+[
+801.464,
+802.084,
+"G3.",
+"g6e"
+],
+[
+802.504,
+802.884,
+"Stockfish",
+"g6e"
+],
+[
+802.884,
+803.424,
+"castles.",
+"g6e"
+],
+[
+804.124,
+804.304,
+"Shark",
+"g6f"
+],
+[
+804.304,
+804.684,
+"attack,",
+"g6f"
+],
+[
+804.984,
+805.044,
+"and",
+"g6f"
+],
+[
+805.044,
+805.184,
+"my",
+"g6f"
+],
+[
+805.184,
+805.584,
+"spinner",
+"g6f"
+],
+[
+805.584,
+805.744,
+"on",
+"g6f"
+],
+[
+805.744,
+806.164,
+"A2",
+"g6f"
+],
+[
+806.164,
+806.504,
+"can't",
+"g6f"
+],
+[
+806.504,
+806.884,
+"resist.",
+"g6f"
+],
+[
+807.244,
+807.304,
+"It",
+"g6f"
+],
+[
+807.304,
+807.584,
+"leaps",
+"g6f"
+],
+[
+807.584,
+807.824,
+"onto",
+"g6f"
+],
+[
+807.824,
+808.444,
+"C4.",
+"g6f"
+],
+[
+808.764,
+808.904,
+"A",
+"g6f"
+],
+[
+808.904,
+809.164,
+"sand",
+"g6f"
+],
+[
+809.164,
+809.504,
+"pawn.",
+"g6f"
+],
+[
+809.884,
+810.244,
+"Beached.",
+"g6f"
+],
+[
+811.194,
+811.854,
+"Knight",
+"g6g"
+],
+[
+811.854,
+812.814,
+"C6.",
+"g6g"
+],
+[
+813.254,
+813.354,
+"My",
+"g6g"
+],
+[
+813.354,
+813.654,
+"last",
+"g6g"
+],
+[
+813.654,
+814.174,
+"hammerhead",
+"g6g"
+],
+[
+814.174,
+814.534,
+"swims",
+"g6g"
+],
+[
+814.534,
+814.654,
+"to",
+"g6g"
+],
+[
+814.654,
+815.374,
+"B5.",
+"g6g"
+],
+[
+815.694,
+815.834,
+"Rook",
+"g6g"
+],
+[
+815.834,
+816.494,
+"B8.",
+"g6g"
+],
+[
+816.914,
+816.994,
+"And",
+"g6g"
+],
+[
+816.994,
+817.314,
+"now,",
+"g6g"
+],
+[
+817.654,
+817.854,
+"look.",
+"g6g"
+],
+[
+818.574,
+818.814,
+"Feeding",
+"g6h"
+],
+[
+818.814,
+819.274,
+"frenzy!",
+"g6h"
+],
+[
+819.774,
+820.354,
+"A7,",
+"g6h"
+],
+[
+820.634,
+820.694,
+"the",
+"g6h"
+],
+[
+820.694,
+821.054,
+"knight,",
+"g6h"
+],
+[
+821.454,
+821.534,
+"and",
+"g6h"
+],
+[
+821.534,
+821.614,
+"the",
+"g6h"
+],
+[
+821.614,
+821.974,
+"rook!",
+"g6h"
+],
+[
+822.434,
+822.534,
+"But",
+"g6h"
+],
+[
+822.534,
+823.194,
+"A7",
+"g6h"
+],
+[
+823.194,
+823.394,
+"was",
+"g6h"
+],
+[
+823.394,
+823.774,
+"sand",
+"g6h"
+],
+[
+823.774,
+824.654,
+"too.",
+"g6h"
+],
+[
+824.654,
+825.094,
+"Beached.",
+"g6h"
+],
+[
+826.044,
+826.484,
+"King",
+"g6i"
+],
+[
+826.484,
+827.224,
+"H8.",
+"g6i"
+],
+[
+827.404,
+827.924,
+"F4.",
+"g6i"
+],
+[
+828.224,
+828.384,
+"E",
+"g6i"
+],
+[
+828.384,
+828.564,
+"takes",
+"g6i"
+],
+[
+828.564,
+829.224,
+"F4.",
+"g6i"
+],
+[
+829.564,
+829.804,
+"Frenzy,",
+"g6i"
+],
+[
+830.124,
+830.124,
+"but",
+"g6i"
+],
+[
+830.124,
+830.244,
+"my",
+"g6i"
+],
+[
+830.244,
+830.524,
+"great",
+"g6i"
+],
+[
+830.524,
+830.724,
+"white",
+"g6i"
+],
+[
+830.724,
+830.944,
+"just",
+"g6i"
+],
+[
+830.944,
+831.184,
+"takes",
+"g6i"
+],
+[
+831.184,
+831.364,
+"it",
+"g6i"
+],
+[
+831.364,
+831.664,
+"back.",
+"g6i"
+],
+[
+832.064,
+832.184,
+"No",
+"g6i"
+],
+[
+832.184,
+832.544,
+"power,",
+"g6i"
+],
+[
+832.544,
+832.764,
+"so",
+"g6i"
+],
+[
+832.764,
+832.904,
+"the",
+"g6i"
+],
+[
+832.904,
+833.184,
+"sand",
+"g6i"
+],
+[
+833.184,
+833.504,
+"can't",
+"g6i"
+],
+[
+833.504,
+833.664,
+"hurt",
+"g6i"
+],
+[
+833.664,
+833.964,
+"it.",
+"g6i"
+],
+[
+834.244,
+834.364,
+"Knight",
+"g6i"
+],
+[
+834.364,
+835.004,
+"G4.",
+"g6i"
+],
+[
+835.344,
+835.904,
+"B3.",
+"g6i"
+],
+[
+836.204,
+836.424,
+"Bishop",
+"g6i"
+],
+[
+836.424,
+837.004,
+"F2,",
+"g6i"
+],
+[
+837.284,
+837.564,
+"check.",
+"g6i"
+],
+[
+838.184,
+838.464,
+"Feeding",
+"g6j"
+],
+[
+838.464,
+838.964,
+"frenzy!",
+"g6j"
+],
+[
+839.384,
+839.464,
+"The",
+"g6j"
+],
+[
+839.464,
+839.824,
+"spinner",
+"g6j"
+],
+[
+839.824,
+839.964,
+"on",
+"g6j"
+],
+[
+839.964,
+840.504,
+"H2",
+"g6j"
+],
+[
+840.504,
+840.784,
+"eats",
+"g6j"
+],
+[
+840.784,
+840.984,
+"the",
+"g6j"
+],
+[
+840.984,
+841.304,
+"bishop.",
+"g6j"
+],
+[
+841.764,
+841.924,
+"Knight",
+"g6j"
+],
+[
+841.924,
+842.184,
+"takes",
+"g6j"
+],
+[
+842.184,
+842.724,
+"F2.",
+"g6j"
+],
+[
+843.084,
+843.684,
+"E3.",
+"g6j"
+],
+[
+844.064,
+844.104,
+"And",
+"g6j"
+],
+[
+844.104,
+844.224,
+"the",
+"g6j"
+],
+[
+844.224,
+844.424,
+"knight",
+"g6j"
+],
+[
+844.424,
+844.804,
+"grabs",
+"g6j"
+],
+[
+844.804,
+845.004,
+"my",
+"g6j"
+],
+[
+845.004,
+845.364,
+"tiger",
+"g6j"
+],
+[
+845.364,
+845.644,
+"shark",
+"g6j"
+],
+[
+845.644,
+845.784,
+"in",
+"g6j"
+],
+[
+845.784,
+845.904,
+"the",
+"g6j"
+],
+[
+845.904,
+846.244,
+"corner.",
+"g6j"
+],
+[
+847.123,
+847.883,
+"Frenzy.",
+"g6k"
+],
+[
+848.323,
+848.923,
+"B4.",
+"g6k"
+],
+[
+849.203,
+849.943,
+"D4.",
+"g6k"
+],
+[
+850.243,
+850.323,
+"The",
+"g6k"
+],
+[
+850.323,
+850.843,
+"Megalodon",
+"g6k"
+],
+[
+850.843,
+851.323,
+"rises",
+"g6k"
+],
+[
+851.323,
+851.623,
+"to",
+"g6k"
+],
+[
+851.623,
+852.163,
+"F3.",
+"g6k"
+],
+[
+852.623,
+852.663,
+"And",
+"g6k"
+],
+[
+852.663,
+852.803,
+"the",
+"g6k"
+],
+[
+852.803,
+852.983,
+"knight",
+"g6k"
+],
+[
+852.983,
+853.383,
+"jumps",
+"g6k"
+],
+[
+853.383,
+853.663,
+"back",
+"g6k"
+],
+[
+853.663,
+853.843,
+"to",
+"g6k"
+],
+[
+853.843,
+854.443,
+"F2.",
+"g6k"
+],
+[
+854.763,
+855.023,
+"Right",
+"g6k"
+],
+[
+855.023,
+855.303,
+"next",
+"g6k"
+],
+[
+855.303,
+855.483,
+"to",
+"g6k"
+],
+[
+855.483,
+855.683,
+"it.",
+"g6k"
+],
+[
+856.233,
+856.713,
+"Feeding",
+"g6l"
+],
+[
+856.713,
+857.073,
+"frenzy!",
+"g6l"
+],
+[
+857.533,
+857.693,
+"That",
+"g6l"
+],
+[
+857.693,
+858.013,
+"knight",
+"g6l"
+],
+[
+858.013,
+858.273,
+"is",
+"g6l"
+],
+[
+858.273,
+858.553,
+"mine",
+"g6l"
+],
+[
+858.553,
+858.993,
+"now.",
+"g6l"
+],
+[
+859.433,
+859.753,
+"Bishop",
+"g6l"
+],
+[
+859.753,
+860.473,
+"D7.",
+"g6l"
+],
+[
+860.793,
+860.913,
+"My",
+"g6l"
+],
+[
+860.913,
+861.313,
+"last",
+"g6l"
+],
+[
+861.313,
+861.633,
+"tiger",
+"g6l"
+],
+[
+861.633,
+861.933,
+"shark",
+"g6l"
+],
+[
+861.933,
+862.213,
+"goes",
+"g6l"
+],
+[
+862.213,
+862.393,
+"to",
+"g6l"
+],
+[
+862.393,
+862.973,
+"A8.",
+"g6l"
+],
+[
+863.373,
+863.693,
+"Bishop",
+"g6l"
+],
+[
+863.693,
+864.353,
+"E8.",
+"g6l"
+],
+[
+864.653,
+864.793,
+"And",
+"g6l"
+],
+[
+864.793,
+864.973,
+"look",
+"g6l"
+],
+[
+864.973,
+865.153,
+"at",
+"g6l"
+],
+[
+865.153,
+865.313,
+"that",
+"g6l"
+],
+[
+865.313,
+865.713,
+"row.",
+"g6l"
+],
+[
+866.363,
+867.283,
+"Feeding",
+"g6m"
+],
+[
+867.283,
+867.643,
+"frenzy!",
+"g6m"
+],
+[
+868.183,
+868.243,
+"The",
+"g6m"
+],
+[
+868.243,
+868.523,
+"tiger",
+"g6m"
+],
+[
+868.523,
+868.843,
+"shark",
+"g6m"
+],
+[
+868.843,
+869.643,
+"torpedoes.",
+"g6m"
+],
+[
+870.023,
+870.143,
+"The",
+"g6m"
+],
+[
+870.143,
+870.483,
+"bishop,",
+"g6m"
+],
+[
+870.903,
+870.963,
+"the",
+"g6m"
+],
+[
+870.963,
+871.243,
+"rook,",
+"g6m"
+],
+[
+871.683,
+871.723,
+"and",
+"g6m"
+],
+[
+871.723,
+871.823,
+"it",
+"g6m"
+],
+[
+871.823,
+872.223,
+"lands",
+"g6m"
+],
+[
+872.223,
+872.403,
+"on",
+"g6m"
+],
+[
+872.403,
+873.043,
+"F8,",
+"g6m"
+],
+[
+873.243,
+873.783,
+"staring",
+"g6m"
+],
+[
+873.783,
+874.123,
+"down",
+"g6m"
+],
+[
+874.123,
+874.303,
+"the",
+"g6m"
+],
+[
+874.303,
+874.603,
+"king.",
+"g6m"
+],
+[
+875.103,
+875.543,
+"Checkmate!",
+"g6m"
+],
+[
+879.193,
+879.613,
+"We",
+"e6a"
+],
+[
+879.613,
+879.853,
+"did",
+"e6a"
+],
+[
+879.853,
+880.153,
+"it.",
+"e6a"
+],
+[
+880.473,
+880.593,
+"We",
+"e6a"
+],
+[
+880.593,
+880.813,
+"beat",
+"e6a"
+],
+[
+880.813,
+881.393,
+"Stockfish",
+"e6a"
+],
+[
+881.393,
+882.393,
+"eighteen.",
+"e6a"
+],
+[
+882.393,
+882.533,
+"With",
+"e6a"
+],
+[
+882.533,
+882.893,
+"sharks",
+"e6a"
+],
+[
+882.893,
+883.093,
+"from",
+"e6a"
+],
+[
+883.093,
+883.293,
+"the",
+"e6a"
+],
+[
+883.293,
+883.473,
+"bottom",
+"e6a"
+],
+[
+883.473,
+883.673,
+"of",
+"e6a"
+],
+[
+883.673,
+883.773,
+"the",
+"e6a"
+],
+[
+883.773,
+884.113,
+"ocean.",
+"e6a"
+],
+[
+884.683,
+885.083,
+"Stockfish",
+"e6b"
+],
+[
+885.083,
+885.363,
+"lost",
+"e6b"
+],
+[
+885.363,
+885.743,
+"twelve",
+"e6b"
+],
+[
+885.743,
+886.223,
+"pieces,",
+"e6b"
+],
+[
+886.223,
+886.743,
+"including",
+"e6b"
+],
+[
+886.743,
+886.963,
+"the",
+"e6b"
+],
+[
+886.963,
+887.283,
+"queen.",
+"e6b"
+],
+[
+887.723,
+887.803,
+"We",
+"e6b"
+],
+[
+887.803,
+888.063,
+"lost",
+"e6b"
+],
+[
+888.063,
+888.443,
+"six.",
+"e6b"
+],
+[
+889.193,
+889.413,
+"And",
+"e6c"
+],
+[
+889.413,
+889.633,
+"dry",
+"e6c"
+],
+[
+889.633,
+890.073,
+"land?",
+"e6c"
+],
+[
+890.413,
+890.533,
+"It",
+"e6c"
+],
+[
+890.533,
+890.913,
+"beached",
+"e6c"
+],
+[
+890.913,
+891.213,
+"three",
+"e6c"
+],
+[
+891.213,
+891.393,
+"of",
+"e6c"
+],
+[
+891.393,
+891.573,
+"my",
+"e6c"
+],
+[
+891.573,
+891.993,
+"sharks.",
+"e6c"
+],
+[
+892.433,
+892.533,
+"But",
+"e6c"
+],
+[
+892.533,
+892.673,
+"it",
+"e6c"
+],
+[
+892.673,
+892.993,
+"wasn't",
+"e6c"
+],
+[
+892.993,
+893.333,
+"enough.",
+"e6c"
+],
+[
+894.683,
+895.223,
+"So,",
+"o1"
+],
+[
+895.543,
+895.703,
+"which",
+"o1"
+],
+[
+895.703,
+896.003,
+"shark",
+"o1"
+],
+[
+896.003,
+896.223,
+"was",
+"o1"
+],
+[
+896.223,
+896.383,
+"the",
+"o1"
+],
+[
+896.383,
+896.723,
+"best?",
+"o1"
+],
+[
+897.143,
+897.223,
+"The",
+"o1"
+],
+[
+897.223,
+897.543,
+"spinner",
+"o1"
+],
+[
+897.543,
+897.903,
+"sharks,",
+"o1"
+],
+[
+898.383,
+898.503,
+"the",
+"o1"
+],
+[
+898.503,
+899.043,
+"hammerheads,",
+"o1"
+],
+[
+899.523,
+899.543,
+"the",
+"o1"
+],
+[
+899.543,
+899.803,
+"great",
+"o1"
+],
+[
+899.803,
+900.143,
+"whites,",
+"o1"
+],
+[
+900.623,
+900.683,
+"the",
+"o1"
+],
+[
+900.683,
+901.023,
+"tiger",
+"o1"
+],
+[
+901.023,
+901.483,
+"sharks,",
+"o1"
+],
+[
+901.823,
+901.923,
+"or",
+"o1"
+],
+[
+901.923,
+902.023,
+"the",
+"o1"
+],
+[
+902.023,
+902.663,
+"Megalodon?",
+"o1"
+],
+[
+903.083,
+903.203,
+"Tell",
+"o1"
+],
+[
+903.203,
+903.343,
+"me",
+"o1"
+],
+[
+903.343,
+903.423,
+"in",
+"o1"
+],
+[
+903.423,
+903.563,
+"the",
+"o1"
+],
+[
+903.563,
+903.943,
+"comments.",
+"o1"
+],
+[
+904.653,
+904.713,
+"And",
+"o2"
+],
+[
+904.713,
+905.173,
+"subscribe,",
+"o2"
+],
+[
+905.513,
+905.773,
+"so",
+"o2"
+],
+[
+905.773,
+905.893,
+"you",
+"o2"
+],
+[
+905.893,
+906.113,
+"don't",
+"o2"
+],
+[
+906.113,
+906.293,
+"miss",
+"o2"
+],
+[
+906.293,
+906.453,
+"the",
+"o2"
+],
+[
+906.453,
+906.653,
+"next",
+"o2"
+],
+[
+906.653,
+906.933,
+"one.",
+"o2"
+],
+[
+907.253,
+907.473,
+"Wait.",
+"o2"
+],
+[
+907.913,
+908.173,
+"What's",
+"o2"
+],
+[
+908.173,
+908.313,
+"that",
+"o2"
+],
+[
+908.313,
+908.573,
+"fin",
+"o2"
+],
+[
+908.573,
+908.713,
+"in",
+"o2"
+],
+[
+908.713,
+908.833,
+"the",
+"o2"
+],
+[
+908.833,
+909.093,
+"water?",
+"o2"
+]
+],
+"scenes": [
+{
+"id": "intro",
+"t": 0.0,
+"first": 0.3,
+"end": 63.912
+},
+{
+"id": "rules",
+"t": 64.412,
+"first": 64.512,
+"end": 94.012
+},
+{
+"id": "card1",
+"t": 94.512,
+"first": 95.012,
+"end": 106.608
+},
+{
+"id": "pow1",
+"t": 107.108,
+"first": 109.308,
+"end": 119.758
+},
+{
+"id": "game1",
+"t": 120.158,
+"first": 120.858,
+"end": 180.6
+},
+{
+"id": "rep1",
+"t": 181.6,
+"first": 182.5,
+"end": 195.32
+},
+{
+"id": "card2",
+"t": 195.82,
+"first": 196.32,
+"end": 208.289
+},
+{
+"id": "pow2",
+"t": 208.789,
+"first": 210.989,
+"end": 221.699
+},
+{
+"id": "game2",
+"t": 222.099,
+"first": 222.799,
+"end": 281.594
+},
+{
+"id": "rep2",
+"t": 282.594,
+"first": 283.494,
+"end": 300.374
+},
+{
+"id": "card3",
+"t": 300.874,
+"first": 301.374,
+"end": 313.934
+},
+{
+"id": "pow3",
+"t": 314.434,
+"first": 316.634,
+"end": 332.958
+},
+{
+"id": "game3",
+"t": 333.358,
+"first": 334.058,
+"end": 414.575
+},
+{
+"id": "rep3",
+"t": 415.575,
+"first": 416.475,
+"end": 432.999
+},
+{
+"id": "cta",
+"t": 433.399,
+"first": 434.099,
+"end": 447.499
+},
+{
+"id": "card4",
+"t": 447.999,
+"first": 448.499,
+"end": 460.711
+},
+{
+"id": "pow4",
+"t": 461.211,
+"first": 463.411,
+"end": 472.564
+},
+{
+"id": "game4",
+"t": 472.964,
+"first": 473.664,
+"end": 554.028
+},
+{
+"id": "rep4",
+"t": 555.028,
+"first": 555.928,
+"end": 572.098
+},
+{
+"id": "card5",
+"t": 572.598,
+"first": 573.098,
+"end": 591.149
+},
+{
+"id": "pow5",
+"t": 591.649,
+"first": 593.849,
+"end": 606.449
+},
+{
+"id": "game5",
+"t": 606.849,
+"first": 607.549,
+"end": 710.287
+},
+{
+"id": "rep5",
+"t": 711.287,
+"first": 712.187,
+"end": 733.387
+},
+{
+"id": "card6",
+"t": 733.887,
+"first": 734.487,
+"end": 751.557
+},
+{
+"id": "pow6",
+"t": 752.057,
+"first": 754.257,
+"end": 767.631
+},
+{
+"id": "game6",
+"t": 768.231,
+"first": 768.931,
+"end": 875.893
+},
+{
+"id": "rep6",
+"t": 878.293,
+"first": 879.193,
+"end": 893.683
+},
+{
+"id": "outro",
+"t": 894.183,
+"first": 894.683,
+"end": 909.443
+}
+]
+}

@@ -54,15 +54,15 @@ POW1 = [
      ('p1c', .2, "{t:1 OR 2 SQUARES, ANY DIRECTION|WHITE|80|top|2.2}One or two squares in any direction, {k:a2}right over anything in the way.")],
 ]
 POW2 = [
-    [('p2a', 2.2, "{k:a}{z:e6,1.3,.7}The hammerhead {t:MOVES LIKE A KNIGHT|WHITE|92|bot}moves like a knight."),
+    [('p2a', 2.2, "{k:a}{z:e5,1.25,.7}The hammerhead {t:MOVES LIKE A KNIGHT|WHITE|92|top}moves like a knight."),
      ('p2b', .15, "But in a {k:a0}shark attack, it can {t:CHAIN STRIKE!|A2|160|top|1.3}chain strike:"),
      ('p2c', .2, "{k:a1}bite, {k:a2}bite, {k:a3}bite. {t:UP TO 3 BITES IN 1 TURN|GOLD|96|bot|2}Up to three knight jumps in one turn, eating on every one.")],
 ]
 POW3 = [
-    [('p3a', 2.2, "{k:a}{z:d4,1.35,.7}The great white {t:MOVES LIKE A BISHOP|WHITE|92|bot}moves like a bishop."),
-     ('p3b', .15, "But in a {k:a0}shark attack, it {k:a1}{t:TERROR!|A3|170|top|1.3}starts to circle."),
-     ('p3c', .3, "The first enemy it sees on every diagonal {t:FROZEN FOR 2 MOVES|ICE|100|top|2}is too scared to move, for two moves."),
-     ('p3d', .3, "Stockfish wants to {hi:f6|RED|1.6}move its queen. {k:b}It can't. {k:b1}It's frozen in fear.")],
+    [('p3a', 2.2, "{k:a}{z:d4,1.35,.7}The great white {t:MOVES LIKE A BISHOP|WHITE|92|top}moves like a bishop."),
+     ('p3b', .15, "But in a {k:a0}shark attack, it {k:a1}{t:TERROR!|A3|170|bot|1.3}starts to circle."),
+     ('p3c', .3, "The first enemy it sees on every diagonal {t:FROZEN FOR 2 MOVES|ICE|100|bot|2}is too scared to move, for two moves."),
+     ('p3d', .3, "Stockfish wants to {hi:f6|RED|1.6}move its queen. {k:b}It can't. {k:b1}{t:THE KING MOVES INSTEAD|WHITE|80|bot|1.6}It's frozen in fear.")],
 ]
 POW4 = [
     [('p4a', 2.2, "{k:a}{z:full}The tiger shark {t:MOVES LIKE A ROOK|WHITE|92|bot}moves like a rook."),
