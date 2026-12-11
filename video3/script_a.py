@@ -12,11 +12,11 @@ INTRO = [
      ('i5', .4, "{k:knight}The two-headed hound {k:hunt}bites three times in one turn."),
      ('i6', .4, "{k:bishop}When the toxic prophet {k:howl2}breathes, {k:freeze}nobody can move."),
      ('i7', .4, "{k:rook}The mutant brute {k:rampage}smashes through everything in a line."),
-     ('i8', .4, "{k:queen}And the Radiation Queen? One {k:bite}touch, {k:turn}and your piece mutates to my side.")],
+     ('i8', .4, "{k:queen}And tube five? The Radiation Queen. One {k:bite}touch, {k:turn}and your piece mutates to my side.")],
     [('i9', .5, "{k:sf}I plugged in Stockfish to test them. {k:err}It asked for a new computer."),
-     ('i9b', .45, "{k:file}Here's the mutation file. Glowing rats, {k:f1}low. Hounds, {k:f2}medium. Prophets, {k:f3}high. "
-                  "Brutes, {k:f4}severe. And the queen? {k:f5}Critical. {k:classified}Containment breach."),
-     ('i10', .5, "{k:so}So tonight, we find out. Can mutants {k:beat}beat Stockfish eighteen, one of the strongest chess engines in the world?"),
+     ('i9b', .45, "{k:file}The mutation file? {k:f1}Low. {k:f2}Medium. {k:f3}High. "
+                  "{k:f4}Severe. {k:f5}Critical. {k:classified}Containment breach."),
+     ('i10', .5, "{k:so}So tonight, we find out. Can mutants {k:beat}beat Stockfish eighteen, the strongest chess engine in the world?"),
      ('i11', .45, "{k:but}But in the final battle, Stockfish brings the one thing every mutant fears. {k:silver}Lead shielding.")],
 ]
 
@@ -43,8 +43,8 @@ CARD2 = [[('c2a', .5, "{k:stage}Stage two. Count the heads."), ('c2b', .25, "{k:
 CARD3 = [[('c3a', .5, "{k:stage}Stage three. Hold your breath."), ('c3b', .25, "{k:name}The toxic prophets!"),
           ('c3c', .9, "{k:fact}Tiny animals called tardigrades can survive doses of radiation that would kill a human many times over.")]]
 CARD4 = [[('c4a', .5, "{k:stage}Stage four. Don't stand in a line."), ('c4b', .25, "{k:name}The mutant brutes!"),
-          ('c4c', .9, "{k:fact}Nobody lives in the Chernobyl exclusion zone anymore. But wolves do. Lots of them.")]]
-CARD5 = [[('c5a', .5, "{k:stage}Stage five. The boss."), ('c5b', .3, "{k:name}The Radiation Queen!"),
+          ('c4c', .9, "{k:fact}Almost nobody lives in the Chernobyl exclusion zone anymore. But wolves do. Lots of them.")]]
+CARD5 = [[('c5a', .5, "{k:stage}Stage five. The boss."), ('c5b', .3, "{k:name}The Radiation Queen! Specimen five."),
           ('c5c', .9, "{k:fact}Marie Curie studied radiation more than a hundred years ago. Her notebooks are still radioactive, so they're kept in lead boxes."),
           ('c5d', .5, "And from now on, it gets worse. {k:dark}{t:TOTAL MELTDOWN|VIOL|100|top|2.2}A meltdown comes every other move.")]]
 CARD6 = [[('c6a', .6, "Everybody is here. Eight {k:m1}glowing rats, two {k:m2}hounds, two {k:m3}prophets, two {k:m4}brutes, and the {k:all}Radiation Queen."),
@@ -80,7 +80,7 @@ POW5 = [
 POW6 = [
     [('p6a', 2.2, "{k:a}{z:e4,1.5,.7}Here's how lead shielding works. {t:EVERY PAWN = LEAD|SIL|100|top|1.8}Every one of Stockfish's pawns is made of lead."),
      ('p6b', .15, "If a mutant uses its power on one, {k:a1}{t:SHUT DOWN!|RED|150|bot|1.6}the lead shuts it down."),
-     ('p6c', .5, "{k:b}But outside a meltdown, my pieces are just pieces, so a normal capture {k:b1}{t:NORMAL MOVE = SAFE|GRN|120|top|1.6}is safe.")],
+     ('p6c', .5, "{k:b}But a normal capture, with no power, {k:b1}{t:NORMAL MOVE = SAFE|GRN|120|top|1.6}is always safe.")],
 ]
 
 # short examples for the power scenes, played with the real rules (who, action): w = me, b = Stockfish

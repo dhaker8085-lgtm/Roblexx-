@@ -9,7 +9,7 @@ GAME5 = [
      ('g5f', .3, "{z:d7,1.3}{s18!}{pt}Meltdown! Stockfish's own rook smashes {rampage}F7, {rampage}{t:THE QUEEN!!|GOLD|180|botl|1.6}{sf:!WAIT!}the queen, {rampage}the knight, {rampage}C7, {rampage}B7, {rampage}A7! {t:6 IN ONE RUN!|A4|130|top|1.4}Six in one run! {s19}The other rook takes it.")],
     [('g5g', .6, "{z:full}{calm}{score}And now, for the first time, {t:WE'RE AHEAD!|GRN|120|top|1.6}we're ahead. {s20}My queen eats the knight on F6. {s21}Bishop G7. {s22!}{pt}Meltdown! {bite}That bishop is mine now. {s23}Rook F7. {s24}Queen G6. {s25}Bishop F5."),
      ('g5h', .3, "{z:f5,1.5}{s26!}{pt}Meltdown! {bite}The other bishop mutates too. {s27}E takes F5. They eat their own bishop. {s28}Queen E6, check. {s29!}{sf:block.}Rook E7."),
-     ('g5i', .3, "{z:e7,1.5}{s30!}{pt}Meltdown! {bite}{t:MUTATED!|A5|150|top|1.3}{sf:!...}The last rook is mine. {s31}King D8. {s32}My new bishop goes to H6. {s33}D5. {s34!}{pt}And the Radiation Queen lands on D7. {t:CHECKMATE!|GOLD|190|botl|2.4}Checkmate!")],
+     ('g5i', .3, "{z:e7,1.5}{s30!}{pt}Meltdown! {bite}{t:MUTATED!|A5|150|top|1.3}{sf:!...}The last rook is mine. {s31}King D8. {s32}My new bishop goes to H6. {s33}D5. {s34!}{pt}Meltdown, but she doesn't even need it. The Radiation Queen lands on D7. {t:CHECKMATE!|GOLD|190|botl|2.4}Checkmate!")],
 ]
 REP5 = [
     [('e5a', .9, "Stage five. {stamp:WE WON!}We won! {got}We actually beat Stockfish."),
@@ -22,7 +22,7 @@ GAME6 = [
     [('g6a', .7, "{plan}The plan? {pl:STAY AWAY FROM LEAD|SIL}Stay away from lead,"),
      ('g6b', .2, "{pl:EAT EVERYTHING ELSE|GRN}and eat everything else.{planend}")],
     [('g6c', .6, "{z:full}{s0}A hound jumps to C3. {s1!}{sf:normal opening.}D5. And {hi:d5 c7 a8|A2|1.6}look."),
-     ('g6d', .3, "{z:c7,1.4}{s2!}{pt}Meltdown already! {hunt}D5, {hunt}C7, {hunt}{t:THE ROOK!|GOLD|160|botl|1.4}{sf:!stop!}the rook! But it bit two lead pawns. {burn}{sf:!heh.}On A8, the lead shuts it down.")],
+     ('g6d', .3, "{z:c7,1.4}{s2!}{pt}Meltdown already! {hunt}D5, {hunt}C7, {hunt}{t:THE ROOK!|GOLD|160|botl|1.4}{sf:!stop!}the rook! But two of those bites were lead. {burn}{sf:!heh.}The lead kicks in, and on A8 it shuts down.")],
     [('g6e', .6, "{z:full}{score}Still worth it. Now we're {t:3 POINTS AHEAD|GRN|110|top|1.6}about three points ahead. {s3}E5. {s4}D3. {s5}Knight C6. {s6!}{pt}Meltdown. C3. {s7}Knight F6. {s8}My other hound jumps to F3. {s9}Bishop C5. And {hi:e5 c6 d8|A2|1.6}look."),
      ('g6f', .3, "{z:c6,1.4}{s10!}{pt}Meltdown! {hunt}E5, {hunt}the knight, {hunt}{t:THE QUEEN!!|GOLD|180|botl|1.6}{sf:!NO!}the queen! But E5 was lead. {burn}Shut down.")],
     [('g6g', .6, "{z:full}{s11}Stockfish castles. {s12}F3. {s13}Bishop F5. And {hi:c3 c5|A1|1.4}look at C5."),
