@@ -1305,8 +1305,8 @@ def cine_section(c, t, name, a, d):
         return True
     if name == 'hall':                                              # the corridor of tubes, eyes open
         u = clamp(a / max(1., d))
-        tp, pts = plate(c, 'hall', lerp(1.0, 1.32, eio(u)), .5, .5, t=t)
         te = k('eyes', 99)
+        tp, pts = plate(c, 'hall_dark' if t < te else 'hall', lerp(1.0, 1.32, eio(u)), .5, .5, t=t)
         for j in range(5):
             if f'tube{j}' in pts:
                 ex, ey = tp(*pts[f'tube{j}'][:2])

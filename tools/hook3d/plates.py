@@ -207,7 +207,7 @@ def plate_tube5():
     light('SPOT', (2.5, 3, 5.5), RED, 3000, size=math.radians(45), rot=(math.radians(50), 0, math.radians(40)), name='al')
     light('AREA', (-3, 4, 3), (.5, .7, 1), 150, size=4, rot=(math.radians(-70), 0, math.radians(-30)), name='fill')
     mark('glass_c', (0, 1.0, 1.9)); mark('eyes', (0, .5, 2.75)); mark('glass_top', (0, 1, 3.4)); mark('glass_bot', (0, 1, .5))
-    cam, tgt = camera((0, 5.2, 1.6), (0, 0, 1.85), lens=35)
+    cam, tgt = camera((0, 7.2, 1.5), (0, 0, 1.75), lens=35)
     bloom(.8)
     return cam
 
