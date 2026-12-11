@@ -80,11 +80,49 @@ KING = [(.48, 0), (.48, .09), (.38, .16), (.34, .20), (.37, .25), (.25, .32), (.
 ROOK = [(.46, 0), (.46, .09), (.36, .16), (.33, .20), (.36, .25), (.26, .31), (.24, .80), (.30, .84), (.32, 1.02), (.27, 1.02), (.27, .96), (0, .96)]
 BISHOP = [(.44, 0), (.44, .09), (.35, .15), (.31, .19), (.34, .24), (.22, .30), (.15, .62), (.13, .86), (.22, .90), (.22, .94), (.12, .97),
           (.17, 1.06), (.19, 1.16), (.15, 1.26), (.08, 1.32), (.05, 1.38), (0, 1.40)]
-PROF = dict(P=PAWN, Q=QUEEN, K=KING, R=ROOK, B=BISHOP)
+PROF = dict(P=PAWN, Q=QUEEN, K=KING, R=ROOK, B=BISHOP, N=[(.46, 0), (0, 1.16)])
+
+
+KNIGHT_BASE = [(.46, 0), (.46, .09), (.36, .16), (.32, .20), (.35, .25), (.24, .32), (.22, .40), (0, .40)]
+KNIGHT_HEAD = [(-.24, .36), (.22, .36), (.20, .52), (.30, .66), (.40, .80), (.40, .88), (.30, .93), (.14, .98), (.08, 1.08),
+               (.02, 1.16), (-.04, 1.06), (-.16, 1.00), (-.26, .86), (-.30, .66), (-.26, .50)]
+
+
+def knight(name, m=None):
+    import bmesh
+    base = lathe(name + '_b', KNIGHT_BASE)
+    me = bpy.data.meshes.new(name + '_h')
+    bm = bmesh.new()
+    th = .17
+    fr = [bm.verts.new((x, -th, z)) for x, z in KNIGHT_HEAD]
+    bk = [bm.verts.new((x, th, z)) for x, z in KNIGHT_HEAD]
+    bm.faces.new(fr); bm.faces.new(list(reversed(bk)))
+    n = len(fr)
+    for i in range(n):
+        j = (i + 1) % n
+        bm.faces.new((fr[i], bk[i], bk[j], fr[j]))
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    bm.to_mesh(me); bm.free()
+    head = bpy.data.objects.new(name + '_h', me)
+    bpy.context.collection.objects.link(head)
+    head.parent = base
+    bv = head.modifiers.new('bev', 'BEVEL'); bv.width = .05; bv.segments = 3
+    return base, head
+
+
+def smooth(ob, lv=2):
+    sd = ob.modifiers.new('sub', 'SUBSURF'); sd.levels = lv; sd.render_levels = lv
+    for f in ob.data.polygons: f.use_smooth = True
 
 
 def piece(kind, loc, scale=1., m=None, name=None):
-    ob = lathe(name or kind, PROF[kind])
+    if kind == 'N':
+        ob, head = knight(name or 'N', m)
+        if m: link(head, m)
+        smooth(head, 1)
+    else:
+        ob = lathe(name or kind, PROF[kind])
+    smooth(ob)
     ob.location = loc
     ob.scale = (scale,) * 3
     if m: link(ob, m)

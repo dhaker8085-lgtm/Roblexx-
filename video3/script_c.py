@@ -9,7 +9,7 @@ GAME5 = [
      ('g5f', .3, "{z:d7,1.3}{s18!}{pt}Meltdown! Stockfish's own rook smashes {rampage}F7, {rampage}{t:THE QUEEN!!|GOLD|180|botl|1.6}{sf:!WAIT!}the queen, {rampage}the knight, {rampage}C7, {rampage}B7, {rampage}A7! {t:6 IN ONE RUN!|A4|130|top|1.4}Six in one run! {s19}The other rook takes it.")],
     [('g5g', .6, "{z:full}{calm}{score}And now, for the first time, {t:WE'RE AHEAD!|GRN|120|top|1.6}we're ahead. {s20}My queen eats the knight on F6. {s21}Bishop G7. {s22!}{pt}Meltdown! {bite}That bishop is mine now. {s23}Rook F7. {s24}Queen G6. {s25}Bishop F5."),
      ('g5h', .3, "{z:f5,1.5}{s26!}{pt}Meltdown! {bite}The other bishop mutates too. {s27}E takes F5. They eat their own bishop. {s28}Queen E6, check. {s29!}{sf:block.}Rook E7."),
-     ('g5i', .3, "{z:e7,1.5}{s30!}{pt}Meltdown! {bite}{t:MUTATED!|A5|150|top|1.3}{sf:!...}The last rook is mine. {s31}King D8. {s32}My new bishop goes to H6. {s33}D5. {s34!}{pt}Meltdown, but she doesn't even need it. The Radiation Queen lands on D7. {t:CHECKMATE!|GOLD|190|botl|2.4}Checkmate!")],
+     ('g5i', .3, "{z:e7,1.5}{s30!}{pt}Meltdown! {bite}{t:MUTATED!|A5|150|top|1.3}{sf:!...}The last rook is mine. {s31}King D8. {s32}My new bishop goes to H6. {s33}D5. {s34!}{pt}Meltdown, but she doesn't even need it. The Radiation Queen lands on D7. {t:CHECKMATE!|GOLD|190|botl|3.2}Checkmate!")],
 ]
 REP5 = [
     [('e5a', .9, "Stage five. {stamp:WE WON!}We won! {got}We actually beat Stockfish."),
@@ -33,7 +33,7 @@ GAME6 = [
      ('g6l', .3, "{z:full}{s32}A prophet comes out to F4. {s33}G5. {s34}{pt}Meltdown. It just takes G5, a normal move, so the lead can't hurt it. {s35}H4. {s36}The queen takes A4. {s37}F6.")],
     [('g6m', .3, "{z:g5,1.4}{s38!}{pt}Meltdown! The prophet {howl}{t:TOXIC CLOUD!|A3|150|top|1.3}{sf:!can't move!}freezes two pawns. {s39}Rook F8. {s40}The queen slides to D7. {s41!}{sf:hide.}King H8."),
      ('g6n', .3, "{z:h4,1.5}{s42!}{pt}Meltdown! My rat {lunge}eats H4. A lead pawn. {burn}{sf:!heh.}Shut down. But look. {s43!}{sf:...}King G8. The H file is wide open."),
-     ('g6o', .3, "{z:h7,1.5}{s44!}The Radiation Queen flies to H7. {t:CHECKMATE!|GOLD|190|botl|2.4}Checkmate!")],
+     ('g6o', .3, "{z:h7,1.5}{s44!}The Radiation Queen flies to H7. {t:CHECKMATE!|GOLD|190|botl|3.2}Checkmate!")],
 ]
 REP6 = [
     [('e6a', .9, "{stamp:WE WON!}We did it. {got}We beat Stockfish eighteen. With mutants from a secret lab."),

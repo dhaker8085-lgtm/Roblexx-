@@ -399,7 +399,7 @@ def silver(c, t, a):
 # ---------------------------------------------------------------- public interface
 KINDS = ('pup', 'prowler', 'howler', 'brute', 'alpha', 'silver')
 FUNCS = dict(pup=pup, prowler=prowler, howler=howler, brute=brute, alpha=alpha_, silver=silver)
-TOPS = dict(pup=250, prowler=10, howler=80, brute=215, alpha=60, silver=230)
+TOPS = dict(pup=250, prowler=10, howler=80, brute=215, alpha=-110, silver=230)
 draw, sprite, EYES = P.monster_api(FUNCS, TOPS)
 
 # the thumbnail: the two-headed hound (pale) bites the black queen

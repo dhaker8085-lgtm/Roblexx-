@@ -97,20 +97,22 @@ def hazard_sign(loc, w, h, lines, rot=(math.radians(90), 0, 0), col=(.95, .75, .
 
 def specimens(shatter5=False, glow_k=1., red_only=False):
     shade = mat('silhouette', (.01, .012, .01), rough=.6)
-    kinds = ['P', 'B', 'R', 'K', 'Q']
+    kinds = ['P', 'N', 'B', 'R', 'Q']
     for i, k in enumerate(kinds):
         sx = -1 if i % 2 == 0 else 1
-        y = -2 - i * 3.2
-        x = sx * 2.6
+        y = -2 - i * 3.2 - (1.6 if i == 4 else 0)
+        x = sx * 2.6 if i < 4 else 0.
         col = SPEC_COLS[i] if not red_only else (.25, .9, .2)
         if not (shatter5 and i == 4):
             tube((x, y, 0), col, col, strength=1.6 * glow_k, name=f'tube{i}')
         sc = 1.6 if k != 'Q' else 1.7
-        piece(k, (x, y, .35), sc, shade, name=f'spec{i}')
-        top = max(zz for _, zz in PROF[k]) * sc + .35
+        loose = shatter5 and i == 4                     # specimen 05 is out: standing on the floor in front of its broken tube
+        px, py, pz = (x + .9, y + 3.4, 0.) if loose else (x, y, .35)
+        piece(k, (px, py, pz), sc, shade, name=f'spec{i}')
+        top = max(zz for _, zz in PROF[k]) * sc + pz
         if EYES:
-            eyes((x, y + .45, top * .8), sep=.11, r=.045, col=(1, .15, .1) if k == 'Q' else (.6, 1, .3), strength=80, name=f'eye{i}')
-        mark(f'tube{i}', (x, y, top * .8))
+            eyes((px, py + .45, top * (.84 if k == 'N' else .8)), sep=.11, r=.045, col=(1, .15, .1) if k == 'Q' else (.6, 1, .3), strength=80, name=f'eye{i}')
+        mark(f'tube{i}', (px, py, top * .8))
         mark(f'tube{i}_top', (x, y, 3.2))
         mark(f'tube{i}_base', (x, y, 0))
         # label plate on each tube base
@@ -143,10 +145,10 @@ def plate_breach():
     floor_stripes(); walls(col=(.05, .02, .02))
     specimens(shatter5=True, glow_k=.7)
     # tube 5 is broken: jagged glass ring at the bottom, spilled glowing goo, the queen silhouette in front of it
-    x, y = 2.6 * (-1), -2 - 4 * 3.2
+    x, y = 0., -2 - 4 * 3.2 - 1.6
     bpy.ops.mesh.primitive_cylinder_add(radius=.9, depth=.4, location=(x, y, .2), vertices=48)
     link(bpy.context.object, mat('m5', (.12, .13, .15), metal=1, rough=.35))
-    goo = emit_mat('goo', PURPLE, 4)
+    goo = emit_mat('goo', PURPLE, 1.4)
     bpy.ops.mesh.primitive_circle_add(radius=2.6, location=(x + .8, y + 2.2, .01), fill_type='NGON', vertices=40)
     link(bpy.context.object, goo)
     for k in range(14):   # glass shards
@@ -248,7 +250,7 @@ def plate_board():
             bpy.ops.mesh.primitive_cube_add(size=1, location=(-2.1 + i * .6, -2.1 + j * .6, 1.02), scale=(.6, .6, .04))
             link(bpy.context.object, lt if (i + j) % 2 else dk)
     white, black = mat('wp', (.85, .9, .82), rough=.35), mat('bp', (.03, .03, .035), rough=.25, metal=.2)
-    back = ['R', 'P', 'B', 'Q', 'K', 'B', 'P', 'R']
+    back = ['R', 'N', 'B', 'Q', 'K', 'B', 'N', 'R']
     for i in range(8):
         x = -2.1 + i * .6
         for kind, y, m, s in ((back[i], 2.1, black, .5), ('P', 1.5, black, .42), (back[i], -2.1, white, .5), ('P', -1.5, white, .42)):
@@ -256,8 +258,9 @@ def plate_board():
             if m is white:
                 top = max(zz for _, zz in PROF[kind]) * s + 1.04
                 eyes((x, y + .2, top - .12 * s * 2), sep=.05, r=.02, col=(.5, 1, .2), strength=60, name='we')
-    light('SPOT', (0, 0, 7), (.9, .95, 1), 3000, size=math.radians(50), rot=(0, 0, 0), name='key')
-    light('POINT', (0, -2.4, 2.2), GREEN, 400, name='toxic')
+    light('AREA', (0, 6, 3.5), (.4, .6, 1), 500, size=6, rot=(math.radians(-70), 0, 0), name='rim')
+    light('SPOT', (0, 0, 7), (.9, .95, 1), 1300, size=math.radians(50), rot=(0, 0, 0), name='key')
+    light('POINT', (0, -2.4, 2.2), GREEN, 180, name='toxic')
     light('SPOT', (0, -24, 5.5), RED, 2000, size=math.radians(60), rot=(math.radians(75), 0, 0), name='alarm')
     cam, tgt = camera((0, -7.2, 3.6), (0, 0, 1.1), lens=35)
     bloom(.7)

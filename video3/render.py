@@ -1268,9 +1268,6 @@ def cine_section(c, t, name, a, d):
         u = clamp(t / max(1., d))
         tp, pts = plate(c, 'breach', lerp(1.0, 1.18, eio(u)), .42, .45, shake=.6 + .6 * (t > k('cold2', 99)), t=t)
         alarm_wash(c, t, 1., speed=1.6)
-        if 'tube4' in pts:
-            ex, ey = tp(*pts['tube4'][:2])
-            eye_glow(c, ex, ey, 34, clamp(t / .4), 0xFFFF3B2A)
         vignette(c, .85)
         letterbox(c)
         rec_dot(c, t)
@@ -1307,11 +1304,7 @@ def cine_section(c, t, name, a, d):
         u = clamp(a / max(1., d))
         te = k('eyes', 99)
         tp, pts = plate(c, 'hall_dark' if t < te else 'hall', lerp(1.0, 1.32, eio(u)), .5, .5, t=t)
-        for j in range(5):
-            if f'tube{j}' in pts:
-                ex, ey = tp(*pts[f'tube{j}'][:2])
-                sz = 40 * (pts[f'tube{j}'][2] and 6 / max(2., pts[f'tube{j}'][2])) * lerp(1., 1.32, eio(u))
-                eye_glow(c, ex, ey, sz, clamp((t - te - .12 * j) / .3), 0xFFFF3B2A if j == 4 else 0xFF9CFF6A)
+        if 0 <= t - te < .25: c.drawRect(skia.Rect.MakeWH(W, H), paint(alpha(0xFF9CFF6A, .35 * (1 - (t - te) / .25))))
         vignette(c, .6)
         letterbox(c)
         if k('normal', 99) < t < te: big_title(c, INTRO['normal'], 160, 104, WHITE, t - k('normal'), te - t, glow=False, rot=-2)
@@ -1320,18 +1313,23 @@ def cine_section(c, t, name, a, d):
     if name == 'tube5':                                             # tube five cracks
         u = clamp(a / max(1., d))
         tc = k('crack', 99)
-        tp, pts = plate(c, 'tube5', lerp(1.0, 1.25, eio(u)), .5, .45, shake=.8 * clamp((t - tc) / .3), t=t)
+        tp, pts = plate(c, 'tube5', lerp(1.0, 1.12, eio(u)), .5, .45, shake=.8 * clamp((t - tc) / .3), t=t)
         alarm_wash(c, t, clamp((t - tc + .3) / .4), speed=2.)
         if 'eyes' in pts:
             ex, ey = tp(*pts['eyes'][:2])
             eye_glow(c, ex, ey, 50, .6 + .4 * math.sin(t * 5) ** 2, 0xFFFF3B2A)
         if 'glass_c' in pts:
             gx, gy = tp(*pts['glass_c'][:2])
-            cracks2(c, gx + 60, gy - 40, 520, clamp((t - tc) / .6), 9)
+            gt = tp(*pts['glass_top'][:2])[1] if 'glass_top' in pts else gy - 400
+            gb = tp(*pts['glass_bot'][:2])[1] if 'glass_bot' in pts else gy + 400
+            hw = (gb - gt) * .36
+            c.save(); c.clipRect(skia.Rect.MakeLTRB(gx - hw, gt, gx + hw, gb))
+            cracks2(c, gx + 40, gy - 60, 520, clamp((t - tc) / .6), 9)
+            c.restore()
         vignette(c, .7)
         letterbox(c)
         if t < tc: big_title(c, INTRO['big'], 160, 140, RED, t - k('big'), tc - t, rot=-2, drips=8)
-        else: big_title(c, TXT.get('crack', 'CRACK!'), 160, 170, WHITE, t - tc, d - a, rot=3)
+        else: big_title(c, TXT.get('crack', 'CRACK!'), 160, 230, WHITE, t - tc, d - a, rot=3)
         if 0 <= t - tc < .2: c.drawRect(skia.Rect.MakeWH(W, H), paint(alpha(0xFFFFFFFF, .8 * (1 - (t - tc) / .2))))
         return True
     if name == 'army':                                              # the glass explodes: the 5 mutants
@@ -1886,7 +1884,7 @@ class Report:
         glow_circle(c, 0, 0, 980, bc, .16 + .06 * math.sin(t * 2.4))
         panel(c, -700, -400, 1400, 800, bc, 34, 0xF51C110B)
         label(c, TX['report'], -640, -306, min(66, 66 * 1000 / text_w(TX['report'], 66)), WHITE, 'title')
-        label(c, TX['ate'] if s.stage < 6 else TX['sf_lost'], -640, -222, 34, GRN, 'black')
+        label(c, TX['ate'] if s.stage < 5 else TX['sf_lost'], -640, -222, 34, GRN, 'black')
         n = len(s.kills)
         sz = 140 if n <= 5 else 104 if n <= 10 else 86
         per = 8 if sz == 140 else 10 if sz == 104 else 13

@@ -1342,6 +1342,12 @@
 "scene": "game1"
 },
 {
+"t": 133.634,
+"m": "z:b5,1.25",
+"line": "g1c",
+"scene": "game1"
+},
+{
 "t": 133.714,
 "m": "hi:a4 c6|A1|1.4",
 "line": "g1c",
@@ -1571,6 +1577,12 @@
 },
 {
 "t": 172.814,
+"m": "z:full",
+"line": "g1i",
+"scene": "game1"
+},
+{
+"t": 172.814,
 "m": "score",
 "line": "g1i",
 "scene": "game1"
@@ -1751,7 +1763,7 @@
 },
 {
 "t": 227.039,
-"m": "t:DOUBLE BITE!|A2|160|top|1.3",
+"m": "t:DOUBLE BITE!|A2|160|bot|1.3",
 "line": "p2b",
 "scene": "pow2"
 },
@@ -1877,7 +1889,7 @@
 },
 {
 "t": 249.808,
-"m": "t:THE QUEEN!!|GOLD|180|botl|1.2",
+"m": "t:THE QUEEN!!|GOLD|160|top|1.2",
 "line": "g2d",
 "scene": "game2"
 },
@@ -2255,13 +2267,13 @@
 },
 {
 "t": 337.26,
-"m": "t:TOXIC CLOUD!|A3|170|bot|1.3",
+"m": "t:TOXIC CLOUD!|A3|170|top|1.3",
 "line": "p3b",
 "scene": "pow3"
 },
 {
 "t": 341.78,
-"m": "t:POISONED FOR 2 MOVES|ICE|100|bot|2",
+"m": "t:POISONED FOR 2 MOVES|ICE|100|top|2",
 "line": "p3c",
 "scene": "pow3"
 },
@@ -2285,7 +2297,7 @@
 },
 {
 "t": 347.16,
-"m": "t:THE KING MOVES INSTEAD|WHITE|80|bot|1.6",
+"m": "t:THE KING MOVES INSTEAD|WHITE|80|top|1.6",
 "line": "p3d",
 "scene": "pow3"
 },
@@ -2513,7 +2525,7 @@
 },
 {
 "t": 388.638,
-"m": "t:A KNIGHT!|GOLD|130|top|1.4",
+"m": "t:A KNIGHT!|GOLD|130|bot|1.4",
 "line": "g3f",
 "scene": "game3"
 },
@@ -3059,7 +3071,7 @@
 },
 {
 "t": 523.253,
-"m": "t:THE QUEEN!!|GOLD|150|botr|1.6",
+"m": "t:THE QUEEN!!|GOLD|130|top|1.6",
 "line": "g4g",
 "scene": "game4"
 },
@@ -3419,7 +3431,7 @@
 },
 {
 "t": 608.933,
-"m": "t:MUTATE!|A5|170|bot|1.3",
+"m": "t:MUTATION!|A5|170|bot|1.3",
 "line": "p5a",
 "scene": "pow5"
 },
@@ -3911,7 +3923,7 @@
 },
 {
 "t": 698.974,
-"m": "t:CHECKMATE!|GOLD|190|botl|2.4",
+"m": "t:CHECKMATE!|GOLD|190|botl|3.2",
 "line": "g5i",
 "scene": "game5"
 },
@@ -4709,7 +4721,7 @@
 },
 {
 "t": 863.098,
-"m": "t:CHECKMATE!|GOLD|190|botl|2.4",
+"m": "t:CHECKMATE!|GOLD|190|botl|3.2",
 "line": "g6o",
 "scene": "game6"
 },

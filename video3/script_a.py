@@ -58,14 +58,14 @@ POW1 = [
 ]
 POW2 = [
     [('p2a', 2.2, "{k:a}{z:e5,1.25,.7}The two-headed hound {t:MOVES LIKE A KNIGHT|WHITE|92|top}moves like a knight."),
-     ('p2b', .15, "But in a {k:a0}meltdown, it can {t:DOUBLE BITE!|A2|160|top|1.3}double bite:"),
+     ('p2b', .15, "But in a {k:a0}meltdown, it can {t:DOUBLE BITE!|A2|160|bot|1.3}double bite:"),
      ('p2c', .2, "{k:a1}bite, {k:a2}bite, {k:a3}bite. {t:UP TO 3 BITES IN 1 TURN|GOLD|96|bot|2}Up to three knight jumps in one turn, eating on every one.")],
 ]
 POW3 = [
     [('p3a', 2.2, "{k:a}{z:d4,1.35,.7}The toxic prophet {t:MOVES LIKE A BISHOP|WHITE|92|top}moves like a bishop."),
-     ('p3b', .15, "But in a {k:a0}meltdown, it {k:a1}{t:TOXIC CLOUD!|A3|170|bot|1.3}breathes out a toxic cloud."),
-     ('p3c', .3, "The first enemy it sees on every diagonal {t:POISONED FOR 2 MOVES|ICE|100|bot|2}can't move, for two moves."),
-     ('p3d', .3, "Stockfish wants to {hi:f6|RED|1.6}move its queen. {k:b}It can't. {k:b1}{t:THE KING MOVES INSTEAD|WHITE|80|bot|1.6}It's poisoned.")],
+     ('p3b', .15, "But in a {k:a0}meltdown, it {k:a1}{t:TOXIC CLOUD!|A3|170|top|1.3}breathes out a toxic cloud."),
+     ('p3c', .3, "The first enemy it sees on every diagonal {t:POISONED FOR 2 MOVES|ICE|100|top|2}can't move, for two moves."),
+     ('p3d', .3, "Stockfish wants to {hi:f6|RED|1.6}move its queen. {k:b}It can't. {k:b1}{t:THE KING MOVES INSTEAD|WHITE|80|top|1.6}It's poisoned.")],
 ]
 POW4 = [
     [('p4a', 2.2, "{k:a}{z:full}The mutant brute {t:MOVES LIKE A ROOK|WHITE|92|bot}moves like a rook."),
@@ -73,7 +73,7 @@ POW4 = [
      ('p4c', .2, "it charges in a straight line, and it {k:a1}flattens {k:a2}every {k:a3}enemy in the way.")],
 ]
 POW5 = [
-    [('p5a', 2.2, "{k:a}{z:d5,1.2,.7}The Radiation Queen moves like a queen. But in a {k:a0}meltdown, she can {k:a1}{t:MUTATE!|A5|170|bot|1.3}mutate."),
+    [('p5a', 2.2, "{k:a}{z:d5,1.2,.7}The Radiation Queen moves like a queen. But in a {k:a0}meltdown, she can {k:a1}{t:MUTATION!|A5|170|bot|1.3}mutate."),
      ('p5b', .3, "Whatever she touches {t:JOINS MY SIDE|GOLD|130|top|2}joins my side, as a mutant."),
      ('p5c', .4, "That rook is a mutant brute now. It even gets {t:ITS OWN POWER|A4|100|top|1.8}its own power.")],
 ]
