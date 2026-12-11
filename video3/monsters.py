@@ -1,588 +1,414 @@
-"""monsters.py - THE ART OF THIS VIDEO (example theme: monsters from the dark side of the Moon).
-Rewrite this file for every new theme. The engine only uses the interface below; everything else is free.
-
-INTERFACE (used by engine.py, render.py, make_thumbs.py, check.py)
-  KINDS = ('pup', 'prowler', 'howler', 'brute', 'alpha', 'silver')   fixed internal names:
-          pup = pawn monster, prowler = knight monster, howler = bishop monster, brute = rook monster,
-          alpha = queen monster (the boss), silver = Stockfish's pawns in the final battle (the weakness, e.g. sun pawns)
-  draw(c, kind, x, yb, h, t, act=0., flip=False)  draw one monster, base centre at (x, yb), h pixels tall, time t (s),
-          act 0..1 = action pose (jaws open, leap, power), flip = mirror
-  sprite(kind, t, act=0., px=300) -> skia.Image   cached small picture (same layout as draw: 1.5*px wide, 1.12*px tall,
-          base centre at (0.75*px, 1.1*px)); artkit.monster_api() builds both draw and sprite for you
-  TOPS  {kind: highest y drawn at rest in the 1000x1100 box}   (scales the box so h = real height)
-  EYES  {kind: [(x, y, r), ...]} eye positions at rest (artkit.record_eyes; may be {} -> no glowing eyes in silhouettes)
-  weye(c, x, y, r, look, a, tilt, t, seed)       one glowing monster eye (outro "eyes in the dark", optional)
-  THUMB dict (optional) for make_thumbs.py:
-          kind  = which monster bites the queen on the thumbnail (should be LIGHT/WHITE in colour)
-          h     = its height in the 1920x1080 thumbnail canvas, act = pose, flip = face left
-          mouth = (dx, dy) of its mouth relative to (x, yb) as fractions of h (where the bitten chunk is held)
-          whiten = 0..1 automatic snow-white recolour for dark monsters (0 = keep colours)
-          accent = 0xAARRGGBB glow colour behind it
-  thumb_setup() (optional) sets thumbnail-only switches before the thumbnail is drawn
-  python monsters.py  -> tmp/monsters.png (look at it!)
+"""monsters.py - THE ART OF THIS VIDEO: radioactive MUTANTS from a secret lab.
+Interface: see the template notes (KINDS, draw, sprite, TOPS, EYES, weye, THUMB, thumb_setup).
 
 THIS THEME
-  pup     = CRATER CRAWLER  (pawn)   round moon-rock creature, 6 spindly legs, glowing cyan eyes
-  prowler = MOON WORM       (knight) pale segmented worm, lamprey mouth, knight S-curve silhouette
-  howler  = SHADOW WALKER   (bishop) dark shadow wraith, pointed hood, wispy edges, long clawed arms
-  brute   = ROCK GOLEM      (rook)   stacked moon-rock tower, cyan glowing cracks, huge stone fists
-  alpha   = THE ECLIPSE     (queen)  black round head, gold corona ring, cyan slit eyes, wide jagged mouth
-  silver  = SUN PAWN        (Stockfish) warm glowing gold pawn with a worried face
+  pup     = GLOWING RAT        (pawn)   chubby pale rat sitting up, big ears, buck teeth, green glowing veins + eyes, long tail
+  prowler = TWO-HEADED HOUND   (knight) pale mutant dog, neck curving up like a knight, TWO snarling heads
+  howler  = TOXIC PROPHET      (bishop) robed hooded figure with a gas mask (two glowing green lenses), toxic smoke
+  brute   = MUTANT BRUTE       (rook)   hunched pale hulk, rook battlement shoulder plates, giant fists, glowing veins
+  alpha   = RADIATION QUEEN    (queen)  tall pale queen, radiation-symbol crown halo, glowing eyes, toxic gown, energy hands
+  silver  = LEAD PAWN          (Stockfish) heavy grey lead pawn with rivets and a worried face
 """
 import math, random
 import skia
 from fx import *
 import artkit as P
-from artkit import (INKB, IVORY, LW, GOLD, CLAW, CRACK, smooth, lin, rad, halo, box, solid, limb, cracks, base,
-                       blink_at, twitch, rot, moved, oval, ellipse_pts, curve, tube, at, edge, shag, strokes, claw,
-                       fang, tuft, mouth_hole, claw_marks)
+from artkit import (INKB, LW, CLAW, smooth, lin, rad, halo, box, solid, limb, base, blink_at, oval, curve, tube, at,
+                    shag, strokes, claw, fang, mouth_hole)
 from artkit import eye as _p_eye
 
+AMB   = 0xFF7CFF3A   # toxic green glow
+AMB_L = 0xFFDDFFC8
+AMB_D = 0xFF2E9A22
+P.IRIS['mut'] = [0xFFF4FFE8, 0xFFB8FF6A, 0xFF4ACC22, 0xFF185A0A]
 
-def eye(c, x, y, r, look=(0, 0), lid=0., tilt=1, glow=1., blink=0., style=None, brow=None):
-    """artkit.eye, but every moon eye is cyan with a cyan glow (Stockfish's 'red' eye stays red)"""
-    if style is None: style = 'moon'
+FLESH  = [0xFFF4F6EC, 0xFFCCD4BE, 0xFF7E8A72]    # pale mutant skin: light, mid, dark
+FLESH2 = [0xFFE8EADF, 0xFFB4BCA6, 0xFF6A7460]
+PINK   = [0xFFFFD8DE, 0xFFF0A0B0, 0xFFB05A70]    # ears, nose, tail
+ROBE   = [0xFFE6E8DA, 0xFFAEB59C, 0xFF5E6650]    # prophet robe (light so the white side reads)
+METAL  = [0xFFB8C0C8, 0xFF7A848E, 0xFF3C444C]
+QUEEN  = [0xFFF6F0FF, 0xFFCFC0E6, 0xFF7E6A9C]
+LEAD   = [0xFFA8B0BA, 0xFF6E7682, 0xFF343A44]
+BASE_C = [0xFFF2F4EC, 0xFFC4CCB8, 0xFF7A8670]
+
+EYE_K, EYE_GLOW = 1., 0.
+
+
+def eye(c, x, y, r, look=(0, 0), lid=0., tilt=1, glow=1., blink=0., brow=None):
     old = P.AMB
-    if style != 'red': P.AMB = 0xFF7FF4FF
-    try: _p_eye(c, x, y, r, look, lid, tilt, glow, blink, style, brow)
+    P.AMB = AMB
+    try: _p_eye(c, x, y, r, look, lid, tilt, glow, blink, 'mut', brow)
     finally: P.AMB = old
-
-# glow colours of this theme (eyes); claw_marks keeps artkit's amber unless artkit.AMB is changed
-AMB   = 0xFF7FF4FF   # cyan core glow
-AMB_L = 0xFFCCFAFF   # pale cyan
-AMB_D = 0xFF2A8898   # deep teal
-
-# ---- palette -------------------------------------------------------
-MOON   = [0xFFC9CED8, 0xFF8A90A0, 0xFF3E4352]   # moon rock: light, mid, dark
-MOON_D = [0xFFACB2C0, 0xFF686E80, 0xFF2A2E3C]   # darker rock
-WORM   = [0xFFE8ECF4, 0xFFBCC0CC, 0xFF7E8494]   # pale segmented worm flesh
-VDARK  = [0xFF2A2438, 0xFF181424, 0xFF0A0810]   # deep shadow/void
-SHADOW_MID = 0xFF3A3050                          # violet-dark for arms
-
-P.IRIS['moon'] = [0xFFE0FCFF, 0xFF7FF4FF, 0xFF18A8CC, 0xFF0A4A5C]   # cyan iris
-
-# thumbnail-only switches (the video art never changes them)
-NO_CROWN   = False
-EYE_K      = 1.
-EYE_GLOW   = 0.
-NO_SKIRT   = False
-SNOUT      = 0.        # no-op here (kept for API compat)
-DROOL      = False     # no-op
-DARK_BELLY = False     # no-op
-SLIM       = 1.
-FANG_K     = 1.
-ALPHA_POSE = {}
-HEAD_K     = 1.        # thumbnails: bigger Eclipse head
 
 
 def weye(c, x, y, r, look, a, tilt, t, seed):
-    """glowing cyan moon eye (render.py calls monsters.weye for eyes glowing in the dark)"""
-    eye(c, x, y, r * EYE_K, look, .55 + .3 * a, tilt, 1.3 + .6 * a, blink_at(t, seed), 'moon', [MOON[1], MOON[2]])
+    eye(c, x, y, r * EYE_K, look, .5 + .3 * a, tilt, 1.3 + .6 * a, blink_at(t, seed) if a < .5 else 0., [FLESH[1], FLESH[2]])
 
 
-def moon_crack(c, x0, x1, y0, y1, seed=1, n=4):
-    """glowing cyan crack lines on a surface"""
+def veins(c, x0, y0, x1, y1, seed, n=4, a=0.):
+    """glowing green veins on mutant skin"""
     rr = random.Random(seed)
     for _ in range(n):
         x, y = rr.uniform(x0, x1), rr.uniform(y0, y1)
         pts = [(x, y)]
-        for k in range(3):
-            x += rr.uniform(-30, 30)
-            y += rr.uniform(14, 34)
+        sg = rr.choice((-1, 1))
+        for k in range(4):
+            x += rr.uniform(10, 28) * sg
+            y += rr.uniform(-14, 14)
             pts.append((x, y))
-        c.drawPath(smooth(pts, False, 0.), paint(MOON[2], 9))
-        c.drawPath(smooth(pts, False, 0.), paint(AMB, 3))
+        c.drawPath(smooth(pts, False, .5), paint(alpha(AMB_D, .7), 8))
+        c.drawPath(smooth(pts, False, .5), paint(alpha(AMB, .75 + .25 * a), 3.5))
 
 
-# ---------------------------------------------------------------- pup = CRATER CRAWLER
+def goo_drip(c, x, y, ln, t, seed):
+    k = (t * .6 + seed * .37) % 1.
+    l = ln * (.4 + .6 * k)
+    c.drawPath(smooth([(x - 7, y), (x - 5, y + l * .7), (x, y + l), (x + 5, y + l * .7), (x + 7, y)], True, .6), paint(AMB))
+    c.drawPath(smooth([(x - 7, y), (x - 5, y + l * .7), (x, y + l), (x + 5, y + l * .7), (x + 7, y)], True, .6), paint(INKB, 3))
+
+
+def lab_base(c, x0, x1, ring):
+    base(c, x0, x1, ring, BASE_C)
+    c.drawRect(skia.Rect.MakeLTRB(x0 + 40, 884, x1 - 40, 890), paint(alpha(AMB, .55)))
+
+
+# ---------------------------------------------------------------- pup = GLOWING RAT
 def pup(c, t, a):
-    """pawn: moon-rock creature – stone cone body with craters, round head on top, 6 spindly legs; act = crouch+spring"""
-    w = math.sin(t * 2.2)
-    base(c, 225, 775, (262, 888, 738), MOON)
-    c.drawOval(skia.Rect.MakeLTRB(282, 870, 718, 906), paint(0x3A20102A))
-    # stone cone body (the pawn piece shape) – extends up to y=490 so the head ball nests in top
-    cone = shag([(432, 490), (568, 490), (600, 600), (640, 730), (690, 898),
-                 (310, 898), (360, 730), (400, 600)], 30,
-                lambda x, y: 14 if y < 760 else 2, (0, .5), 5)
-    def cdeco():
-        c.drawRect(skia.Rect.MakeLTRB(290, 474, 710, 910),
-                   lin((0, 474), (0, 900), [MOON[0], MOON[1], MOON[2]]))
-        moon_crack(c, 360, 640, 650, 790, 4, 3)
-        strokes(c, 320, 500, 680, 720, 28, 16, 4)
-        # craters on the cone body
-        for cx_, cy_, cr_ in ((440, 600, 20), (560, 630, 16), (490, 695, 18), (606, 718, 13), (422, 745, 12)):
-            c.drawCircle(cx_, cy_, cr_, paint(MOON[2]))
-            c.drawCircle(cx_ + cr_ * .3, cy_ - cr_ * .28, cr_ * .38, paint(0x55FFFFFF))
-    solid(c, cone, MOON, LW, (-26, -8), True, cdeco)
-    # 6 spindly bent legs from the cone sides (3 per side), lowest legs touch base ring
+    w = math.sin(t * 2.4)
+    lab_base(c, 230, 770, (270, 888, 730))
+    hop = 40 * a
+    c.save(); c.translate(0, -hop)
+    # tail curling behind
+    tail = curve([(610, 840, 22), (700, 800, 18), (760, 720, 14), (740, 640, 10), (690, 610 + 10 * w, 7)], 10)
+    tp, _ = tube(tail)
+    solid(c, tp, PINK, 9, (-6, -4), False)
+    # hind legs / feet
     for sx in (-1, 1):
-        for k in range(3):
-            bx = 500 + sx * (162 + k * 8)
-            by_b = 610 + k * 72
-            kx = 500 + sx * (232 + k * 18)
-            ky = by_b + 50 + k * 10
-            fx = 500 + sx * (290 + k * 22)
-            fy = by_b + 110 + k * 18
-            limb(c, [(bx, by_b), (kx, ky), (fx, fy)], [10, 7, 5], MOON_D, 7., False)
-            claw(c, fx, fy, 90 + sx * 15, 15, 4, CLAW, 0, 4)
-    # round moon-rock HEAD ball – at calm pose sits low, nested in the cone top
-    hy_h = 528 - 82 * a   # rises on jump; at a=0 center is INSIDE the cone top
-    rx_, ry_ = 148, 144 + 20 * a * (1 - a)
-    head_ball = oval(500, hy_h, rx_, ry_)
+        solid(c, oval(500 + sx * 120, 860, 74, 36), FLESH, LW, (-10, -6))
+        for k in range(3): claw(c, 500 + sx * 120 + (k - 1) * 26 - sx * 30, 884, 90, 16, 5, CLAW, 0, 4)
+    # round body (pawn belly)
+    bp = oval(500, 700, 190, 182 - 16 * a)
+    def bdeco():
+        c.drawRect(skia.Rect.MakeLTRB(300, 510, 700, 890), lin((0, 520), (0, 880), [FLESH[0], FLESH[1], FLESH[2]]))
+        c.drawOval(skia.Rect.MakeLTRB(400, 620, 600, 860), paint(0x55FFFFFF))
+        veins(c, 340, 600, 660, 820, 5, 5, a)
+        strokes(c, 320, 540, 680, 860, 36, 14, 3, 100, 0x40FFFFFF, 0x24000000)
+    solid(c, bp, FLESH, LW, (-30, -8), True, bdeco)
+    # little front paws
+    for sx in (-1, 1):
+        limb(c, [(500 + sx * 120, 610), (500 + sx * (150 + 30 * a), 680 - 40 * a), (500 + sx * (110 + 40 * a), 700 - 90 * a)],
+             [30, 24, 18], FLESH, 9.)
+        for k in range(3): claw(c, 500 + sx * (110 + 40 * a) + (k - 1) * 10, 700 - 90 * a + 10, 90, 14, 4, CLAW, 0, 4)
+    # head
+    hy = 430 - 10 * a
+    for sx in (-1, 1):   # ears
+        ex, ey = 500 + sx * 128, hy - 112
+        solid(c, oval(ex, ey, 74, 80), FLESH, LW, (-10, -6))
+        c.drawOval(skia.Rect.MakeLTRB(ex - 44, ey - 50, ex + 44, ey + 48), rad(ex, ey, 50, [PINK[0], PINK[1], PINK[2]]))
+    hp = smooth([(500, hy - 150), (610, hy - 110), (650, hy - 20), (600, hy + 70), (540, hy + 120), (500, hy + 132),
+                 (460, hy + 120), (400, hy + 70), (350, hy - 20), (390, hy - 110)], True, .9)
     def hdeco():
-        strokes(c, 500 - rx_, hy_h - ry_, 500 + rx_, hy_h + ry_, 24, 12, 71)
-        moon_crack(c, 420, 580, hy_h - 50, hy_h + 60, 7, 3)
-        for cx_, cy_, cr_ in ((456, hy_h - 48, 20), (548, hy_h - 14, 15), (482, hy_h + 48, 13)):
-            c.drawCircle(cx_, cy_, cr_, paint(MOON[2]))
-            c.drawCircle(cx_ + cr_ * .3, cy_ - cr_ * .3, cr_ * .38, paint(0x55FFFFFF))
-    solid(c, head_ball, MOON, LW, (-22, -10), True, hdeco)
-    # big glowing cyan eyes on the head
+        c.drawRect(skia.Rect.MakeLTRB(340, hy - 160, 660, hy + 140), lin((0, hy - 150), (0, hy + 130), [FLESH[0], FLESH[1]]))
+        veins(c, 400, hy - 120, 600, hy - 30, 9, 3, a)
+    solid(c, hp, FLESH, LW, (-24, -10), True, hdeco)
+    # glowing eyes
     r = 34 * EYE_K
     if EYE_GLOW:
-        for ex in (450, 550):
-            halo(c, ex, hy_h - 24, r * 3., EYE_GLOW, AMB)
-    weye(c, 450, hy_h - 24, r, (.2,  .18), a,  1, t, 11)
-    weye(c, 550, hy_h - 24, r, (-.2, .18), a, -1, t, 12)
-    # small mouth with tiny fangs
-    d = 24 + 44 * a
-    if d > 4:
-        mouth_hole(c, [(462, hy_h + 60), (500, hy_h + 68), (538, hy_h + 60),
-                       (548, hy_h + 76 + d * .4), (520, hy_h + 92 + d),
-                       (500, hy_h + 96 + d), (480, hy_h + 92 + d),
-                       (452, hy_h + 76 + d * .4)], hy_h + 60, hy_h + 96 + d)
-        for sx_ in (-1, 1):
-            fang(c, 500 + sx_ * 24, hy_h + 68, -(10 + 5 * a), sx_ * 2, 7)
-
-
-# ---------------------------------------------------------------- prowler = MOON WORM
-def prowler(c, t, a):
-    """knight: pale segmented worm bursting from cracked stone knight; act = lamprey mouth gapes wide"""
-    w = math.sin(t * 1.9)
-    base(c, 205, 800, (256, 888, 752), MOON)
-    c.drawOval(skia.Rect.MakeLTRB(270, 862, 740, 900), paint(0x3A20102A))
-    c.save()
-    c.rotate(-8 * a + w * .4, 520, 900)
-    # small stone collar at the BASE only (y=810-910) – worm bursts out above
-    neck_pts = [(424, 820), (500, 802), (576, 820), (610, 866), (650, 912),
-                (350, 912), (390, 866)]
-    neck = shag(neck_pts, 20, lambda x, y: 8 if y < 860 else 2, (0, .4), 9)
-    def ndeco():
-        c.drawRect(skia.Rect.MakeLTRB(338, 800, 662, 918),
-                   lin((0, 800), (0, 912), [MOON[0], MOON[1], MOON[2]]))
-        moon_crack(c, 380, 620, 826, 876, 9, 3)
-    solid(c, neck, MOON, LW, (-22, -8), True, ndeco)
-    # worm body: WIDE tube that curves from base up and left (knight silhouette)
-    spine = curve([(516, 876, 96), (524, 764, 88), (516, 652, 80),
-                   (496, 542, 70), (460, 432, 60), (408, 330, 50),
-                   (352, 236, 40), (308, 158, 30), (276, 108, 22)], 10)
-    wp, WS = tube(spine)
-    # draw worm body with gradient and segment rings
-    def wdeco():
-        b = wp.getBounds()
-        c.drawRect(skia.Rect.MakeLTRB(b.left(), b.top(), b.right(), b.bottom()),
-                   lin((b.left(), 0), (b.right(), 0), [WORM[0], WORM[1], WORM[2]]))
-        strokes(c, b.left(), b.top(), b.right(), b.bottom(), 22, 12, 23, 110, 0x48FFFFFF, 0x28000000)
-    solid(c, wp, WORM, 14, (-14, -8), True, wdeco)
-    # segment ring grooves (more prominent)
-    Lw = WS[-1][7]
-    s_ = 28.
-    while s_ < Lw - 14:
-        q = at(WS, s_)
-        c.drawOval(skia.Rect.MakeLTRB(q[0] - q[6] * .90, q[1] - q[6] * .20,
-                                      q[0] + q[6] * .90, q[1] + q[6] * .20),
-                   paint(alpha(INKB, .50), 5))
-        s_ += max(16., q[6] * 1.2)
-    # lamprey mouth (large disc, facing left)
-    hx, hy = 276, 106
-    mr = 60 + 30 * a   # much larger head
-    # dark inner cavity
-    c.drawCircle(hx, hy, mr, paint(INKB))
-    c.drawCircle(hx, hy, mr - 2, rad(hx, hy, mr, [0xFF1A0806, 0xFF3A1810, 0xFF6A2820], [0, .5, 1]))
-    # two rings of teeth
-    for ring in range(2):
-        tr = mr * (.87 - ring * .28)
-        nt = 12 - ring * 2
-        for k in range(nt):
-            ang = k / nt * math.tau
-            tx_, ty_ = hx + tr * math.cos(ang), hy + tr * math.sin(ang)
-            ang_in = math.atan2(hy - ty_, hx - tx_)
-            tooth_len = 10 + 5 * a + ring * 3
-            x1_, y1_ = tx_ + math.cos(ang_in) * tooth_len, ty_ + math.sin(ang_in) * tooth_len
-            c.drawPath(smooth([(tx_ + math.cos(ang_in - .3) * 5, ty_ + math.sin(ang_in - .3) * 5),
-                               (x1_, y1_),
-                               (tx_ + math.cos(ang_in + .3) * 5, ty_ + math.sin(ang_in + .3) * 5)], True, .4),
-                       paint(0xFFEEEEEE))
-            c.drawLine(tx_, ty_, x1_, y1_, paint(INKB, 3))
-    # outer head disc
-    head_p = oval(hx, hy, mr + 12, mr + 12)
-    solid(c, head_p, WORM, 14, (-12, -8))
-    # two glowing cyan eyes just above the head disc
-    r = 22 * EYE_K
-    if EYE_GLOW:
-        halo(c, hx, hy - mr - 16, r * 2.8, EYE_GLOW, AMB)
-    weye(c, hx - 24, hy - mr - 16, r, (.1,  .3), a,  1, t, 21)
-    weye(c, hx + 24, hy - mr - 16, r, (-.1, .3), a, -1, t, 22)
-    c.restore()
-    if a > .1:   # motion lines (sprinting)
-        for k in range(4):
-            y_ = 260 + k * 90 + (k % 2) * 20
-            x0_ = 790 + (k % 2) * 30
-            ln_ = 140 * a * (1 - .12 * k)
-            c.drawLine(x0_, y_, x0_ + ln_, y_ + 7, paint(alpha(INKB, a), 10))
-            c.drawLine(x0_ + 10, y_, x0_ + ln_ * .7, y_ + 5, paint(alpha(AMB_L, .8 * a), 3))
-
-
-# ---------------------------------------------------------------- howler = SHADOW WALKER
-def howler(c, t, a):
-    """bishop: tall dark shadow wraith rising from stone bishop base; act = arms spread, smoky tendrils"""
-    w = math.sin(t * 1.7)
-    base(c, 240, 760, (282, 888, 718), MOON)
-    c.drawOval(skia.Rect.MakeLTRB(300, 870, 700, 906), paint(0x3A20102A))
-    # stone bishop lower body with cracks
-    body_stone = shag([(390, 580), (610, 580), (640, 680), (660, 800), (678, 900),
-                       (322, 900), (340, 800), (360, 680)], 32,
-                      lambda x, y: 12 if y < 800 else 2, (0, .5), 31)
-    def bsdeco():
-        c.drawRect(skia.Rect.MakeLTRB(310, 560, 690, 912),
-                   lin((0, 560), (0, 900), [MOON[0], MOON[1], MOON[2]]))
-        moon_crack(c, 350, 650, 720, 850, 13, 3)
-    solid(c, body_stone, MOON, LW, (-20, -8), True, bsdeco)
-    # shadow robe body (dark wispy shape)
-    robe = shag([(396, 586), (604, 586), (620, 660), (636, 780), (650, 892),
-                 (350, 892), (364, 780), (380, 660)], 36,
-                lambda x, y: 16 if y < 800 else 3, (0, .45), 61)
-    def rdeco():
-        c.drawRect(skia.Rect.MakeLTRB(330, 570, 670, 900),
-                   lin((0, 570), (0, 900), [VDARK[0], VDARK[1], VDARK[2]]))
-        c.drawRect(skia.Rect.MakeLTRB(330, 570, 670, 900),
-                   lin((330, 0), (670, 0), [0x00000000, 0x28483060, 0x00000000]))
-    solid(c, robe, VDARK, LW, (-18, -8), True, rdeco)
-    # hood: tall pointed shadow, bishop-mitre shape
-    hood = shag([(386, 592), (500, 48), (614, 592)], 28,
-                lambda x, y: 20 if y < 380 else 7, (.01, .18), 41, .2)
-    def hdeco():
-        c.drawRect(skia.Rect.MakeLTRB(360, 48, 640, 600),
-                   lin((0, 48), (0, 600), [VDARK[0], VDARK[1]]))
-        # subtle violet gleam up the hood
-        c.drawPath(smooth([(488, 580), (492, 300), (500, 60), (508, 300), (512, 580)], True, .6),
-                   lin((0, 60), (0, 580), [0x00000000, 0x30483060, 0x00000000]))
-    solid(c, hood, VDARK, LW, (-12, -10), True, hdeco)
-    # long thin dark arms
+        for ex in (450, 550): halo(c, ex, hy - 30, r * 3, EYE_GLOW, AMB)
+    weye(c, 450, hy - 30, r, (.15, .2), a, 1, t, 11)
+    weye(c, 550, hy - 30, r, (-.15, .2), a, -1, t, 12)
+    # pink nose + whiskers
+    c.drawOval(skia.Rect.MakeLTRB(474, hy + 64, 526, hy + 100), rad(500, hy + 76, 28, PINK))
+    c.drawOval(skia.Rect.MakeLTRB(474, hy + 64, 526, hy + 100), paint(INKB, 5))
     for sx in (-1, 1):
-        sh  = (500 + sx * 102, 636)
-        el  = (500 + sx * lerp(196, 266, a), 702 - 42 * a)
-        hd_ = (500 + sx * lerp(206, 328, a), lerp(822, 646, a))
-        limb(c, [sh, el, hd_], [24, 17, 12], VDARK, 10., False)
-        # claws at hand
-        for k in (-1, 0, 1):
-            claw(c, hd_[0] + k * 10 * sx, hd_[1], 90 + sx * 12 + k * 24,
-                 22, 5, [0xFFCCFAFF, 0xFF7FF4FF, 0xFF1A6688], .2 * sx, 5)
-        # smoky tendrils on act
-        if a > .18:
-            rr2 = random.Random(sx * 7 + 99)
-            for j in range(3):
-                tx_ = hd_[0] + sx * (38 + j * 32) * a
-                ty_ = hd_[1] - (18 + j * 38) * a
-                c.drawPath(smooth([(hd_[0], hd_[1]),
-                                   (lerp(hd_[0], tx_, .5), lerp(hd_[1], ty_, .5) + 18),
-                                   (tx_, ty_)], False),
-                           paint(alpha(0xFF4A3268, .55 * a), 7))
-    # two glowing cyan eyes deep in the hood shadow
-    r = 33 * EYE_K
-    if EYE_GLOW:
-        for ex in (442, 558):
-            halo(c, ex, 388, r * 3.2, EYE_GLOW, AMB)
-    weye(c, 442, 388, r, (.22,  .18), a,  1, t, 31)
-    weye(c, 558, 388, r, (-.22, .18), a, -1, t, 32)
+        for k in range(3):
+            c.drawLine(500 + sx * 40, hy + 92 + k * 8, 500 + sx * (150 + 10 * k), hy + 70 + k * 22 + 4 * w, paint(alpha(INKB, .8), 5))
+    # mouth with two big buck teeth
+    d = 10 + 40 * a
+    mouth_hole(c, [(470, hy + 108), (500, hy + 116), (530, hy + 108), (522, hy + 118 + d), (478, hy + 118 + d)], hy + 108, hy + 118 + d)
+    for sx in (-1, 1):
+        tb = box(500 + (sx - 1) * 17 + (1 if sx > 0 else 0) * 0, hy + 108, 30, 44 + 6 * a, 6)
+        solid(c, tb, [0xFFFFFCE8, 0xFFF2E4A8, 0xFFB8A060], 5, (-4, -2), False)
+    c.restore()
+    if a > .2:   # glow burst
+        halo(c, 500, 600 - hop, 320, .25 * a, AMB)
 
 
-# ---------------------------------------------------------------- brute = ROCK GOLEM
-def brute(c, t, a):
-    """rook: stacked moon-rock tower with glowing cyan cracks; act = fists raised, cracks flare"""
+# ---------------------------------------------------------------- prowler = TWO-HEADED HOUND
+def dog_head(c, hx, hy, s, a, t, seed, flip=False, rec=True):
+    c.save(); c.translate(hx, hy); c.scale(-s if flip else s, s)
+    # snout points left (-x)
+    skull = smooth([(40, -90), (110, -60), (120, 10), (80, 60), (0, 70), (-90, 54), (-130, 30), (-138, -4), (-110, -40), (-40, -70)], True, .8)
+    def sd():
+        c.drawRect(skia.Rect.MakeLTRB(-170, -100, 130, 80), lin((0, -90), (0, 70), [FLESH[0], FLESH[1], FLESH[2]]))
+        veins(c, -40, -60, 90, 30, seed, 3, a)
+    solid(c, skull, FLESH, LW / s, (-14, -8), True, sd)
+    # ear
+    solid(c, smooth([(30, -70), (90, -175), (130, -50)], True, .3), FLESH2, LW / s, (-6, -4))
+    c.drawPath(smooth([(52, -72), (90, -145), (112, -62)], True, .3), paint(PINK[1]))
+    # jaw (opens with act)
+    ja = 14 + 26 * a
+    jaw = smooth([(-150, 34), (-60, 56 + ja * .6), (40, 60), (40, 84 + ja * .4), (-80, 96 + ja), (-150, 60 + ja * .5)], True, .5)
+    mouth = smooth([(-158, 22), (40, 44), (40, 70 + ja * .5), (-150, 48 + ja)], True, .3)
+    c.drawPath(mouth, rad(-60, 50, 120, [0xFF5A1018, 0xFF2A0608]))
+    for x, y, ln in ((-112, 30, 34 + 8 * a), (-20, 40, 30 + 8 * a), (-80, 33, 16), (-50, 36, 16)):
+        fang(c, x, y, ln, 0, 12 if ln > 20 else 8)
+    solid(c, jaw, FLESH2, LW / s, (-8, -4), False)
+    for x in (-100, -30):
+        fang(c, x, 62 + ja * .9, -(24 + 6 * a), 0, 11)
+    # nose
+    c.drawOval(skia.Rect.MakeLTRB(-158, -12, -116, 22), paint(0xFF2A2A2A)); c.drawCircle(-144, -4, 6, paint(0xCCFFFFFF))
+    c.restore()
+    ex = hx - (-1 if flip else 1) * 20 * s
+    weye(c, ex, hy - 36 * s, 32 * s, (-.3 if not flip else .3, .1), a, 1, t, seed)
+    if EYE_GLOW: halo(c, ex, hy - 36 * s, 70 * s, EYE_GLOW, AMB)
+
+
+def prowler(c, t, a):
     w = math.sin(t * 2)
-    base(c, 205, 795, (258, 888, 742), MOON)
-    c.drawOval(skia.Rect.MakeLTRB(270, 862, 730, 900), paint(0x3A20102A))
-    # tower body
-    tw = box(292, 388, 416, 492, 24)
-    def twdeco():
-        # rock seam lines
-        for i, y_ in enumerate(range(408, 876, 54)):
-            c.drawLine(292, y_, 708, y_, paint(alpha(INKB, .5), 5))
-            for x_ in range(330 + (i % 2) * 50, 710, 100):
-                c.drawLine(x_, y_, x_, y_ + 54, paint(alpha(INKB, .4), 4))
-        strokes(c, 312, 408, 688, 872, 38, 15, 51, 80, 0x30FFFFFF, 0x28000000)
-        # glowing cyan cracks (brighter with act)
-        cr_a = .4 + .6 * a
-        rr3 = random.Random(17)
-        for _ in range(7):
-            x_ = rr3.uniform(330, 670)
-            y_ = rr3.uniform(440, 850)
-            pts_ = [(x_, y_)]
-            for __ in range(3):
-                x_ += rr3.uniform(-28, 28)
-                y_ += rr3.uniform(12, 30)
-                pts_.append((x_, y_))
-            c.drawPath(smooth(pts_, False, 0.), paint(MOON[2], 9))
-            c.drawPath(smooth(pts_, False, 0.), paint(alpha(AMB, cr_a), 4))
-            if cr_a > .7:
-                c.drawPath(smooth(pts_, False, 0.), paint(alpha(AMB_L, (cr_a - .7) * 2), 2))
-    solid(c, tw, MOON, LW, (-28, -8), True, twdeco)
-    # crenellations at top
-    for k, x_ in enumerate((292, 414, 538, 660)):
-        if k in (1, 2): continue
-        solid(c, box(x_, 358, 88, 52, 11), MOON, 12, (-8, -6))
-    # angry face panel
-    face = box(360, 448, 280, 196, 18)
-    def fdeco():
-        c.drawRect(skia.Rect.MakeLTRB(364, 452, 636, 640),
-                   lin((0, 452), (0, 640), [MOON_D[0], MOON_D[1]]))
-        # furrowed angry brow ridges
-        for sx_ in (-1, 1):
-            c.drawPath(smooth([(500 + sx_ * 10, 486), (500 + sx_ * 70, 456),
-                               (500 + sx_ * 112, 460), (500 + sx_ * 80, 480),
-                               (500 + sx_ * 40, 488)], True, .6),
-                       paint(MOON[2]))
-        # rectangular angry mouth gash
-        mh = 22 + 18 * a
-        c.drawRect(skia.Rect.MakeLTRB(392, 582, 608, 582 + mh), paint(INKB))
-        c.drawRect(skia.Rect.MakeLTRB(396, 586, 604, 578 + mh),
-                   lin((0, 586), (0, 578 + mh), [0xFF1A0806, 0xFF3C1812]))
-        for tx_ in range(402, 600, 32):
-            fang(c, tx_, 584, 9 + 4 * a, 0, 5)
-        for tx_ in range(402, 600, 32):
-            fang(c, tx_, 578 + mh, -(7 + 3 * a), 0, 4)
-    solid(c, face, MOON_D, 11, (-16, -8), True, fdeco)
-    # golem eyes
+    lab_base(c, 215, 785, (262, 888, 738))
+    # body chest block rising from the base, neck curving up-left (knight silhouette)
+    body = smooth([(330, 890), (330, 760), (380, 640), (430, 560), (470, 470), (560, 430), (650, 470), (690, 600),
+                   (700, 760), (690, 890)], True, .8)
+    def bd():
+        c.drawRect(skia.Rect.MakeLTRB(300, 420, 720, 900), lin((300, 0), (720, 0), [FLESH[0], FLESH[1], FLESH[2]]))
+        veins(c, 380, 560, 660, 840, 23, 3, a)
+        strokes(c, 340, 470, 690, 870, 40, 16, 7, 110, 0x40FFFFFF, 0x26000000)
+    solid(c, body, FLESH, LW, (-26, -8), True, bd)
+    # spiky mane along the back of the neck
+    for k in range(5):
+        x, y = 660 + k * 8, 230 + k * 50
+        c.drawPath(smooth([(x - 14, y), (x + 40, y - 20 - 6 * (k % 2)), (x + 10, y + 26)], True, .2), paint(FLESH[2]))
+        c.drawPath(smooth([(x - 14, y), (x + 40, y - 20 - 6 * (k % 2)), (x + 10, y + 26)], True, .2), paint(INKB, 6))
+    # front legs
+    for sx, xx in ((-1, 400), (1, 520)):
+        limb(c, [(xx, 760), (xx - 20, 830), (xx - 30, 880)], [44, 36, 30], FLESH, 10.)
+        for k in range(3): claw(c, xx - 56 + k * 18, 884, 100, 16, 5, CLAW, 0, 4)
+    # two necks branching from the chest, each with its own snarling head (both face left: knight silhouette)
+    lift = -20 * a
+    for (bx, by), (hx, hy), wd in (((600, 520), (620, 170 + lift + 4 * w), 70), ((470, 560), (330, 390 + lift - 4 * w), 78)):
+        nk = curve([(bx, by, wd), ((bx + hx) / 2 + 30, (by + hy) / 2, wd * .85), (hx + 40, hy + 30, wd * .7)], 8)
+        npth, _ = tube(nk)
+        def nd(npth=npth):
+            bb = npth.getBounds()
+            c.drawRect(bb, lin((bb.left(), 0), (bb.right(), 0), [FLESH[0], FLESH[1], FLESH[2]]))
+        solid(c, npth, FLESH, LW, (-16, -8), True, nd)
+    dog_head(c, 620, 170 + lift + 4 * w, .82, a, t, 21)
+    dog_head(c, 330, 390 + lift - 4 * w, .95, a, t, 22)
+    if a > .3:
+        goo_drip(c, 230, 470, 70, t, 2)
+        goo_drip(c, 330, 300, 60, t, 5)
+
+
+# ---------------------------------------------------------------- howler = TOXIC PROPHET
+def howler(c, t, a):
+    w = math.sin(t * 1.7)
+    lab_base(c, 235, 765, (280, 888, 720))
+    # toxic cloud behind (grows with act)
+    for k in range(7):
+        ang = k / 7 * math.tau + t * .3
+        rr = 260 + 60 * a
+        x, y = 500 + rr * math.cos(ang) * .8, 470 + rr * math.sin(ang) * .6
+        halo(c, x, y, 120 + 60 * a, .18 + .3 * a, AMB)
+    # robe (bishop body)
+    robe = shag([(420, 470), (580, 470), (620, 600), (650, 760), (690, 892), (310, 892), (350, 760), (380, 600)], 34,
+                lambda x, y: 10 if y > 820 else 4, (0, .4), 31)
+    def rd():
+        c.drawRect(skia.Rect.MakeLTRB(300, 460, 700, 900), lin((300, 0), (700, 0), [ROBE[0], ROBE[1], ROBE[2]]))
+        c.drawRect(skia.Rect.MakeLTRB(484, 470, 516, 892), paint(alpha(AMB_D, .8)))
+        for y in (560, 700, 820):
+            c.drawRect(skia.Rect.MakeLTRB(330, y, 670, y + 14), paint(alpha(0xFFFFD23C, .9)))
+            c.drawRect(skia.Rect.MakeLTRB(330, y, 670, y + 14), paint(INKB, 3))
+    solid(c, robe, ROBE, LW, (-24, -8), True, rd)
+    # mitre hood (bishop) with a slit
+    hood = smooth([(370, 480), (380, 330), (440, 180), (500, 80), (560, 180), (620, 330), (630, 480)], True, .6)
+    def hd():
+        c.drawRect(skia.Rect.MakeLTRB(360, 70, 640, 490), lin((0, 80), (0, 480), [ROBE[0], ROBE[1], ROBE[2]]))
+        c.drawPath(smooth([(546, 116), (462, 248), (484, 266), (562, 140)], True, .3), paint(alpha(INKB, .75)))
+    solid(c, hood, ROBE, LW, (-20, -8), True, hd)
+    # gas mask face
+    mask = smooth([(410, 300), (500, 270), (590, 300), (600, 400), (560, 460), (500, 476), (440, 460), (400, 400)], True, .8)
+    solid(c, mask, [0xFF5A6452, 0xFF3A4234, 0xFF1C2218], LW, (-12, -8))
+    for sx, seed in ((-1, 31), (1, 32)):   # two round glowing lenses
+        ex = 500 + sx * 50
+        c.drawCircle(ex, 350, 40, paint(0xFF8A9488)); c.drawCircle(ex, 350, 40, paint(INKB, 7))
+        halo(c, ex, 350, 70 + 30 * a, .55 + .3 * a, AMB)
+        c.drawCircle(ex, 350, 28, rad(ex, 345, 28, [0xFFF4FFE8, 0xFFB8FF6A, 0xFF4ACC22]))
+        c.drawCircle(ex - 9, 340, 7, paint(0xDDFFFFFF))
+        if P._rec is not None: P._rec.append((ex, 350, 28))
+    # filter canister
+    solid(c, oval(500, 450, 46, 40), METAL, LW, (-8, -6))
+    for k in range(3): c.drawLine(470, 438 + k * 12, 530, 438 + k * 12, paint(INKB, 4))
+    # arms: one holds a glowing vial up on act
+    for sx in (-1, 1):
+        hand = (500 + sx * lerp(190, 250, a), lerp(700, 480, a) if sx > 0 else 690)
+        limb(c, [(500 + sx * 110, 520), (500 + sx * 180, 610), hand], [44, 36, 28], ROBE, 10.)
+        solid(c, oval(hand[0], hand[1], 26, 24), FLESH, LW, (-6, -4))
+        if sx > 0:
+            vx, vy = hand
+            solid(c, box(vx - 22, vy - 90, 44, 90, 14), [0xFFE8FFE0, AMB, AMB_D], 7, (-4, -2))
+            c.drawRect(skia.Rect.MakeLTRB(vx - 14, vy - 108, vx + 14, vy - 88), paint(0xFF6A4A2A))
+            halo(c, vx, vy - 45, 80, .4 + .4 * a, AMB)
+    # smoke wisps from the filter
+    for k in range(3):
+        ph = (t * .5 + k / 3) % 1
+        x, y = 500 + 60 * math.sin(ph * 6 + k), 450 - ph * 260
+        halo(c, x, y, 40 + 60 * ph, .45 * (1 - ph), AMB)
+
+
+# ---------------------------------------------------------------- brute = MUTANT BRUTE
+def brute(c, t, a):
+    w = math.sin(t * 2)
+    lab_base(c, 200, 800, (250, 888, 750))
+    # legs
+    for sx in (-1, 1):
+        solid(c, box(500 + sx * 120 - 70, 740, 140, 150, 40), FLESH2, LW, (-10, -6))
+    # huge hunched torso (rook block)
+    tor = smooth([(300, 420), (700, 420), (740, 560), (720, 760), (640, 800), (360, 800), (280, 760), (260, 560)], True, .5)
+    def td():
+        c.drawRect(skia.Rect.MakeLTRB(250, 400, 750, 810), lin((0, 420), (0, 800), [FLESH[0], FLESH[1], FLESH[2]]))
+        c.drawPath(smooth([(420, 520), (500, 560), (580, 520)], False), paint(alpha(INKB, .5), 7))   # pecs
+        c.drawLine(500, 560, 500, 760, paint(alpha(INKB, .4), 6))
+        for y in (620, 680):
+            c.drawLine(440, y, 560, y, paint(alpha(INKB, .35), 5))
+        veins(c, 300, 440, 700, 780, 41, 4, a)
+    solid(c, tor, FLESH, LW, (-30, -10), True, td)
+    # rook battlement shoulder plates (metal crown on the back)
+    # giant arms + fists (raised on act)
+    for sx in (-1, 1):
+        sh = (500 + sx * 200, 500)
+        el = (500 + sx * lerp(290, 300, a), lerp(640, 420, a))
+        fs = (500 + sx * lerp(270, 250, a), lerp(820, 240, a))
+        limb(c, [sh, el, fs], [96, 80, 72], FLESH, 12.)
+        f = oval(fs[0], fs[1], 92, 80)
+        def fd(fs=fs):
+            c.drawRect(skia.Rect.MakeLTRB(fs[0] - 100, fs[1] - 90, fs[0] + 100, fs[1] + 90), lin((0, fs[1] - 80), (0, fs[1] + 80), [FLESH[0], FLESH[2]]))
+            for k in range(3): c.drawLine(fs[0] - 50 + k * 34, fs[1] - 60, fs[0] - 50 + k * 34, fs[1] - 10, paint(alpha(INKB, .6), 6))
+        solid(c, f, FLESH, LW, (-12, -8), True, fd)
+        if a > .3: halo(c, fs[0], fs[1], 140, .35 * a, AMB)
+    # rook battlements: a metal crown on the back, clearly above the shoulders
+    solid(c, box(300, 300, 400, 60, 10), METAL, LW, (-8, -6))
+    for k in range(4):
+        x = 320 + k * 112
+        solid(c, box(x, 222, 74, 100, 8), METAL, LW, (-8, -6))
+        c.drawCircle(x + 37, 280, 8, paint(METAL[2]))
+    solid(c, oval(500, 400, 86, 74), FLESH, LW, (-12, -8))
+    weye(c, 466, 394, 20, (.1, .2), a, 1, t, 41)
+    weye(c, 534, 394, 20, (-.1, .2), a, -1, t, 42)
+    c.drawPath(smooth([(436, 366), (490, 380)], False), paint(INKB, 9))
+    c.drawPath(smooth([(564, 366), (510, 380)], False), paint(INKB, 9))
+    d = 10 + 30 * a
+    mouth_hole(c, [(456, 430), (544, 430), (536, 434 + d), (464, 434 + d)], 430, 434 + d)
+    for k in range(4): fang(c, 466 + k * 22, 430, 12, 0, 8)
+
+
+# ---------------------------------------------------------------- alpha = RADIATION QUEEN
+def trefoil(c, x, y, r, col, rot=0.):
+    c.save(); c.translate(x, y); c.rotate(rot)
+    for k in range(3):
+        a0 = -90 + k * 120 - 30
+        p = skia.Path()
+        p.arcTo(skia.Rect.MakeLTRB(-r, -r, r, r), a0, 60, True)
+        p.arcTo(skia.Rect.MakeLTRB(-r * .3, -r * .3, r * .3, r * .3), a0 + 60, -60, False)
+        p.close()
+        c.drawPath(p, paint(col))
+        c.drawPath(p, paint(INKB, 6))
+    c.drawCircle(0, 0, r * .18, paint(col)); c.drawCircle(0, 0, r * .18, paint(INKB, 6))
+    c.restore()
+
+
+def alpha_(c, t, a):
+    w = math.sin(t * 2)
+    lab_base(c, 175, 825, (236, 888, 764))
+    # radiation halo behind the head
+    hx, hy = 500, 250
+    halo(c, hx, hy - 10, 330, .45 + .3 * a, AMB)
+    c.drawCircle(hx, hy - 10, 190, paint(0xFFFFE23C))
+    c.drawCircle(hx, hy - 10, 190, paint(INKB, 9))
+    trefoil(c, hx, hy - 10, 180, 0xFF1A1A1A, t * 30 * (.3 + a))
+    # gown
+    gown = shag([(420, 420), (580, 420), (640, 560), (700, 740), (740, 892), (260, 892), (300, 740), (360, 560)], 40,
+                lambda x, y: 16 if y > 800 else 4, (0, .4), 61)
+    def gd():
+        c.drawRect(skia.Rect.MakeLTRB(250, 410, 750, 900), lin((250, 0), (750, 0), [QUEEN[0], QUEEN[1], QUEEN[2]]))
+        veins(c, 330, 500, 670, 820, 61, 4, a)
+        c.drawPath(smooth([(400, 440), (500, 520), (600, 440)], False), paint(alpha(0xFF8A40C8, .8), 14))
+    solid(c, gown, QUEEN, LW, (-28, -10), True, gd)
+    # arms with glowing energy hands
+    for sx in (-1, 1):
+        hand = (500 + sx * lerp(200, 300, a), lerp(640, 360, a))
+        limb(c, [(500 + sx * 90, 450), (500 + sx * 170, 540 - 40 * a), hand], [44, 36, 28], QUEEN, 10.)
+        halo(c, hand[0], hand[1], 70 + 50 * a, .6 + .3 * a, AMB)
+        c.drawCircle(hand[0], hand[1], 22 + 8 * a, paint(AMB_L))
+    # head
+    neck = box(474, 340, 52, 80, 18)
+    solid(c, neck, QUEEN, LW, (-8, -4))
+    head = smooth([(500, 150), (580, 180), (610, 260), (580, 340), (500, 372), (420, 340), (390, 260), (420, 180)], True, .9)
+    def hd():
+        c.drawRect(skia.Rect.MakeLTRB(380, 140, 620, 380), lin((0, 150), (0, 370), [QUEEN[0], QUEEN[1]]))
+        veins(c, 430, 170, 570, 230, 66, 3, a)
+    solid(c, head, QUEEN, LW, (-20, -10), True, hd)
+    # small crown points on top (queen)
+    c.drawRRect(rrect(415, 150, 170, 26, 8), paint(0xFF6A2A8A))
+    for k in range(5):
+        x = 430 + k * 35
+        c.drawPath(smooth([(x - 14, 170), (x, 112 - (12 if k == 2 else 0)), (x + 14, 170)], True, .1), paint(0xFFFFD23C))
+        c.drawPath(smooth([(x - 14, 170), (x, 112 - (12 if k == 2 else 0)), (x + 14, 170)], True, .1), paint(INKB, 5))
+        c.drawCircle(x, 110 - (12 if k == 2 else 0), 12, paint(AMB)); c.drawCircle(x, 110 - (12 if k == 2 else 0), 12, paint(INKB, 4))
     r = 30 * EYE_K
     if EYE_GLOW:
-        for ex in (432, 568):
-            halo(c, ex, 494, r * 3.5, .3 + .4 * a, AMB)
-    weye(c, 432, 494, r, (.18,  .14), a,  1, t, 51)
-    weye(c, 568, 494, r, (-.18, .14), a, -1, t, 52)
-    # arms: huge rock fists – tucked in so they don't overhang the cell
-    for sx in (-1, 1):
-        s0  = (500 + sx * 148, 452)
-        el  = (500 + sx * lerp(248, 236, a), lerp(518, 430, a))
-        hd_ = (500 + sx * lerp(246, 222, a), lerp(642, 318, a))
-        limb(c, [s0, el, hd_], [70, 58, 50], MOON, 13)
-        # stone fist
-        fist = oval(hd_[0], hd_[1], 56, 48)
-        def fistdeco(h=hd_):
-            strokes(c, h[0] - 56, h[1] - 48, h[0] + 56, h[1] + 48, 10, 10, 71)
-            moon_crack(c, h[0] - 34, h[0] + 34, h[1] - 26, h[1] + 26, 83 + int(h[0]), 2)
-        solid(c, fist, MOON, LW, (-16, -10), True, fistdeco)
-        for k in range(3):
-            claw(c, hd_[0] + sx * 30, hd_[1] - 18 + k * 14,
-                 sx * (68 + k * 18) + 10, 20, 6, CLAW, 0, 6)
+        for ex in (456, 544): halo(c, ex, 262, r * 3, EYE_GLOW, AMB)
+    weye(c, 456, 262, r, (.1, .1), a, 1, t, 51)
+    weye(c, 544, 262, r, (-.1, .1), a, -1, t, 52)
+    for sx in (-1, 1):   # stern brows
+        c.drawPath(smooth([(500 + sx * 20, 232), (500 + sx * 92, 214)], False), paint(INKB, 9))
+    d = 6 + 34 * a
+    mouth_hole(c, [(462, 312), (500, 318), (538, 312), (528, 320 + d), (472, 320 + d)], 312, 320 + d)
+    for k in range(4): fang(c, 472 + k * 19, 314, 9 + 4 * a, 0, 7)
+    c.drawPath(smooth([(462, 312), (500, 318), (538, 312)], False), paint(0xFF6A2A8A, 6))
 
 
-# ---------------------------------------------------------------- alpha = THE ECLIPSE
-def alpha_(c, t, a):
-    """queen: The Eclipse – black glossy head with gold corona, cyan slit eyes, wide jagged mouth, dark flowing robe"""
-    w  = math.sin(t * 2)
-    br = math.sin(t * 2.6)
-    base(c, 175, 825, (236, 888, 764), MOON)
-    c.drawOval(skia.Rect.MakeLTRB(250, 864, 750, 904), paint(0x3A20102A))
-    # clawed feet
-    for sx in (-1, 1):
-        x_ = 500 + sx * 108
-        ft = smooth([(x_ - 76, 908), (x_ - 66, 870), (x_, 852),
-                     (x_ + 66, 870), (x_ + 76, 908), (x_, 918)], True, .8)
-        solid(c, ft, MOON, 12, (-10, -8))
-        for k in range(4):
-            claw(c, x_ - 42 + k * 28, 908, 90, 24, 6, [AMB_L, AMB, AMB_D], .1 * sx, 5)
-    # dark flowing robe body
-    sc = 1 + .012 * br
-    robe_pts = [(500, 406), (618, 426), (698, 506), (718, 656), (726, 814),
-                (698, 904), (302, 904), (274, 814), (282, 656), (302, 506), (382, 426)]
-    tor = shag(robe_pts, 44, lambda x, y: 18 if y < 850 else 4, (0, .4), 61)
-    def tdeco():
-        c.drawRect(skia.Rect.MakeLTRB(252, 410, 748, 908),
-                   lin((0, 426), (0, 908), [VDARK[0], VDARK[1], VDARK[2]]))
-        c.drawPath(smooth([(300, 426), (282, 610), (292, 790), (312, 904), (410, 904)], False),
-                   paint(alpha(0x483060, .35), 32))
-        moon_crack(c, 316, 684, 762, 844, 65, 3)
-    c.save()
-    c.translate(500, 896)
-    c.scale(SLIM, sc)
-    c.translate(-500, -896)
-    solid(c, tor, VDARK, LW, (-28, -10), True, tdeco)
-    c.restore()
-    # torn stone skirt (queen piece shards)
-    if not NO_SKIRT:
-        skirt = smooth([(296, 762), (360, 732), (430, 762), (500, 730),
-                        (570, 762), (640, 732), (704, 762), (716, 904), (284, 904)], True, .3)
-        solid(c, skirt, MOON, LW, (-22, -8), True, lambda: moon_crack(c, 320, 680, 772, 832, 65, 4))
-    # dark arms with clawed hands
-    L_sh, R_sh = (394, 480), (606, 480)
-    L_el  = ALPHA_POSE.get('L_el', (lerp(300, 258, a), lerp(452, 534, a)))
-    L_pw  = ALPHA_POSE.get('L_pw', (lerp(276, 240, a), lerp(286, 418, a)))
-    R_el  = ALPHA_POSE.get('R_el', (lerp(700, 762, a), lerp(452, 390, a)))
-    R_pw  = ALPHA_POSE.get('R_pw', (lerp(724, 804, a), lerp(286, 218, a)))
-    limb(c, [L_sh, L_el, L_pw], [56, 46, 38], VDARK, 12)
-    limb(c, [R_sh, R_el, R_pw], [56, 46, 38], VDARK, 12)
-    for px_, py_, sx_ in ((L_pw[0], L_pw[1], -1), (R_pw[0], R_pw[1], 1)):
-        for k in range(4):
-            claw(c, px_ + sx_ * k * 11, py_ - k * 7,
-                 sx_ * (58 + k * 22) + 20, 26, 6, [AMB_L, AMB, AMB_D], .15 * sx_, 5)
-    # --- head: THE ECLIPSE – pure black disc, violet corona ring, angry almond eyes, violet grin ---
-    hx, hy = 500, 268
-    hr = 142
-    c.save()
-    c.translate(hx, hy + 40)
-    c.scale(HEAD_K, HEAD_K)
-    c.translate(-hx, -hy - 40)
-    corona_a = .66 + .34 * a
-    ring_r = hr + 16 + 10 * a   # corona ring radius
-
-    # 1. Soft violet outer glow (3 layers)
-    halo(c, hx, hy, ring_r * 2.4, .52 * corona_a, 0xFF5A28AA)
-    halo(c, hx, hy, ring_r * 1.56, .76 * corona_a, 0xFF9A68EE)
-    halo(c, hx, hy, ring_r * 1.14, .92 * corona_a, 0xFFD8C8FF)
-
-    # 2. Black glossy head disc (drawn after outer glow)
-    head_p = oval(hx, hy, hr, hr)
-    def ecdeco():
-        c.drawOval(skia.Rect.MakeLTRB(hx - hr * .54, hy - hr * .74, hx + hr * .18, hy - hr * .14),
-                   paint(alpha(0xFF3A2E50, .36)))
-    solid(c, head_p, [0xFF1C1828, 0xFF0A0814, 0xFF04020A], LW, (-10, -8), True, ecdeco)
-
-    # 3. Bright corona ring (drawn OVER the head edge)
-    c.drawCircle(hx, hy, ring_r + 2, paint(alpha(0xFFCCB0FF, .68 * corona_a), 24))  # soft glow
-    c.drawCircle(hx, hy, ring_r, paint(0xFFECDEFF, 13))  # crisp ring (thicker for board readability)
-    # short radial streamers
-    for k in range(20):
-        ang = k / 20 * math.tau + br * .05
-        fl = (20 + 14 * a) * (1 + .30 * math.sin(t * 4.6 + k * .88))
-        c.drawLine(hx + ring_r * math.cos(ang), hy + ring_r * math.sin(ang),
-                   hx + (ring_r + fl) * math.cos(ang), hy + (ring_r + fl) * math.sin(ang),
-                   paint(alpha(0xFFDDC8FF, .56 * corona_a), 2 + k % 2))
-
-    # 4. Big angry almond eyes - pale violet-white glow, inner corners LOW (V-angry)
-    e_r = 40 * EYE_K
-    for sx_ in (-1, 1):
-        ex = hx + sx_ * 60
-        ey_b = hy - 34
-        c.save()
-        c.translate(ex, ey_b)
-        c.rotate(-sx_ * 26)
-        halo(c, 0, 0, 64, .45 + .3 * a, 0xFFB890FF)
-        eye = smooth([(-50, 4), (-26, -16), (8, -20), (50, -6), (30, 14), (-12, 20)], True, .7)
-        c.drawPath(eye, rad(0, 0, 52, [0xFFFFFFFF, 0xFFF8EEFF, 0xFFD8B0FF, 0xFF9A50D8], [0, .35, .75, 1]))
-        c.drawPath(eye, paint(INKB, 5))
-        c.drawOval(skia.Rect.MakeLTRB(-6, -14, 6, 14), paint(0xFF2A0840))
-        c.restore()
-        # heavy brow wedge pressing down on the inner corner
-        c.drawPath(smooth([(hx + sx_ * 14, hy - 52), (hx + sx_ * 112, hy - 96),
-                           (hx + sx_ * 118, hy - 80), (hx + sx_ * 20, hy - 34)], True, .2),
-                   paint(0xFF02010A))
-        if P._rec is not None:
-            P._rec.append((ex, ey_b, e_r))
-
-    # 5. Wide crescent grin glowing violet-pink, black jagged fangs cut into it
-    gw = 112
-    gy0 = hy + 30
-    d = 30 + 42 * a
-    top, bot = [], []
-    for k in range(13):
-        u = k / 12 * 2 - 1
-        top.append((hx + gw * u, gy0 - 34 * u * u))
-        bot.append((hx + gw * u * .96, gy0 + d * (1 - u * u) + 6 - 34 * u * u))
-    ml = top + bot[::-1]
-    mp = smooth(ml, True, .2)
-    halo(c, hx, gy0 + d * .4, 84 + 26 * a, .4 + .3 * a, 0xFFE070FF)
-    c.drawPath(mp, rad(hx, gy0 + d * .3, gw, [0xFFFFFFFF, 0xFFFFD8FF, 0xFFE070F0, 0xFF9A30C8], [0, .3, .7, 1]))
-    c.save()
-    c.clipPath(mp, skia.ClipOp.kIntersect, True)
-    blk = paint(0xFF04020A)
-    n = 7
-    for k in range(n):
-        u0, u1 = k / n * 2 - 1, (k + 1) / n * 2 - 1
-        um = (u0 + u1) / 2
-        x0, x1, xm = hx + gw * u0, hx + gw * u1, hx + gw * um
-        yt0, yt1 = gy0 - 34 * u0 * u0 - 4, gy0 - 34 * u1 * u1 - 4
-        tl = (16 + 14 * a) * (1.25 - .5 * abs(um))
-        c.drawPath(smooth([(x0, yt0), (xm, gy0 - 34 * um * um + tl), (x1, yt1)], True, .05), blk)
-    for k in range(n - 1):
-        u0, u1 = (k + .5) / n * 2 - 1, (k + 1.5) / n * 2 - 1
-        um = (u0 + u1) / 2
-        x0, x1, xm = hx + gw * u0, hx + gw * u1, hx + gw * um
-        yb = lambda u: gy0 + d * (1 - u * u) + 10 - 34 * u * u
-        tl = (13 + 12 * a) * (1.2 - .5 * abs(um))
-        c.drawPath(smooth([(x0, yb(u0)), (xm, yb(um) - tl), (x1, yb(u1))], True, .05), blk)
-    c.restore()
-    c.drawPath(mp, paint(INKB, 5))
-    c.restore()
-
-
-# ---------------------------------------------------------------- silver = SUN PAWN
+# ---------------------------------------------------------------- silver = LEAD PAWN (Stockfish)
 def silver(c, t, a):
-    """Stockfish's sun pawn: warm glowing gold pawn shape with a worried face"""
-    SUN   = [0xFFFFFFFF, 0xFFFFF0A0, 0xFFFFD030]
-    SUN_D = [0xFFFFF0A0, 0xFFFFBB20, 0xFFCC7800]
-    base(c, 245, 755, (282, 888, 718), [0xFFFFFCE0, 0xFFFFEA80, 0xFFFFBB20])
-    # background sun glow
-    halo(c, 500, 390, 310, .58 + .2 * math.sin(t * 2.4), 0xFFFFD030)
-    # rotating rays
-    for k in range(8):
-        ang = k / 8 * math.tau + t * .4
-        r0 = 182
-        r1 = 236 + 18 * math.sin(t * 3.1 + k)
-        c.drawLine(500 + r0 * math.cos(ang), 390 + r0 * math.sin(ang),
-                   500 + r1 * math.cos(ang), 390 + r1 * math.sin(ang),
-                   paint(alpha(0xFFFFE050, .55), 7))
-    # pawn cone body
-    cone = smooth([(440, 560), (560, 560), (590, 660), (630, 790), (676, 898),
-                   (324, 898), (370, 790), (410, 660)], True, .6)
+    base(c, 245, 755, (282, 888, 718), LEAD)
+    cone = smooth([(440, 560), (560, 560), (590, 660), (630, 790), (676, 898), (324, 898), (370, 790), (410, 660)], True, .6)
     def sh():
-        c.drawRect(skia.Rect.MakeLTRB(310, 545, 690, 910),
-                   lin((0, 560), (0, 910), [0xFFFFFF80, 0xFFFFD040, 0xFFFFB020], [0, .4, 1]))
-        for k in range(3):
-            x_ = 420 + k * 26
-            c.drawLine(x_, 600, x_ - 40, 890, paint(0xAAFFFFFF, 10 - k * 3))
-    solid(c, cone, SUN, LW, (-28, -8), True, sh)
-    solid(c, box(330, 520, 340, 64, 30), SUN, LW, (-20, -8))
-    # round warm-glowing head
+        c.drawRect(skia.Rect.MakeLTRB(310, 545, 690, 910), lin((310, 0), (690, 0), [LEAD[0], LEAD[1], LEAD[2]]))
+        for x, y in ((400, 700), (600, 700), (370, 820), (630, 820), (500, 640)):
+            c.drawCircle(x, y, 10, paint(LEAD[2])); c.drawCircle(x - 3, y - 3, 4, paint(0x88FFFFFF))
+        c.drawLine(360, 760, 640, 760, paint(alpha(INKB, .5), 6))
+    solid(c, cone, LEAD, LW, (-28, -8), True, sh)
+    solid(c, box(330, 520, 340, 64, 30), LEAD, LW, (-20, -8))
     hd = oval(500, 382, 150, 150)
     def hdeco():
-        c.drawOval(skia.Rect.MakeXYWH(400, 272, 80, 60), paint(0xCCFFFFFF))
-    solid(c, hd, SUN, LW, (-28, -12), True, hdeco)
-    # worried face
+        c.drawOval(skia.Rect.MakeXYWH(400, 272, 80, 60), paint(0x88FFFFFF))
+    solid(c, hd, LEAD, LW, (-28, -12), True, hdeco)
+    label(c, 'Pb', 500, 860, 60, 0xFF1E242C, 'black', 'c')
     for sx in (-1, 1):
         x_ = 500 + sx * 52
         c.drawCircle(x_, 394, 20, paint(INKB))
         c.drawCircle(x_ - 6, 388, 6, paint(0xFFFFFFFF))
-        # worried brow (tilted inward toward nose)
         c.drawLine(x_ - 28 * sx, 354, x_ + 18 * sx, 366, paint(INKB, 11))
-    # small downward-curve worried mouth
     c.drawPath(smooth([(470, 452), (500, 466), (530, 452)], False), paint(INKB, 9))
-    # sparkle
-    ph = (t * .7) % 2.4
-    if ph < .6:
-        k = math.sin(ph / .6 * math.pi)
-        x_, y_ = 560, 300
-        for an in (0, 90):
-            c.save()
-            c.translate(x_, y_)
-            c.rotate(an + 45)
-            c.drawOval(skia.Rect.MakeXYWH(-46 * k, -7 * k, 92 * k, 14 * k), paint(0xFFFFFFFF))
-            c.restore()
+    # sweat drop
+    ph = (t * .8) % 1
+    dp = smooth([(620, 300 + 60 * ph), (634, 330 + 60 * ph), (620, 344 + 60 * ph), (606, 330 + 60 * ph)], True, .6)
+    c.drawPath(dp, paint(alpha(0xFFBFE8FF, .9))); c.drawPath(dp, paint(alpha(INKB, .9), 4))
 
 
 # ---------------------------------------------------------------- public interface
 KINDS = ('pup', 'prowler', 'howler', 'brute', 'alpha', 'silver')
 FUNCS = dict(pup=pup, prowler=prowler, howler=howler, brute=brute, alpha=alpha_, silver=silver)
-TOPS = dict(pup=240, prowler=56, howler=16, brute=322, alpha=-28, silver=200)
+TOPS = dict(pup=250, prowler=10, howler=80, brute=215, alpha=60, silver=230)
 draw, sprite, EYES = P.monster_api(FUNCS, TOPS)
 
-# the thumbnail: the crater crawler is the lightest monster (pale moon rock), so it bites the black queen
-THUMB = dict(kind='pup', h=760, act=1., flip=True, mouth=(.0, -.52), whiten=.35, accent=0xFF7FF4FF)
+# the thumbnail: the two-headed hound (pale) bites the black queen
+THUMB = dict(kind='prowler', h=800, act=.9, flip=True, mouth=(.30, -.55), whiten=0., accent=0xFF7CFF3A)
 
 
 def thumb_setup():
-    """thumbnail-only look: bigger glowing eyes"""
     global EYE_K, EYE_GLOW
-    EYE_K, EYE_GLOW = 1.25, .6
+    EYE_K, EYE_GLOW = 1.2, .5
 
 
 if __name__ == '__main__':

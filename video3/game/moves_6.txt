@@ -1,0 +1,47 @@
+STAGE 6: I WON in 23 moves (249 games searched, seed 976174684)
+step | who (me = my monsters, SF = Stockfish) | move | SAN | Stockfish eval in centipawns (+ = good for me, - = good for Stockfish) | what happened
+  s0  me  b1c3           Nc3        
+  s1  SF  d7d5           d5       -9  
+  s2  me  c3-d5-c7-a8               x pd5; x pc7; x ra8; HUNT c3-d5-c7-a8 (3 bites); BURNED by the weakness at a8; POWER TURN
+  s3  SF  e7e5           e5       342  
+  s4  me  d2d3           d3         
+  s5  SF  b8c6           Nc6      360  
+  s6  me  c2c3           c3         POWER TURN
+  s7  SF  g8f6           Nf6      313  
+  s8  me  g1f3           Nf3        
+  s9  SF  f8c5           Bc5      315  
+  s10 me  f3-e5-c6-d8               x pe5; x nc6; x qd8; HUNT f3-e5-c6-d8 (3 bites); BURNED by the weakness at d8; POWER TURN
+  s11 SF  e8g8           O-O      768  
+  s12 me  f2f3           f3         
+  s13 SF  c8f5           Bf5      762  
+  s14 me  c3-c5                     x bc5; LUNGE c3-c5; POWER TURN
+  s15 SF  f6d7           Nd7      919  
+  s16 me  d1d2           Qd2        
+  s17 SF  d7c5           Nxc5     906  x Pc5
+  s18 me  d3-f5                     x bf5; LUNGE d3-f5; POWER TURN
+  s19 SF  f8e8           Re8      1022  
+  s20 me  d2d5           Qd5        
+  s21 SF  b7b6           b6       988  
+  s22 me  d5-c5                     BITE nc5 TURNED; POWER TURN
+  s23 SF  b6c5           bxc5     1174  x Nc5
+  s24 me  a2a3           a3         
+  s25 SF  a7a5           a5       1201  
+  s26 me  a1a2           Ra2        POWER TURN
+  s27 SF  h7h5           h5       1181  
+  s28 me  d5c5           Qxc5       x pc5
+  s29 SF  a5a4           a4       1188  
+  s30 me  c5a5           Qa5        POWER TURN
+  s31 SF  e8c8           Rc8      1171  
+  s32 me  c1f4           Bf4        
+  s33 SF  g7g5           g5       1185  
+  s34 me  f4g5           Bxg5       x pg5; POWER TURN
+  s35 SF  h5h4           h4       1227  
+  s36 me  a5a4           Qxa4       x pa4
+  s37 SF  f7f6           f6       1247  
+  s38 me  g5                        HOWL froze pf6,ph4; POWER TURN
+  s39 SF  c8f8           Rf8      1278  
+  s40 me  a4d7           Qd7        
+  s41 SF  g8h8           Kh8      1294  
+  s42 me  h2-h4                     x ph4; LUNGE h2-h4; BURNED by the weakness at h4; POWER TURN
+  s43 SF  h8g8           Kg8      9999  
+  s44 me  d7h7           Qh7#       

@@ -306,6 +306,7 @@ def play(t, name, *a):
     elif name == 'burn': S(0, sizzle(1.2), .9, 0, .2); S(.05, scream(1.1), .32, 0, .5); S(0, impact(.6), .5)
     elif name == 'shine': S(0, bell(2637, 1.), .2, -.2, .8); S(.08, bell(3136, 1.), .16, .2, .8); S(.16, bell(3951, 1.), .12, 0, .8)
     elif name == 'error': [S(.3 * k, (sweep(200, 196, .24) + .5 * sweep(400, 392, .24)) * env(int(.24 * SR), .004, 4), .42) for k in range(2)]; S(.6, popup(160), .3)
+    elif name == 'alarm': [S(.62 * k, (sweep(640, 980, .3, .5) * env(int(.3 * SR), .01, 3)), .2, (-1) ** k * .3, .5) for k in range(a[0] if a else 3)]
     elif name == 'pop': S(0, popup(400), .42)
     elif name == 'tick': S(0, click(300, .06), .3)
     elif name == 'button': S(-.72, whoosh(.45), .45); S(0, click(220, .16), 1.4); S(0, impact(.7), .75, 0, .3)

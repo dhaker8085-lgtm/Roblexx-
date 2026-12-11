@@ -613,7 +613,7 @@ def hud(c, G, t, danger=0.):
     if th.startswith('!'): th, mood = th[1:], 'bad'
     panel(c, 1500, 40, 384, 100, bc)
     avatar_fish(c, 1514, 52, 76, t, mood=mood)
-    label(c, 'STOCKFISH 19', 1606, 88, 32, WHITE, 'title')
+    label(c, getattr(TH, 'SF_NAME', 'STOCKFISH 18'), 1606, 88, 32, WHITE, 'title')
     label(c, 'chess engine', 1606, 120, 22, 0xFFD9BBA0, 'bold')
     panel(c, 1500, 158, 384, 506, bc)
     label(c, 'WHAT STOCKFISH SEES', 1692, 198, 25, 0xFF8FE3D0, 'black', 'c')
@@ -1077,13 +1077,29 @@ def setup_intro():
       sf     (optional)        Stockfish sees the queen monster and shows an error box (err)
       so     the big question (beat)          but    the final twist: the weakness (silver)"""
     k = ik
-    names = ['normal', 'pawns', 'knight', 'bishop', 'rook', 'queen'] + (['sf'] if has('sf') else []) + ['so', 'but']
-    INTRO_CUTS[:] = [('hook', 0.)] + [(n, k(n) - .12) for n in names]
-    SFX.extend([(.05, 'powerturn'), (.05, 'wind')])
-    if has('hook'): SFX.append((k('hook') - .05, 'impact'))
-    SFX.extend((.8 + .7 * j, 'i_rattle') for j in range(int(max(0, k('normal') - 1.3) / .7)))
-    SFX.extend([(k('normal'), 'i_open'), (k('normal') + .4, 'appear'), (k('eyes'), 'ghost')])
-    if has('big'): SFX.extend([(k('big') - .35, 'roar'), (k('big') + .5, 'growl')])
+    cine = [n for n in CINE if has(n)]
+    if cine:
+        names = cine[1:] + ['change', 'pawns', 'knight', 'bishop', 'rook', 'queen'] + (['sf'] if has('sf') else []) + \
+                (['file'] if has('file') else []) + ['so', 'but']
+        INTRO_CUTS[:] = [(cine[0], 0.)] + [('army' if n == 'change' else n, k(n) - .12) for n in names]
+        SFX.extend([(.05, 'alarm', 4), (.05, 'impact')])
+        if has('cold2'): SFX.append((k('cold2'), 'roar'))
+        if has('earlier'): SFX.extend((k('earlier') + .1 + j * .045, 'tick') for j in range(14))
+        if has('gate'): SFX.extend([(k('gate'), 'i_open'), (k('gate') + .3, 'wind')])
+        if has('rule'): SFX.append((k('rule'), 'impact'))
+        if has('eyes'): SFX.append((k('eyes'), 'ghost'))
+        if has('big'): SFX.extend([(k('big') - .2, 'growl')])
+        if has('crack'): SFX.extend([(k('crack'), 'crackle'), (k('crack') + .1, 'impact'), (k('crack') + .3, 'alarm', 2)])
+    else:
+        names = ['normal', 'pawns', 'knight', 'bishop', 'rook', 'queen'] + (['sf'] if has('sf') else []) + \
+                (['file'] if has('file') else []) + ['so', 'but']
+        INTRO_CUTS[:] = [('hook', 0.)] + [(n, k(n) - .12) for n in names]
+    if not cine:
+        SFX.extend([(.05, 'powerturn'), (.05, 'wind')])
+        if has('hook'): SFX.append((k('hook') - .05, 'impact'))
+        SFX.extend((.8 + .7 * j, 'i_rattle') for j in range(int(max(0, k('normal') - 1.3) / .7)))
+        SFX.extend([(k('normal'), 'i_open'), (k('normal') + .4, 'appear'), (k('eyes'), 'ghost')])
+        if has('big'): SFX.extend([(k('big') - .35, 'roar'), (k('big') + .5, 'growl')])
     if has('transform'): SFX.append((k('transform'), 'whoosh'))
     SFX.extend([(k('change') - .05, 'transform'), (k('change') + .1, 'monsters')])
     SFX.extend((t0, 'cut') for _, t0 in INTRO_CUTS[1:])
@@ -1094,8 +1110,289 @@ def setup_intro():
                 (k('rampage') - .3, 'roar'), (k('rampage'), 'thud'), (k('rampage') + .25, 'thud'), (k('rampage') + .5, 'thud'),
                 (k('bite') - .1, 'gulp'), (k('bite') + .05, 'bite'), (tt, 'turn', 3)])
     if has('sf'): SFX.append((k('err', k('sf') + 1.4), 'error'))
+    if has('file'):
+        SFX.extend((file_row_t(j), 'appear') for j in range(5))
+        SFX.extend([(file_row_t(4), 'roar'), (file_row_t(4) + .05, 'impact'), (file_stamp_t(), 'impact')])
     SFX.extend([(k('beat', k('so') + 1.), 'impact'), (k('silver') - .1, 'shine'), (k('silver') + .3, 'burn')])
     return True
+
+
+def file_row_t(j):
+    """when row j (0-4) of the threat file appears: marker f1..f5, else evenly after {k:file}"""
+    return ik(f'f{j + 1}', ik('file') + .35 + .5 * j)
+
+
+def file_stamp_t(): return ik('classified', file_row_t(4) + .9)
+
+
+THREAT_COLS = (0xFF5FE08A, 0xFFC8E85A, 0xFFFFC83C, 0xFFFF8A3C, 0xFFFF3B4A)
+
+
+def threat_file(c, t):
+    """the advanced hook beat: a classified file that rates every monster from LOW to EXTREME"""
+    head, levels, stamp_word = INTRO.get('file', ('THREAT FILE', ('LOW', 'MEDIUM', 'HIGH', 'SEVERE', 'EXTREME'), 'CLASSIFIED'))
+    tx = file_row_t(4)
+    panel(c, 230, 225, 1460, 790, border=mix(TH.PANEL, WHITE, .25), r=26, fill=0xF00A1118)
+    for yy in range(245, 1005, 6): c.drawLine(240, yy, 1680, yy, paint(alpha(WHITE, .025), 1))      # scan lines
+    for j in range(5):
+        tj = file_row_t(j)
+        if t < tj: continue
+        f = eout((t - tj) / .3)
+        y = 265 + 150 * j
+        col = THREAT_COLS[j]
+        c.save()
+        c.translate(lerp(-120, 0, f), 0)
+        c.saveLayerAlpha(None, int(255 * clamp((t - tj) / .15)))
+        c.drawRRect(rrect(260, y, 1400, 132, 16), paint(alpha(col, .10 if j < 4 else .16 + .1 * math.sin(t * 9))))
+        draw_bug(c, MKIND[j + 1], 365, y + 128, 140, t, j, act=.3 if j < 4 else .6 + .4 * math.sin(t * 6))
+        nm = NAMES[j + 1]
+        label(c, nm, 480, y + 66, min(54, 54 * 510 / text_w(nm, 54, 'black')), WHITE, 'black')
+        label(c, POWER[j + 1], 480, y + 112, 32, mix(ACC[j + 1], WHITE, .3), 'black')
+        segs = 2 * (j + 1)
+        for q in range(10):
+            on = q < segs and t > tj + .08 + .05 * q
+            sc = mix(THREAT_COLS[0], THREAT_COLS[4], q / 9.)
+            c.drawRRect(rrect(1035 + q * 35, y + 40, 27, 52, 6), paint(sc if on else 0xFF1C2630))
+        lv = levels[j]
+        label(c, lv, 1645, y + 84, min(46 if j < 4 else 56, (46 if j < 4 else 56) * 250 / text_w(lv, 46 if j < 4 else 56, 'title')), col, 'title', 'r')
+        c.restore()
+        c.restore()
+    if t > tx:                                                       # the last one is off the scale
+        g = .5 + .5 * math.sin(t * 9)
+        c.drawRRect(rrect(256, 261 + 600, 1408, 140, 18), paint(alpha(THREAT_COLS[4], .5 + .4 * g), 6))
+        if t - tx < .25: c.drawRect(skia.Rect.MakeWH(W, H), paint(alpha(THREAT_COLS[4], .35 * (1 - (t - tx) / .25))))
+    stamp(c, stamp_word, 1650, 165, 70, THREAT_COLS[4], t - file_stamp_t(), rot=-9)
+
+
+# ------------------------------------------------------------------ cinematic hook: 3D plates (art/plates/<name>.jpg + .json) animated in 2D
+CINE = ('cold', 'earlier', 'gate', 'hall', 'tube5')
+_PLATES = {}
+
+
+def plate_img(name):
+    if name not in _PLATES:
+        p = os.path.join(HERE, 'art', 'plates', name + '.jpg')
+        im = skia.Image.MakeFromEncoded(skia.Data.MakeWithCopy(open(p, 'rb').read())) if os.path.exists(p) else None
+        pts = json.load(open(p[:-4] + '.json')) if os.path.exists(p[:-4] + '.json') else {}
+        _PLATES[name] = (im, pts)
+    return _PLATES[name]
+
+
+def plate(c, name, z=1., fx=.5, fy=.5, shake=0., t=0., dark=0.):
+    """draw a plate filling the frame, zoomed by z around the plate point (fx, fy) (0..1); returns a mapper plate->screen"""
+    im, pts = plate_img(name)
+    sc = max(W / im.width(), H / im.height()) * z if im else 1.
+    pw, ph = (im.width() * sc, im.height() * sc) if im else (W, H)
+    sx = shake * (math.sin(t * 61) + .6 * math.sin(t * 37)) * 9
+    sy = shake * (math.cos(t * 53) + .6 * math.sin(t * 29)) * 7
+    ox = clamp(W / 2 - fx * pw, W - pw, 0) + sx
+    oy = clamp(H / 2 - fy * ph, H - ph, 0) + sy
+    if im:
+        c.drawImageRect(im, skia.Rect.MakeXYWH(ox, oy, pw, ph), skia.SamplingOptions(skia.FilterMode.kLinear))
+    else:
+        c.drawRect(skia.Rect.MakeWH(W, H), paint(0xFF050807))
+    if dark: c.drawRect(skia.Rect.MakeWH(W, H), paint(alpha(0xFF000000, dark)))
+    return lambda u, v: (ox + u * pw, oy + v * ph), pts
+
+
+def vignette(c, a=.7):
+    g = skia.Paint()
+    g.setShader(skia.GradientShader.MakeRadial((W / 2, H / 2), W * .75, [0x00000000, 0x00000000, alpha(0xFF000000, a)], [0, .55, 1]))
+    c.drawRect(skia.Rect.MakeWH(W, H), g)
+
+
+def letterbox(c, a=1.):
+    h = 70 * a
+    c.drawRect(skia.Rect.MakeXYWH(0, 0, W, h), paint(0xFF000000))
+    c.drawRect(skia.Rect.MakeXYWH(0, H - h, W, h), paint(0xFF000000))
+
+
+def hud(c, t, lines, x=90, y=150, col=0xFF9CFF6A):
+    """typed security-camera / lab HUD text, top-left"""
+    for j, (s_, t0) in enumerate(lines):
+        n = int((t - t0) * 30)
+        if n <= 0: continue
+        s2 = s_[:n] + ('_' if n < len(s_) and int(t * 6) % 2 else '')
+        label(c, s2, x, y + j * 52, 40, col, 'mono')
+
+
+def rec_dot(c, t, label_='REC  CAM 07'):
+    if int(t * 2) % 2: c.drawCircle(W - 330, 112, 14, paint(0xFFFF3030))
+    label(c, label_, W - 300, 126, 36, WHITE, 'mono')
+
+
+def alarm_wash(c, t, a=1., col=0xFFFF2A1A, speed=3.):
+    k = (.5 + .5 * math.sin(t * speed * math.tau)) ** 2
+    c.drawRect(skia.Rect.MakeWH(W, H), paint(alpha(col, .28 * a * k)))
+
+
+def eye_glow(c, x, y, s, a, col=0xFF9CFF6A):
+    if a <= 0: return
+    for sx in (-1, 1):
+        glow_circle(c, x + sx * s * .55, y, s * 1.6, col, .55 * a)
+        c.drawCircle(x + sx * s * .55, y, s * .32 * a, paint(mix(col, WHITE, .6)))
+
+
+def cracks2(c, x, y, r, a, seed=5):
+    """glass cracks growing from (x, y)"""
+    if a <= 0: return
+    rr = random.Random(seed)
+    for k in range(11):
+        ang = rr.uniform(0, math.tau)
+        ln = r * rr.uniform(.5, 1.) * clamp(a * 1.4 - k * .05)
+        if ln <= 0: continue
+        pts = [(x, y)]
+        px, py = x, y
+        for q in range(4):
+            ang += rr.uniform(-.5, .5)
+            px += math.cos(ang) * ln / 4
+            py += math.sin(ang) * ln / 4
+            pts.append((px, py))
+        pa = skia.Path()
+        pa.moveTo(*pts[0])
+        for p_ in pts[1:]: pa.lineTo(*p_)
+        c.drawPath(pa, paint(alpha(0xFF000000, .5), 7))
+        c.drawPath(pa, paint(0xEEFFFFFF, 3))
+    c.drawCircle(x, y, 10 * min(1, a * 3), paint(WHITE))
+
+
+def big_title(c, s_, y, size, col, age, left, **kw):
+    pop_text(c, s_, 960, y, min(size, size * 1700 / text_w(s_, size)), col, age, left, **kw)
+
+
+def cine_section(c, t, name, a, d):
+    """the cinematic sections of the hook; returns True when drawn"""
+    k = ik
+    TXT = INTRO.get('cine', {})
+    if name == 'cold':                                              # flash-forward: the breach
+        u = clamp(t / max(1., d))
+        tp, pts = plate(c, 'breach', lerp(1.0, 1.18, eio(u)), .42, .45, shake=.6 + .6 * (t > k('cold2', 99)), t=t)
+        alarm_wash(c, t, 1., speed=1.6)
+        if 'tube4' in pts:
+            ex, ey = tp(*pts['tube4'][:2])
+            eye_glow(c, ex, ey, 34, clamp(t / .4), 0xFFFF3B2A)
+        vignette(c, .85)
+        letterbox(c)
+        rec_dot(c, t)
+        hud(c, t, [(TXT.get('hud1', 'SECTOR 7 // DAY 3'), .1), (TXT.get('hud2', 'STATUS: BREACH'), .6)], col=0xFFFF6A5A)
+        if t > k('cold2', 99): big_title(c, TXT.get('breach', 'CONTAINMENT BREACH'), 900, 140, RED, t - k('cold2'), d - a, rot=-2, drips=8)
+        if a < .25: c.drawRect(skia.Rect.MakeWH(W, H), paint(alpha(0xFFFFFFFF, .7 * (1 - a / .25))))
+        return True
+    if name == 'earlier':                                           # "3 DAYS EARLIER"
+        c.drawRect(skia.Rect.MakeWH(W, H), paint(0xFF020403))
+        s_ = TXT.get('earlier', '3 DAYS EARLIER')
+        n = int(a * 22)
+        label(c, s_[:n], 960, 580, 110, WHITE, 'title', 'c')
+        if n < len(s_) and int(t * 8) % 2: c.drawRect(skia.Rect.MakeXYWH(960 + text_w(s_[:n], 110) / 2 + 10, 490, 16, 100), paint(WHITE))
+        glitch(c, t, a, .3)
+        return True
+    if name == 'gate':                                              # the lab gate + Dr. Pawn walks in
+        u = clamp(a / max(1., d))
+        tp, pts = plate(c, 'gate', lerp(1.04, 1.16, u), .5, .55, t=t)
+        alarm_wash(c, t, .35, speed=.8)
+        vignette(c, .7)
+        im = art(TH.HOST.get('image', 'host'))
+        f = eout(clamp(a / 1.4))
+        x, y = lerp(-200, 520, f), 1000 - abs(math.sin(a * 7)) * 18 * (1 - f)
+        if im:
+            h = 520
+            w = h * im.width() / im.height()
+            c.drawOval(skia.Rect.MakeXYWH(x - w * .45, y - 20, w * .9, 40), paint(0x90000000, 0, 10))
+            c.drawImageRect(im, skia.Rect.MakeXYWH(x - w / 2, y - h, w, h), skia.SamplingOptions(skia.FilterMode.kLinear))
+        letterbox(c)
+        hud(c, t, [(TXT.get('hud3', 'NEW EMPLOYEE: DR. PAWN'), k('gate') + .3), (TXT.get('hud4', 'ACCESS: LEVEL 1'), k('gate') + 1.)])
+        if t > k('rule', 99): big_title(c, TXT.get('rule', 'RULE #1: NEVER OPEN TUBE 5'), 900, 112, RED, t - k('rule'), d - a, rot=-2, drips=6)
+        return True
+    if name == 'hall':                                              # the corridor of tubes, eyes open
+        u = clamp(a / max(1., d))
+        tp, pts = plate(c, 'hall', lerp(1.0, 1.32, eio(u)), .5, .5, t=t)
+        te = k('eyes', 99)
+        for j in range(5):
+            if f'tube{j}' in pts:
+                ex, ey = tp(*pts[f'tube{j}'][:2])
+                sz = 40 * (pts[f'tube{j}'][2] and 6 / max(2., pts[f'tube{j}'][2])) * lerp(1., 1.32, eio(u))
+                eye_glow(c, ex, ey, sz, clamp((t - te - .12 * j) / .3), 0xFFFF3B2A if j == 4 else 0xFF9CFF6A)
+        vignette(c, .6)
+        letterbox(c)
+        if k('normal', 99) < t < te: big_title(c, INTRO['normal'], 160, 104, WHITE, t - k('normal'), te - t, glow=False, rot=-2)
+        if t > te: big_title(c, INTRO['eyes'], 160, 104, mix(GLOW, WHITE, .3), t - te, d - a, glow=False, rot=-2)
+        return True
+    if name == 'tube5':                                             # tube five cracks
+        u = clamp(a / max(1., d))
+        tc = k('crack', 99)
+        tp, pts = plate(c, 'tube5', lerp(1.0, 1.25, eio(u)), .5, .45, shake=.8 * clamp((t - tc) / .3), t=t)
+        alarm_wash(c, t, clamp((t - tc + .3) / .4), speed=2.)
+        if 'eyes' in pts:
+            ex, ey = tp(*pts['eyes'][:2])
+            eye_glow(c, ex, ey, 50, .6 + .4 * math.sin(t * 5) ** 2, 0xFFFF3B2A)
+        if 'glass_c' in pts:
+            gx, gy = tp(*pts['glass_c'][:2])
+            cracks2(c, gx + 60, gy - 40, 520, clamp((t - tc) / .6), 9)
+        vignette(c, .7)
+        letterbox(c)
+        if t < tc: big_title(c, INTRO['big'], 160, 140, RED, t - k('big'), tc - t, rot=-2, drips=8)
+        else: big_title(c, TXT.get('crack', 'CRACK!'), 160, 170, WHITE, t - tc, d - a, rot=3)
+        if 0 <= t - tc < .2: c.drawRect(skia.Rect.MakeWH(W, H), paint(alpha(0xFFFFFFFF, .8 * (1 - (t - tc) / .2))))
+        return True
+    if name == 'army':                                              # the glass explodes: the 5 mutants
+        tp, pts = plate(c, 'hall', 1.3, .5, .5, t=t, dark=.55)
+        alarm_wash(c, t, .5, speed=1.)
+        tc = k('change')
+        for j, (sym, kind, x, h) in enumerate(INTRO_POS):
+            a2 = t - tc - .07 * j
+            if a2 < 0: continue
+            shade_at(c, x, 1010, h * .8)
+            draw_bug(c, kind, x, 1010, h * back(a2 / .35, 2.4), t, j, act=clamp(1 - a2))
+            transform_flash(c, x, 1010 - h * .45, h * .6, a2)
+        vignette(c, .5)
+        if 0 <= t - tc < .2: c.drawRect(skia.Rect.MakeWH(W, H), paint(alpha(GLOW_L, .8 * (1 - (t - tc) / .2))))
+        if t > tc: big_title(c, INTRO['army'], 170, 180, GLOW, t - tc, 9, rot=-2, drips=10)
+        return True
+    if name == 'sf' and plate_img('monitor')[0] is not None:       # Stockfish on the lab computer
+        tp, pts = plate(c, 'monitor', lerp(1.0, 1.12, clamp(a / max(1., d))), .5, .45, t=t)
+        alarm_wash(c, t, .3, speed=.8)
+        vignette(c, .6)
+        te = k('err', k('sf') + 1.4)
+        if all(('scr_' + q) in pts for q in ('tl', 'br')):
+            x0, y0 = tp(*pts['scr_tl'][:2]); x1, y1 = tp(*pts['scr_br'][:2])
+            c.save()
+            c.clipRect(skia.Rect.MakeLTRB(x0, y0, x1, y1))
+            c.drawRect(skia.Rect.MakeLTRB(x0, y0, x1, y1), paint(0xFF06121E))
+            sc_ = (x1 - x0) / 1000
+            c.translate(x0, y0); c.scale(sc_, sc_)
+            avatar_fish(c, 170, 200, 260, t, mood='bad' if t > te - .3 else 'ok')
+            label(c, TH.SF_NAME, 330, 150, 64, 0xFF8FE3D0, 'title')
+            prog = clamp((t - k('sf')) / max(.5, te - k('sf')))
+            c.drawRRect(rrect(330, 210, 600, 40, 10), paint(0xFF1C2E3E))
+            c.drawRRect(rrect(330, 210, 600 * prog, 40, 10), paint(0xFF4ADE80 if t < te else 0xFFFF4A3A))
+            label(c, INTRO['err'][1] + '...' if t < te else INTRO['err'][2], 330, 320, 44, WHITE, 'bold')
+            if t > te: label(c, INTRO['err'][3], 330, 380, 40, 0xFFFF6A5A, 'bold')
+            c.restore()
+        glitch(c, t, t - te)
+        letterbox(c)
+        return True
+    if name == 'so' and plate_img('board')[0] is not None:         # can they beat Stockfish?
+        tp, pts = plate(c, 'board', lerp(1.0, 1.15, clamp(a / max(1., d))), .5, .55, t=t)
+        alarm_wash(c, t, .25, speed=.6)
+        vignette(c, .7)
+        letterbox(c)
+        return True
+    if name == 'file' and plate_img('hall')[0] is not None:
+        plate(c, 'hall', 1.15, .5, .5, t=t, dark=.7)
+        threat_file(c, t)
+        return True
+    return False
+
+
+def intro_overlays(c, t, name):
+    k = ik
+    if name == 'file':
+        hd = INTRO.get('file', ('THREAT FILE',))[0]
+        pop_text(c, hd, 960, 165, min(100, 100 * 1500 / text_w(hd, 100)), WHITE, t - k('file'), 9, glow=False, rot=-1.5)
+    if name == 'so':
+        q1, q2 = INTRO['question']
+        pop_text(c, q1, 960, 200, min(104, 104 * 1780 / text_w(q1, 104)), GLOW, t - k('so'), 9, drips=11, rot=-1.5)
+        pop_text(c, q2, 960, 900, min(124, 124 * 1780 / text_w(q2, 124)), WHITE, t - k('beat', k('so') + 1.), 9, glow=False, rot=-1.5)
 
 
 def scene_intro(c, t):
@@ -1105,6 +1402,9 @@ def scene_intro(c, t):
     c1 = INTRO_CUTS[i + 1][1] if i + 1 < len(INTRO_CUTS) else scene_range('intro')[1]
     a, d = t - c0, max(.1, c1 - c0)
     pw = INTRO['powers']
+    if cine_section(c, t, name, a, d):
+        if name in ('sf', 'so', 'file'): intro_overlays(c, t, name)
+        return
     if name == 'hook':                                              # the sky, then the rumbling chess box
         tn = k('normal')
         u = eio(clamp((t - .4) / max(1., tn - 1.4)))               # from the sky down to the box
@@ -1271,6 +1571,10 @@ def scene_intro(c, t):
         g = skia.Paint()
         g.setShader(skia.GradientShader.MakeLinear([(0, 0), (0, 520)], [0xCC090504, 0x00090504]))
         c.drawRect(skia.Rect.MakeXYWH(-80, -80, W + 160, 600), g)
+    elif name == 'file':                                            # the threat file (LOW ... EXTREME)
+        dark_floor(c, t, GLOW, warm=.4)
+        night_sky(c, t, (1790, 120, 60), 1., dark=.6, land=False)
+        threat_file(c, t)
     else:                                                           # but... the weakness
         dark_floor(c, t, WCOL, warm=1)
         tsv = k('silver')
@@ -1293,6 +1597,9 @@ def scene_intro(c, t):
         te = k('err', k('sf') + 1.4)
         if t < te: pop_text(c, INTRO['sf'], 450, 900, 90, 0xFF8FE3D0, t - k('sf'), te - t, glow=False, rot=-2)
         glitch(c, t, t - te)
+    if name == 'file':
+        hd = INTRO.get('file', ('THREAT FILE',))[0]
+        pop_text(c, hd, 960, 165, min(100, 100 * 1500 / text_w(hd, 100)), WHITE, t - k('file'), 9, glow=False, rot=-1.5)
     if name == 'so':
         q1, q2 = INTRO['question']
         pop_text(c, q1, 960, 180, min(104, 104 * 1780 / text_w(q1, 104)), GLOW, t - k('so'), 9, drips=11, rot=-1.5)
@@ -1490,6 +1797,7 @@ def scene_card(c, t, stage):
         if n > 0: label(c, '> ' + s_[:n], 120, 176 + i * 46, 36, 0xFF62F0A0, 'mono')
     up = 60 * eio((t - K(sid, 'fact')) / .3)
     pop_text(c, f'STAGE {stage}', 120, 430 - up, 122, GOLD, t - ts, 9, align='l', rot=-2, glow=False)
+    if nm.startswith('THE '): nm = nm[4:]
     pop_text(c, 'THE', 130, 566 - up, 76, WHITE, a + .12, 9, align='l', rot=-2, glow=False)
     pop_text(c, nm, 120, 728 - up, min(210, 210 * 830 / text_w(nm, 210)), acc, a, 9, align='l', rot=-2, drips=9)
     fact_box(c, t, stage, K(sid, 'fact'))

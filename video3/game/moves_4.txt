@@ -1,0 +1,44 @@
+STAGE 4: I LOST in 21 moves (559 games searched, seed 974970738)
+step | who (me = my monsters, SF = Stockfish) | move | SAN | Stockfish eval in centipawns (+ = good for me, - = good for Stockfish) | what happened
+  s0  me  a1c1           Rc1        
+  s1  SF  g8h6           Nh6      -1194  
+  s2  me  g2g4           g4         
+  s3  SF  b8c6           Nc6      -1154  
+  s4  me  e2e3           e3         POWER TURN
+  s5  SF  h8g8           Rg8      -1170  
+  s6  me  b2b3           b3         
+  s7  SF  h6g4           Nxg4     -1205  x Pg4
+  s8  me  e3e4           e4         
+  s9  SF  d7d6           d6       -1233  
+  s10 me  a2a3           a3         POWER TURN
+  s11 SF  e7e5           e5       -1259  
+  s12 me  h2h3           h3         
+  s13 SF  g4f6           Nf6      -1242  
+  s14 me  c1d1           Rd1        
+  s15 SF  f6e4           Nxe4     -1289  x Pe4
+  s16 me  e1f1           Kf1        POWER TURN
+  s17 SF  e4f2           Nxf2     -1249  x Pf2
+  s18 me  f1f2           Kxf2       x nf2
+  s19 SF  d8h4           Qh4+     -1263  
+  s20 me  f2f1           Kf1        
+  s21 SF  c8h3           Bxh3+    -1340  x Ph3
+  s22 me  h1-h7                     x bh3; x qh4; x ph7; RAMPAGE h1-h3-h4-h7; POWER TURN
+  s23 SF  e8e7           Ke7      -811  
+  s24 me  d1e1           Re1        
+  s25 SF  e7e6           Ke6      -815  
+  s26 me  f1f2           Kf2        
+  s27 SF  a8b8           Rb8      -822  
+  s28 me  h7-a7                     x pg7; x pf7; x pc7; x pb7; x pa7; RAMPAGE h7-g7-f7-c7-b7-a7; POWER TURN
+  s29 SF  c6a7           Nxa7     -732  x Ra7
+  s30 me  e1e5           Rxe5+      x pe5
+  s31 SF  d6e5           dxe5     -832  x Re5
+  s32 me  b3b4           b4         
+  s33 SF  f8h6           Bh6      -834  
+  s34 me  c2c3           c3         POWER TURN
+  s35 SF  e5e4           e4       -9991  
+  s36 me  f2e1           Ke1        
+  s37 SF  g8g1           Rg1+     -9997  
+  s38 me  e1e2           Ke2        
+  s39 SF  b8g8           Rbg8     -9998  
+  s40 me  e2f2           Kf2        POWER TURN
+  s41 SF  g8g2           R8g2#    -9999  

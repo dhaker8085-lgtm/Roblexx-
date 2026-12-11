@@ -1,81 +1,86 @@
-"""Script part A: intro, rules, stage cards with real Moon facts, power explanations, subscribe break.
-Markers are explained at the top of render.py."""
+"""Script part A: the cinematic 3D intro hook (breach flash-forward, 3 days earlier, the lab, tube five), rules,
+stage cards with real lab facts, power explanations, subscribe break. Markers are explained at the top of render.py."""
 
 INTRO = [
-    [('i1', .3, "There is a side of the Moon that you can {k:hook0}never see from Earth. {k:hook}People call it the dark side."),
-     ('i2', .35, "Last night, I landed there, in a crater, {k:normal}and I found a chessboard. {k:eyes}And something was watching it. {k:big}Something big.")],
-    [('i3', .45, "{k:transform}So I grabbed every monster up there, {k:change}and turned them into my chess pieces.")],
-    [('i4', .4, "{k:pawns}The crater crawlers {k:lunge}jump in any direction, right over anything."),
-     ('i5', .4, "{k:knight}The moon worm {k:hunt}tunnels, and bites three times in one turn."),
-     ('i6', .4, "{k:bishop}The shadow walker {k:howl2}grabs your shadow, {k:freeze}and you can't move."),
-     ('i7', .4, "{k:rook}The rock golem {k:rampage}rolls over everything in a line."),
-     ('i8', .4, "{k:queen}And the Eclipse? It {k:bite}swallows a piece whole, {k:turn}and spits it out on my side.")],
-    [('i9', .5, "{k:sf}Stockfish took one look at it, {k:err}and tried to call Houston."),
-     ('i10', .5, "{k:so}So tonight, we find out. Can the dark side of the Moon {k:beat}beat Stockfish nineteen, the strongest chess engine in the world?"),
-     ('i11', .45, "{k:but}But in the final battle, Stockfish brings the one thing these monsters can't stand. {k:silver}Sunlight.")],
+    [('i0', .2, "{k:cold}Alarm. Sector seven. {k:cold2}Specimen five is out."),
+     ('i0b', .25, "{k:earlier}Three days earlier."),
+     ('i1', .3, "{k:gate}I got a job at a secret lab. There was only {k:rule}one rule. Never open tube five."),
+     ('i2', .35, "{k:hall}Inside, there were five glass tubes. {k:normal}And in every tube, a chess piece. {k:eyes}Then they opened their eyes."),
+     ('i3', .35, "{k:tube5}And tube five? {k:big}It was watching me. {k:crack}Then the glass cracked.")],
+    [('i3b', .45, "{k:change}By morning, every piece in that lab was a mutant.")],
+    [('i4', .4, "{k:pawns}Glowing rats {k:lunge}scurry in any direction, right over anything."),
+     ('i5', .4, "{k:knight}The two-headed hound {k:hunt}bites three times in one turn."),
+     ('i6', .4, "{k:bishop}When the toxic prophet {k:howl2}breathes, {k:freeze}nobody can move."),
+     ('i7', .4, "{k:rook}The mutant brute {k:rampage}smashes through everything in a line."),
+     ('i8', .4, "{k:queen}And the Radiation Queen? One {k:bite}touch, {k:turn}and your piece mutates to my side.")],
+    [('i9', .5, "{k:sf}I plugged in Stockfish to test them. {k:err}It asked for a new computer."),
+     ('i9b', .45, "{k:file}Here's the mutation file. Glowing rats, {k:f1}low. Hounds, {k:f2}medium. Prophets, {k:f3}high. "
+                  "Brutes, {k:f4}severe. And the queen? {k:f5}Critical. {k:classified}Containment breach."),
+     ('i10', .5, "{k:so}So tonight, we find out. Can mutants {k:beat}beat Stockfish eighteen, one of the strongest chess engines in the world?"),
+     ('i11', .45, "{k:but}But in the final battle, Stockfish brings the one thing every mutant fears. {k:silver}Lead shielding.")],
 ]
 
 RULES = [
-    [('r1', .1, "Here's how it works. {k:sf}Stockfish can't see monsters."),
-     ('r2', .12, "We see {k:monster}a crater crawler."),
+    [('r1', .1, "Here's how it works. {k:sf}Stockfish can't see mutants."),
+     ('r2', .12, "We see {k:monster}a glowing rat."),
      ('r3', .12, "Stockfish sees {k:normal}a normal pawn."),
-     ('r4', .35, "{k:meter}And the monsters only wake up in the dark. On {k:third}every third move, the lights go out. {k:wait}The rest of the time, it's just normal chess.")],
-    [('r5', .35, "The monsters come in {k:five}five stages. {k:first}Crawlers first. {k:last}The Eclipse last."),
-     ('r6', .3, "{k:each}Each stage, I get my {k:king}king, my {k:pawns}pawns, and only the {k:newest}newest monsters."),
+     ('r4', .35, "{k:meter}And the mutants only wake up when the radiation spikes. On {k:third}every third move, it's a meltdown. {k:wait}The rest of the time, it's just normal chess.")],
+    [('r5', .35, "The mutants come in {k:five}five stages. {k:first}Glowing rats first. {k:last}The Radiation Queen last."),
+     ('r6', .3, "{k:each}Each stage, I get my {k:king}king, my {k:pawns}pawns, and only the {k:newest}newest mutants."),
      ('r7', .2, "And in the {k:final}final battle, I get {k:all}all of them, at once.")],
 ]
 
-CARDS = {1: ['danger level: 20%', 'found in: every pawn', 'small. fast. jumps everywhere.'],
-         2: ['danger level: 40%', 'found in: both knights', 'it comes from below.'],
-         3: ['danger level: 60%', 'found in: both bishops', 'do not let it touch your shadow.'],
-         4: ['danger level: 80%', 'found in: both rooks', 'do not stand in a line.'],
-         5: ['danger level: 100%', 'found in: the queen', 'it eats light. and pieces.']}
+CARDS = {1: ['mutation level: low', 'found in: every pawn', 'small. fast. glows in the dark.'],
+         2: ['mutation level: medium', 'found in: both knights', 'two heads. twice the bites.'],
+         3: ['mutation level: high', 'found in: both bishops', 'do not breathe the cloud.'],
+         4: ['mutation level: severe', 'found in: both rooks', 'do not stand in a line.'],
+         5: ['mutation level: critical', 'found in: the queen', 'one touch. you are hers now.']}
 
-CARD1 = [[('c1a', .5, "{k:stage}Stage one."), ('c1b', .25, "{k:name}The crater crawlers!"),
-          ('c1c', .9, "{k:fact}On the Moon, gravity is only about one sixth of Earth's. A small hop here would send you flying up there.")]]
-CARD2 = [[('c2a', .5, "{k:stage}Stage two. Watch the ground."), ('c2b', .25, "{k:name}The moon worms!"),
-          ('c2c', .9, "{k:fact}The far side of the Moon is covered in far more craters than the side we see, and it has almost none of the big dark plains.")]]
-CARD3 = [[('c3a', .5, "{k:stage}Stage three. Stay out of the shadows."), ('c3b', .25, "{k:name}The shadow walkers!"),
-          ('c3c', .9, "{k:fact}The Moon has almost no air, so its shadows are much darker than shadows on Earth.")]]
-CARD4 = [[('c4a', .5, "{k:stage}Stage four. Don't stand in a line."), ('c4b', .25, "{k:name}The rock golems!"),
-          ('c4c', .9, "{k:fact}Nobody saw the far side of the Moon until nineteen fifty-nine, when the Soviet probe Luna 3 took the first photos.")]]
-CARD5 = [[('c5a', .5, "{k:stage}Stage five. The boss."), ('c5b', .3, "{k:name}The Eclipse!"),
-          ('c5c', .9, "{k:fact}And here's the secret: the dark side isn't really dark. It gets just as much sunlight as our side. We just never see it, because the Moon always shows us the same face."),
-          ('c5d', .5, "And from now on, it gets worse. {k:dark}{t:TOTAL DARKNESS|VIOL|100|left|2.2}The lights go out every other move.")]]
-CARD6 = [[('c6a', .6, "Everybody is here. Eight {k:m1}crawlers, two {k:m2}worms, two {k:m3}shadow walkers, two {k:m4}golems, and the {k:all}Eclipse."),
-          ('c6b', .6, "{k:dark}In total darkness. This is the {k:name}final battle."),
-          ('c6c', 1.2, "{k:silver}But Stockfish came prepared. All eight of its pawns are {k:burn}full of sunlight.")]]
+CARD1 = [[('c1a', .5, "{k:stage}Stage one."), ('c1b', .25, "{k:name}The glowing rats!"),
+          ('c1c', .9, "{k:fact}A rat's front teeth never stop growing. It has to keep chewing on things, just to keep them short.")]]
+CARD2 = [[('c2a', .5, "{k:stage}Stage two. Count the heads."), ('c2b', .25, "{k:name}The two-headed hounds!"),
+          ('c2c', .9, "{k:fact}Two-headed animals are real. Two-headed snakes have been found in the wild, and each head can have its own mind.")]]
+CARD3 = [[('c3a', .5, "{k:stage}Stage three. Hold your breath."), ('c3b', .25, "{k:name}The toxic prophets!"),
+          ('c3c', .9, "{k:fact}Tiny animals called tardigrades can survive doses of radiation that would kill a human many times over.")]]
+CARD4 = [[('c4a', .5, "{k:stage}Stage four. Don't stand in a line."), ('c4b', .25, "{k:name}The mutant brutes!"),
+          ('c4c', .9, "{k:fact}Nobody lives in the Chernobyl exclusion zone anymore. But wolves do. Lots of them.")]]
+CARD5 = [[('c5a', .5, "{k:stage}Stage five. The boss."), ('c5b', .3, "{k:name}The Radiation Queen!"),
+          ('c5c', .9, "{k:fact}Marie Curie studied radiation more than a hundred years ago. Her notebooks are still radioactive, so they're kept in lead boxes."),
+          ('c5d', .5, "And from now on, it gets worse. {k:dark}{t:TOTAL MELTDOWN|VIOL|100|top|2.2}A meltdown comes every other move.")]]
+CARD6 = [[('c6a', .6, "Everybody is here. Eight {k:m1}glowing rats, two {k:m2}hounds, two {k:m3}prophets, two {k:m4}brutes, and the {k:all}Radiation Queen."),
+          ('c6b', .6, "{k:dark}In a total meltdown. This is the {k:name}final battle."),
+          ('c6c', 1.2, "{k:silver}But Stockfish came prepared. All eight of its pawns are {k:burn}made of lead.")]]
 
 POW1 = [
-    [('p1a', 2.2, "{k:a}{z:e4,1.62,.7}In the light, a crawler {t:MOVES LIKE A PAWN|WHITE|92}moves like a normal pawn."),
-     ('p1b', .15, "But in the {k:a0}dark, it can {k:a1}{t:MOON JUMP!|A1|170|bot|1.3}moon jump."),
-     ('p1c', .2, "{t:1 OR 2 SQUARES, ANY DIRECTION|WHITE|80|top|2.2}Low gravity. One or two squares in any direction, {k:a2}right over anything in the way.")],
+    [('p1a', 2.2, "{k:a}{z:e4,1.62,.7}Normally, a glowing rat {t:MOVES LIKE A PAWN|WHITE|92}moves like a normal pawn."),
+     ('p1b', .15, "But in a {k:a0}meltdown, it can {k:a1}{t:SCURRY!|A1|170|bot|1.3}scurry."),
+     ('p1c', .2, "{t:1 OR 2 SQUARES, ANY DIRECTION|WHITE|80|top|2.2}One or two squares in any direction, {k:a2}right over anything in the way.")],
 ]
 POW2 = [
-    [('p2a', 2.2, "{k:a}{z:d5,1.4,.7}The moon worm {t:MOVES LIKE A KNIGHT|WHITE|92|bot}moves like a knight."),
-     ('p2b', .15, "But in the {k:a0}dark, it can {t:TUNNEL!|A2|170|bot|1.3}tunnel:"),
-     ('p2c', .2, "{k:a1}bite, {k:a2}bite, {k:a3}bite. {t:UP TO 3 BITES IN 1 TURN|GOLD|96|top|2}Up to three knight jumps in one turn, eating on every one.")],
+    [('p2a', 2.2, "{k:a}{z:e5,1.25,.7}The two-headed hound {t:MOVES LIKE A KNIGHT|WHITE|92|top}moves like a knight."),
+     ('p2b', .15, "But in a {k:a0}meltdown, it can {t:DOUBLE BITE!|A2|160|top|1.3}double bite:"),
+     ('p2c', .2, "{k:a1}bite, {k:a2}bite, {k:a3}bite. {t:UP TO 3 BITES IN 1 TURN|GOLD|96|bot|2}Up to three knight jumps in one turn, eating on every one.")],
 ]
 POW3 = [
-    [('p3a', 2.2, "{k:a}{z:d4,1.35,.7}The shadow walker {t:MOVES LIKE A BISHOP|WHITE|92|bot}moves like a bishop."),
-     ('p3b', .15, "But in the {k:a0}dark, it can {k:a1}{t:SHADOW GRIP!|A3|160|bot|1.3}grab shadows."),
-     ('p3c', .3, "The first enemy it sees on every diagonal {t:FROZEN FOR 2 MOVES|ICE|100|top|2}can't move, for two moves."),
-     ('p3d', .3, "Stockfish wants to {hi:f6|RED|1.6}move its queen. {k:b}It can't. {k:b1}Its shadow is stuck.")],
+    [('p3a', 2.2, "{k:a}{z:d4,1.35,.7}The toxic prophet {t:MOVES LIKE A BISHOP|WHITE|92|top}moves like a bishop."),
+     ('p3b', .15, "But in a {k:a0}meltdown, it {k:a1}{t:TOXIC CLOUD!|A3|170|bot|1.3}breathes out a toxic cloud."),
+     ('p3c', .3, "The first enemy it sees on every diagonal {t:POISONED FOR 2 MOVES|ICE|100|bot|2}can't move, for two moves."),
+     ('p3d', .3, "Stockfish wants to {hi:f6|RED|1.6}move its queen. {k:b}It can't. {k:b1}{t:THE KING MOVES INSTEAD|WHITE|80|bot|1.6}It's poisoned.")],
 ]
 POW4 = [
-    [('p4a', 2.2, "{k:a}{z:a4,1.4,.7}The rock golem {t:MOVES LIKE A ROOK|WHITE|92|bot}moves like a rook."),
-     ('p4b', .15, "But in the {k:a0}dark, it can {t:ROLL!|A4|170|bot|1.3}roll:"),
-     ('p4c', .2, "it curls into a boulder, and {k:a1}flattens {k:a2}every {k:a3}enemy in the way.")],
+    [('p4a', 2.2, "{k:a}{z:full}The mutant brute {t:MOVES LIKE A ROOK|WHITE|92|bot}moves like a rook."),
+     ('p4b', .15, "But in a {k:a0}meltdown, it can {t:SMASH!|A4|170|top|1.3}smash:"),
+     ('p4c', .2, "it charges in a straight line, and it {k:a1}flattens {k:a2}every {k:a3}enemy in the way.")],
 ]
 POW5 = [
-    [('p5a', 2.2, "{k:a}{z:d5,1.4,.7}The Eclipse moves like a queen. But in the {k:a0}dark, it can {k:a1}{t:SWALLOW!|A5|170|bot|1.3}swallow."),
-     ('p5b', .3, "Whatever it swallows {t:JOINS MY SIDE|GOLD|130|top|2}comes back out on my side, as a monster."),
-     ('p5c', .4, "That rook is a rock golem now. It even gets {t:ITS OWN POWER|A4|100|top|1.8}its own power.")],
+    [('p5a', 2.2, "{k:a}{z:d5,1.2,.7}The Radiation Queen moves like a queen. But in a {k:a0}meltdown, she can {k:a1}{t:MUTATE!|A5|170|bot|1.3}mutate."),
+     ('p5b', .3, "Whatever she touches {t:JOINS MY SIDE|GOLD|130|top|2}joins my side, as a mutant."),
+     ('p5c', .4, "That rook is a mutant brute now. It even gets {t:ITS OWN POWER|A4|100|top|1.8}its own power.")],
 ]
 POW6 = [
-    [('p6a', 2.2, "{k:a}{z:e4,1.5,.7}Here's how the sunlight works. {t:EVERY PAWN = SUNLIGHT|SIL|100|top|1.8}Every one of Stockfish's pawns is full of it."),
-     ('p6b', .15, "If a monster uses its power on one, {k:a1}{t:IT BURNS!|RED|150|bot|1.6}it burns."),
-     ('p6c', .5, "{k:b}In the light, my pieces are just pieces, so a normal capture {k:b1}{t:LIGHT = SAFE|GRN|120|top|1.6}is safe.")],
+    [('p6a', 2.2, "{k:a}{z:e4,1.5,.7}Here's how lead shielding works. {t:EVERY PAWN = LEAD|SIL|100|top|1.8}Every one of Stockfish's pawns is made of lead."),
+     ('p6b', .15, "If a mutant uses its power on one, {k:a1}{t:SHUT DOWN!|RED|150|bot|1.6}the lead shuts it down."),
+     ('p6c', .5, "{k:b}But outside a meltdown, my pieces are just pieces, so a normal capture {k:b1}{t:NORMAL MOVE = SAFE|GRN|120|top|1.6}is safe.")],
 ]
 
 # short examples for the power scenes, played with the real rules (who, action): w = me, b = Stockfish
@@ -99,6 +104,6 @@ DEMOS = {
 }
 
 CTA = [
-    [('s1', .7, "Quick break! Two monsters are still {t:2 MONSTERS ARE STILL HIDING|GOLD|86|top|4.6}hiding, and one of them is the Eclipse. After that, it's all of them, against {t:THEN: SUNLIGHT|SIL|90|top2|2.2}sunlight."),
-     ('s2', .3, "If you want to see that, hit {k:sub}subscribe. It's free, and it only bites in the dark.")],
+    [('s1', .7, "Quick break! Two mutants are still {t:2 MUTANTS ARE STILL IN THEIR TUBES|GOLD|86|top|4.6}in their tubes, and one of them is the Radiation Queen. After that, it's all of them, against {t:THEN: LEAD SHIELDING|SIL|90|top2|2.2}lead shielding."),
+     ('s2', .3, "If you want to see that, hit {k:sub}subscribe. It's free, and it doesn't glow in the dark.")],
 ]

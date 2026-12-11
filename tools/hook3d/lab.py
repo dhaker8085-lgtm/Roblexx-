@@ -157,8 +157,8 @@ def setup(w=960, h=540, fps=30, frames=150, engine='EEVEE', samples=8, fog=0, wo
         s.render.engine = 'CYCLES'
         s.cycles.samples = samples
         s.cycles.use_denoising = True
-    s.view_settings.view_transform = 'AgX'
-    s.view_settings.look = 'AgX - Very High Contrast'
+    s.view_settings.view_transform = 'Standard'
+    s.view_settings.look = 'Medium High Contrast'
     wd = bpy.data.worlds.new('W')
     s.world = wd
     wd.use_nodes = True
@@ -221,7 +221,7 @@ def floor_stripes(name='floor', size=40):
     return f
 
 
-def tube(loc, label_col=(.25, 1, .3), liquid=(.15, .9, .25), strength=6, h=3.0, r=.75, name='tube'):
+def tube(loc, label_col=(.25, 1, .3), liquid=(.15, .9, .25), strength=1.6, h=3.0, r=.75, name='tube'):
     x, y, z = loc
     parts = []
     metal = mat(name + '_metal', (.12, .13, .15), metal=1, rough=.35)
@@ -229,7 +229,7 @@ def tube(loc, label_col=(.25, 1, .3), liquid=(.15, .9, .25), strength=6, h=3.0, 
     parts.append(link(bpy.context.object, metal))
     bpy.ops.mesh.primitive_cylinder_add(radius=r + .12, depth=.35, location=(x, y, z + h + .175), vertices=48)
     parts.append(link(bpy.context.object, metal))
-    ring = emit_mat(name + '_ring', label_col, 18)
+    ring = emit_mat(name + '_ring', label_col, 4)
     for zz in (z + .37, z + h - .02):
         bpy.ops.mesh.primitive_torus_add(major_radius=r + .1, minor_radius=.025, location=(x, y, zz), major_segments=48)
         parts.append(link(bpy.context.object, ring))
@@ -248,7 +248,7 @@ def tube(loc, label_col=(.25, 1, .3), liquid=(.15, .9, .25), strength=6, h=3.0, 
     lq = link(bpy.context.object, liq)
     lq.name = name + '_liquid'
     parts.append(lq)
-    l = light('POINT', (x, y, z + 1.4), liquid, 120, name=name + '_glow')
+    l = light('POINT', (x, y + .9, z + 1.4), liquid, 60, name=name + '_glow')
     parts.append(l)
     return parts
 
@@ -264,7 +264,7 @@ def shot_corridor(out, frames=150, w=960, h=540):
     bpy.ops.mesh.primitive_cube_add(size=1, location=(0, -10, 6.2), scale=(9, 30, .2))
     link(bpy.context.object, wallm)
     # ceiling light strips
-    strip = emit_mat('strip', (.75, .9, 1), 6)
+    strip = emit_mat('strip', (.75, .9, 1), 3)
     for yy in range(-22, 4, 4):
         bpy.ops.mesh.primitive_cube_add(size=1, location=(0, yy, 6.05), scale=(1.6, .12, .03))
         link(bpy.context.object, strip)
@@ -282,7 +282,7 @@ def shot_corridor(out, frames=150, w=960, h=540):
         top = max(zz for _, zz in PROF[k]) * sc + .35
         eyes((x - sx * .0, y + .3 * 1, top * .78), sep=.11, r=.04, col=(1, .15, .1) if k == 'Q' else (.6, 1, .3), strength=60, name=f'eye{i}')
     # red alarm beacon at the far end
-    red = light('SPOT', (0, -20, 5.5), (1, .1, .05), 4000, size=math.radians(55), rot=(math.radians(70), 0, 0), name='alarm')
+    red = light('SPOT', (0, -20, 5.5), (1, .1, .05), 1500, size=math.radians(55), rot=(math.radians(70), 0, 0), name='alarm')
     red.rotation_euler = (math.radians(70), 0, 0)
     for f in range(1, frames + 1, 1):
         red.rotation_euler[2] = math.radians(f * 12)
